@@ -50,33 +50,43 @@ Full status: [`docs/SDLC-gaps.md`](docs/SDLC-gaps.md)
 ## Getting Started
 
 ### Prerequisites
-- Xcode 15+ on macOS
+- macOS with Xcode 15+
 - [XcodeGen](https://github.com/yonaskolb/XcodeGen): `brew install xcodegen`
 
-### Setup
+### Clone and run (5 steps)
 
 ```bash
+# 1. Clone
 git clone https://github.com/Rlight21/kurdlingo.git
 cd kurdlingo
 
-# Create your secrets file (gitignored)
+# 2. Set up secrets (anon key is safe — connects to shared dev Supabase)
 cp Kurdlingo/Config/Secrets.swift.example Kurdlingo/Config/Secrets.swift
-# Edit Secrets.swift and add your Supabase URL + anon key
 
-# Generate the Xcode project
+# 3. Generate the Xcode project
 cd Kurdlingo
 xcodegen generate
 
-# Open in Xcode
+# 4. Open in Xcode
 open Kurdlingo.xcodeproj
-```
 
-Select **iPhone 15 Pro** simulator and press **Cmd+R**.
+# 5. Select iPhone 15 Pro simulator → Cmd+R
+```
 
 ### Run tests
 
 ```
 Cmd+U
+```
+
+### Using your own Supabase instance (optional)
+
+```bash
+# Apply the schema to your own Supabase project
+supabase db push --db-url "postgresql://postgres:PASSWORD@db.YOUR_PROJECT.supabase.co:5432/postgres" \
+  < supabase/migrations/001_initial_schema.sql
+
+# Then update Kurdlingo/Config/Secrets.swift with your project's URL and anon key
 ```
 
 ---
