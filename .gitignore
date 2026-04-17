@@ -43,10 +43,8 @@ Kurdlingo/Config/Secrets.swift
 *.xlsx
 *.pptx
 
-# Claude local settings
-.claude/settings.local.json
-.claude/plans/
-.claude/todos/
+# Claude local state (never commit)
+.claude/
 
 # Audio assets (large files — store in Supabase Storage, not git)
 assets/audio/generated/
