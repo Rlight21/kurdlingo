@@ -22,6 +22,7 @@ targets:
       - path: Kurdlingo
         excludes:
           - "**/*.md"
+          - "Info.plist"
     resources:
       - path: Kurdlingo/Resources
         type: folder
