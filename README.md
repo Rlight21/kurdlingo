@@ -1,105 +1,145 @@
 # Kurdlingo
 
-> A Duolingo-inspired mobile app for learning Kurdish (Kurmanji dialect) — iOS & Android.
+> A Duolingo-inspired iOS app for learning Kurdish (Kurmanji dialect).
 > Built by a native Kurmanji speaker. Designed for the Kurdish diaspora.
 
 ---
 
 ## Why Kurdlingo?
 
-Kurdish is spoken by 30–40 million people worldwide. The Kurmanji dialect alone has ~15 million speakers — yet no major language platform (Duolingo, Babbel, Pimsleur) offers a Kurmanji course. Existing Kurdish apps are either limited in scope or plagued by technical bugs.
+Kurdish is spoken by 30–40 million people worldwide. The Kurmanji dialect alone has ~15 million speakers — yet no major language platform (Duolingo, Babbel, Pimsleur) offers a Kurmanji course.
 
 Kurdlingo fills this gap with:
 - A **science-backed SRS engine** (FSRS v4) for vocabulary retention
-- A **structured curriculum** from A1 to B1, including Kurmanji verb morphology and ezafe
-- **Diaspora-first design** — gamification engineered for heritage learners, not tourist phrasebooks
+- A **structured A1 curriculum** covering Kurmanji verb morphology and ezafe construction
+- **Diaspora-first design** — engineered for heritage learners, not tourist phrasebooks
 - **Native speaker authority** — all linguistic content validated by a fluent Kurmanji speaker
 
 ---
 
-## Current Status
+## Status — Sprint 1 (PoC) in progress
 
-**Research Phase complete → entering coding phase.**
-
-All architecture decisions are locked and documented. Sprint 1 (PoC) is ready to begin.
-
-| Document | Status |
+| Phase | Status |
 |---|---|
-| [`docs/architecture/ADR.md`](docs/architecture/ADR.md) | ✓ Complete — 10 architecture decisions |
-| [`docs/architecture/srs-spec.md`](docs/architecture/srs-spec.md) | ✓ Complete — FSRS v4 spec + Dart skeleton |
-| [`docs/architecture/schema.md`](docs/architecture/schema.md) | ✓ Complete — Supabase PostgreSQL schema |
-| [`docs/architecture/poc-spec.md`](docs/architecture/poc-spec.md) | ✓ Complete — Sprint 1 coding handoff |
-| [`docs/design/exercise-types.md`](docs/design/exercise-types.md) | ✓ Complete — 13 exercise types, MVP build order |
-| [`docs/design/ui-spec.md`](docs/design/ui-spec.md) | ✓ Complete — char picker + skill tree wireframes |
-| [`docs/design/gamification-spec.md`](docs/design/gamification-spec.md) | ✓ Complete — diaspora-aware gamification |
-| [`docs/content/curriculum-v0.md`](docs/content/curriculum-v0.md) | ✓ Draft — 200 A1 words, native speaker review needed |
-| [`docs/content/linguistic-spec.md`](docs/content/linguistic-spec.md) | ⏳ Awaiting native speaker (user) |
-| [`docs/research/competitive-analysis.md`](docs/research/competitive-analysis.md) | ✓ Complete |
+| Research | ✅ Complete |
+| Linguistic spec (alphabet, grammar, learner errors) | ✅ Complete |
+| Curriculum v0 (221 words, 31 verbs, native speaker reviewed) | ✅ Complete |
+| Architecture & design specs | ✅ Complete |
+| Supabase — schema + Unit 1 seed data live | ✅ Complete |
+| Swift source files (34 files) | ✅ Written |
+| Build & smoke test on device | ⏳ Pending Mac access |
+| Sprint 2 (audio, full A1 curriculum, streak) | ⬜ Queued |
+
+Full status: [`docs/SDLC-gaps.md`](docs/SDLC-gaps.md)
 
 ---
 
 ## Tech Stack
 
-| Layer | Technology | Rationale |
-|---|---|---|
-| Mobile | **Flutter** (Dart) | AOT performance, single codebase, HarfBuzz Unicode |
-| Backend | **Supabase** (PostgreSQL) | Relational SRS schema, RLS, predictable pricing |
-| State | **Riverpod** | Compile-time safe, testable providers |
-| SRS | **FSRS v4** | Outperforms SM-2; no training data needed |
-| Audio | **KurdishTTS.com** + native recordings | API for bulk; native speaker validates accent |
-| Content | **JSON/YAML in repo** (MVP) | Version-controlled, Qwen-generatable |
+| Layer | Technology |
+|---|---|
+| Mobile | **SwiftUI** (iOS 17+, Swift 5.9) |
+| Backend | **Supabase** (PostgreSQL + Auth + RLS) |
+| State | **SwiftData + @Observable** |
+| SRS algorithm | **FSRS v4** |
+| Audio | **KurdishTTS.com API** (Sprint 2) |
+| CI/CD | **GitHub Actions + Fastlane** (Sprint 2) |
+
+---
+
+## Getting Started
+
+### Prerequisites
+- Xcode 15+ on macOS
+- [XcodeGen](https://github.com/yonaskolb/XcodeGen): `brew install xcodegen`
+
+### Setup
+
+```bash
+git clone https://github.com/Rlight21/kurdlingo.git
+cd kurdlingo
+
+# Create your secrets file (gitignored)
+cp Kurdlingo/Config/Secrets.swift.example Kurdlingo/Config/Secrets.swift
+# Edit Secrets.swift and add your Supabase URL + anon key
+
+# Generate the Xcode project
+cd Kurdlingo
+xcodegen generate
+
+# Open in Xcode
+open Kurdlingo.xcodeproj
+```
+
+Select **iPhone 15 Pro** simulator and press **Cmd+R**.
+
+### Run tests
+
+```
+Cmd+U
+```
 
 ---
 
 ## Kurmanji Language Notes
 
-- **Script:** Latin-based, left-to-right
+- **Script:** Latin-based (Hawar standard, 31 letters), left-to-right
 - **Special characters:** ê (U+00EA), î (U+00EE), û (U+00FB), ç (U+00E7), ş (U+015F)
-- **Input:** Character picker bar above keyboard (not long-press — unreliable on Android)
-- **Grammar highlights:** ezafe construction, verb root system (present/past stems), SOV word order
-- **Future:** Sorani (Arabic script, RTL) and Zazaki may be added — architecture is extensible
+- **Input:** Character picker bar above keyboard — tap to insert special chars
+- **Grammar:** SOV word order · ezafe construction · split ergativity (past transitive)
+- **Dialect policy:** Hawar standard primary; both Kurmanji dialect variants accepted in app
+- **Future:** Sorani (Arabic script, RTL) and Zazaki extensible in architecture
+
+Full linguistic spec: [`docs/content/linguistic-spec.md`](docs/content/linguistic-spec.md)
+
+---
+
+## Repository Structure
+
+```
+kurdlingo/
+├── Kurdlingo/               iOS app source (SwiftUI)
+│   ├── Config/              Secrets.swift (gitignored), .example committed
+│   ├── Data/Models/         SwiftData @Model definitions
+│   ├── Data/Remote/         Supabase thin wrappers
+│   ├── Features/Auth/       Login & registration
+│   ├── Features/SkillTree/  Mountain trail skill tree
+│   ├── Features/Lesson/     Lesson engine + Multiple Choice exercise
+│   ├── Services/SRS/        FSRS v4 scheduler
+│   ├── Services/Sync/       Offline-first dirty-flag sync to Supabase
+│   ├── Shared/              Components, DTOs, navigation, extensions
+│   └── project.yml          XcodeGen config
+├── KurdlingoTests/          XCTest + XCUITest
+├── data/processed/          Enriched vocabulary datasets (kaikki.org)
+├── docs/
+│   ├── architecture/        ADR, schema, SRS spec, PoC spec
+│   ├── content/             Linguistic spec, curriculum v0
+│   ├── design/              Mockups, exercise types, UI spec, gamification
+│   ├── references/          Academic PDFs
+│   └── SDLC-gaps.md         Live project status tracker
+└── scripts/                 Data pipeline (verb extraction, kaikki parsing)
+```
 
 ---
 
 ## Roadmap
 
-- [x] **Research Phase** — literature, architecture decisions, design specs
-- [ ] **PoC** ← *starting now* — 1 lesson, 5 MC cards, FSRS sync, auth, char picker
-- [ ] **MVP Sprint 1** — core skill tree, 5 exercise types, user accounts, A1.1 content
-- [ ] **MVP Sprint 2** — full A1 curriculum, audio complete, streak system
-- [ ] **Beta** — closed testing with Kurdish diaspora community
-- [ ] **v1.0** — public launch, App Store + Google Play
-
----
-
-## Docs Structure
-
-```
-docs/
-  architecture/
-    ADR.md              ← All 10 architecture decisions
-    srs-spec.md         ← FSRS v4 spec + Dart skeleton
-    schema.md           ← Supabase PostgreSQL schema + SQL migration
-    poc-spec.md         ← PoC coding handoff (Sprint 1)
-  content/
-    linguistic-spec.md  ← Kurmanji alphabet, phonology, grammar (USER writes)
-    curriculum-v0.md    ← A1 skill tree skeleton + 200 vocabulary words
-  design/
-    exercise-types.md   ← 13 exercise types + MVP build order
-    ui-spec.md          ← Screen wireframes, char picker, skill tree
-    gamification-spec.md← XP, streaks, diaspora-aware design decisions
-  research/
-    competitive-analysis.md ← App comparison, user personas, market gaps
-```
+- [x] Research phase — architecture, curriculum, linguistic spec
+- [x] Supabase schema live (eu-central-1)
+- [x] Sprint 1 — auth, FSRS, 1 lesson, skill tree, char picker *(code complete)*
+- [ ] Sprint 1 — build & smoke test on device
+- [ ] Sprint 2 — audio (KurdishTTS), full A1 curriculum, streak system, Apple Sign-In
+- [ ] Sprint 3 — closed beta with Kurdish diaspora community
+- [ ] v1.0 — App Store launch
 
 ---
 
 ## Contributing
 
 Contributions welcome — especially from:
-- **Native Kurdish speakers** (linguistic validation, content review)
-- **Kurdish community members** (user research, feedback)
-- **Flutter developers** (once Sprint 1 begins)
+- **Native Kurdish speakers** — linguistic validation, content review
+- **Kurdish community members** — user research, beta testing
+- **Swift/iOS developers** — once Sprint 1 build is verified
 
 All linguistic content must be validated by a native Kurmanji speaker before entering the app.
 

@@ -33,6 +33,7 @@ Thumbs.db
 .env.local
 *.pem
 supabase/.env
+Kurdlingo/Config/Secrets.swift
 
 # MCP config (contains server tokens and API keys)
 .mcp.json
