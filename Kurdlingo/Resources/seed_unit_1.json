@@ -1,0 +1,16 @@
+{
+  "unit": {
+    "level": "A1.1",
+    "unit_number": 1,
+    "title_kurmanji": "Silav û Nasîn",
+    "title_english": "Greetings",
+    "required_xp": 0
+  },
+  "vocabulary": [
+    { "word": "Silav",     "pos": "noun",     "glosses": {"en": "Hello / Greeting"}, "tags": ["A1","greetings"] },
+    { "word": "Spas",      "pos": "noun",     "glosses": {"en": "Thank you"},         "tags": ["A1","greetings"] },
+    { "word": "Erê",       "pos": "particle", "glosses": {"en": "Yes"},               "tags": ["A1","greetings"] },
+    { "word": "Na",        "pos": "particle", "glosses": {"en": "No"},                "tags": ["A1","greetings"] },
+    { "word": "Xatirê te", "pos": "phrase",   "glosses": {"en": "Goodbye"},           "tags": ["A1","greetings"] }
+  ]
+}

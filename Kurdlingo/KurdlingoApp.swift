@@ -26,7 +26,7 @@ struct KurdlingoApp: App {
 
     var body: some Scene {
         WindowGroup {
-            AppRouter()
+            RootView()
                 .modelContainer(modelContainer)
                 .environment(syncService)
                 .task {

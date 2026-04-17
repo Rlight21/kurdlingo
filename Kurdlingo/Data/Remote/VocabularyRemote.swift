@@ -17,7 +17,6 @@ struct VocabularyRemote {
     /// Fetches vocabulary items whose IDs are in the provided list.
     func fetchByUnit(ids: [String]) async throws -> [VocabularyItemDTO] {
         guard !ids.isEmpty else { return [] }
-        let csvIds = ids.joined(separator: ",")
         let response: [VocabularyItemDTO] = try await client
             .from("vocabulary_items")
             .select()
