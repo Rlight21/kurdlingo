@@ -37,6 +37,11 @@ supabase/.env
 # MCP config (contains server tokens and API keys)
 .mcp.json
 
+# Word/Office docs — use .md equivalents for version control
+*.docx
+*.xlsx
+*.pptx
+
 # Claude local settings
 .claude/settings.local.json
 .claude/plans/
