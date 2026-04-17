@@ -25,10 +25,8 @@ final class SyncService {
                 for dto in dtos {
                     let model = dto.toModel()
                     // Upsert: delete existing match first to avoid duplicates
-                    let fetchDescriptor = FetchDescriptor<VocabularyItem>(
-                        predicate: #Predicate { $0.id == model.id }
-                    )
-                    if let existing = try? modelContext.fetch(fetchDescriptor).first {
+                    let allItems = (try? modelContext.fetch(FetchDescriptor<VocabularyItem>())) ?? []
+                    if let existing = allItems.first(where: { $0.id == model.id }) {
                         // Update in-place
                         existing.word = model.word
                         existing.pos = model.pos

@@ -3,9 +3,7 @@ import UIKit
 
 /// A toolbar row of Kurmanji special-character buttons that insert characters
 /// at the current cursor position in the focused text field.
-struct CharPickerBar<F: Hashable>: View {
-    @Binding var focusedField: F?
-
+struct CharPickerBar: View {
     private let specialChars: [(String, String)] = [
         ("\u{00EA}", "\u{00CA}"),   // ê / Ê
         ("\u{00EE}", "\u{00CE}"),   // î / Î
@@ -84,7 +82,6 @@ private extension UIWindow {
 #Preview {
     struct PreviewWrapper: View {
         @State private var text = ""
-        @State private var focused: Bool? = nil
         @FocusState private var isFocused: Bool
 
         var body: some View {
@@ -96,7 +93,7 @@ private extension UIWindow {
                     .clipShape(RoundedRectangle(cornerRadius: 10))
                     .padding()
 
-                CharPickerBar(focusedField: $focused)
+                CharPickerBar()
                     .padding()
                     .background(Color(hex: "#FFF8EE"))
             }

@@ -110,7 +110,7 @@ struct AuthView: View {
         }
         .toolbar {
             ToolbarItemGroup(placement: .keyboard) {
-                CharPickerBar(focusedField: $focusedField)
+                CharPickerBar()
                 Spacer()
                 Button("Biqedîne") { focusedField = nil }
             }
