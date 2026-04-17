@@ -11,15 +11,19 @@ Kurdlingo is a Duolingo-inspired mobile app for learning Kurdish, starting with 
 |---|---|---|---|
 | Claude (Staff Manager) | Opus 4.6 | All | Orchestrate, delegate, review deliverables |
 | `researcher` | Haiku (fast) | Tavily + NotebookLM | Literature search, NotebookLM population, Briefing Docs |
-| `frontend` | DeepSeek V3.2 | DeepSeek MCP + Read/Write/Bash | SwiftUI UI/UX, wireframes, character input design |
-| `backend` | Qwen 3 coder 480b | Qwen MCP + Read/Write/Bash | Supabase schema, FSRS algorithm, PoC spec |
+| `frontend` | DeepSeek V3.2 | DeepSeek MCP + Read/Write/Bash | UX design only: wireframes, flows, accessibility specs |
+| `backend` | Qwen 3 coder 480b | Qwen Coder MCP + Read/Write/Bash | All Swift code: SwiftUI views + data layer + FSRS + Supabase |
+| `qa` | Qwen 3.5 | Qwen Brain MCP + Read/Write/Bash | XCTest, accessibility audits, Kurdish localization QA |
+| `devops` | Hunter Alpha 1T | OpenRouter MCP + Read/Write/Bash | CI/CD, Xcode build configs, Fastlane, TestFlight, infra |
 
 **Sub-agent files:** `.claude/agents/` (project-local, not global)
 
 **When to delegate:**
 - Research / literature → `researcher`
-- UI/UX / SwiftUI component design → `frontend`
-- Schema / algorithm / data pipeline → `backend`
+- UI/UX design / wireframes / accessibility specs → `frontend`
+- All Swift implementation (views + data + platform) → `backend`
+- Tests / accessibility / localization validation → `qa`
+- CI/CD, build pipelines, deployment, infra → `devops`
 
 ---
 
@@ -33,6 +37,10 @@ Kurdlingo is a Duolingo-inspired mobile app for learning Kurdish, starting with 
 | SRS algorithm | **FSRS v4** | Outperforms SM-2; no training data needed |
 | Audio | **KurdishTTS.com API** + native recordings | API for bulk; native speaker validates Kurmanji accent |
 | Content format | **JSON/YAML in repo** (MVP) | Simple, version-controlled, Qwen-generatable |
+| Auth | **Supabase Auth** + Sign in with Apple | Built-in; Apple requires SIWA when social login offered |
+| CI/CD | **GitHub Actions + Fastlane** | iOS build, signing (match), TestFlight upload |
+| Web/microservices | **Vercel** | Landing page + KLPT normalization Edge Function |
+| Monitoring | **UptimeRobot + Sentry** | API uptime + iOS crash reporting |
 
 ---
 

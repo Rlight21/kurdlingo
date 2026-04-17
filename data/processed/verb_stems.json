@@ -1,0 +1,602 @@
+[
+  {
+    "lemma": "kuştin",
+    "present_stem": "kuşt",
+    "is_irregular": false,
+    "method": "rule_in"
+  },
+  {
+    "lemma": "rabûn",
+    "present_stem": "rabûn",
+    "is_irregular": false,
+    "method": "no_rule"
+  },
+  {
+    "lemma": "avêtin",
+    "present_stem": "avêt",
+    "is_irregular": false,
+    "method": "rule_in"
+  },
+  {
+    "lemma": "kirin",
+    "present_stem": "kir",
+    "is_irregular": false,
+    "method": "rule_in"
+  },
+  {
+    "lemma": "mirin",
+    "present_stem": "mir",
+    "is_irregular": false,
+    "method": "rule_in"
+  },
+  {
+    "lemma": "şkandin",
+    "present_stem": "şkand",
+    "is_irregular": false,
+    "method": "rule_in"
+  },
+  {
+    "lemma": "şikîn",
+    "present_stem": "şik",
+    "is_irregular": false,
+    "method": "rule_în"
+  },
+  {
+    "lemma": "guhartin",
+    "present_stem": "guhart",
+    "is_irregular": false,
+    "method": "rule_in"
+  },
+  {
+    "lemma": "dadan",
+    "present_stem": "dad",
+    "is_irregular": true,
+    "method": "manual"
+  },
+  {
+    "lemma": "gihiştin",
+    "present_stem": "gihişt",
+    "is_irregular": false,
+    "method": "rule_in"
+  },
+  {
+    "lemma": "ketin",
+    "present_stem": "ket",
+    "is_irregular": false,
+    "method": "rule_in"
+  },
+  {
+    "lemma": "xwendin",
+    "present_stem": "xwend",
+    "is_irregular": false,
+    "method": "rule_in"
+  },
+  {
+    "lemma": "berdan",
+    "present_stem": "berd",
+    "is_irregular": false,
+    "method": "rule_an"
+  },
+  {
+    "lemma": "rûniştin",
+    "present_stem": "rûnişt",
+    "is_irregular": false,
+    "method": "rule_in"
+  },
+  {
+    "lemma": "pejirandin",
+    "present_stem": "pejirand",
+    "is_irregular": false,
+    "method": "rule_in"
+  },
+  {
+    "lemma": "vekirin",
+    "present_stem": "vekir",
+    "is_irregular": false,
+    "method": "rule_in"
+  },
+  {
+    "lemma": "hatin",
+    "present_stem": "ê",
+    "is_irregular": true,
+    "method": "manual"
+  },
+  {
+    "lemma": "girtin",
+    "present_stem": "girt",
+    "is_irregular": false,
+    "method": "rule_in"
+  },
+  {
+    "lemma": "şkestin",
+    "present_stem": "şkest",
+    "is_irregular": false,
+    "method": "rule_in"
+  },
+  {
+    "lemma": "helîn",
+    "present_stem": "hel",
+    "is_irregular": false,
+    "method": "rule_în"
+  },
+  {
+    "lemma": "qebilandin",
+    "present_stem": "qebiland",
+    "is_irregular": false,
+    "method": "rule_in"
+  },
+  {
+    "lemma": "bera dan",
+    "present_stem": "bera d",
+    "is_irregular": true,
+    "method": "manual"
+  },
+  {
+    "lemma": "helandin",
+    "present_stem": "heland",
+    "is_irregular": false,
+    "method": "rule_in"
+  },
+  {
+    "lemma": "jîn",
+    "present_stem": "j",
+    "is_irregular": false,
+    "method": "rule_în"
+  },
+  {
+    "lemma": "gotin",
+    "present_stem": "bêj",
+    "is_irregular": true,
+    "method": "manual"
+  },
+  {
+    "lemma": "pê ve çûn",
+    "present_stem": "pê ve çû",
+    "is_irregular": true,
+    "method": "manual"
+  },
+  {
+    "lemma": "zanîn",
+    "present_stem": "zan",
+    "is_irregular": false,
+    "method": "rule_în"
+  },
+  {
+    "lemma": "qefaltin",
+    "present_stem": "qefalt",
+    "is_irregular": false,
+    "method": "rule_in"
+  },
+  {
+    "lemma": "rijîn",
+    "present_stem": "rij",
+    "is_irregular": false,
+    "method": "rule_în"
+  },
+  {
+    "lemma": "kumişîn",
+    "present_stem": "kumiş",
+    "is_irregular": false,
+    "method": "rule_în"
+  },
+  {
+    "lemma": "bûn",
+    "present_stem": "bû",
+    "is_irregular": true,
+    "method": "manual"
+  },
+  {
+    "lemma": "borîn",
+    "present_stem": "bor",
+    "is_irregular": false,
+    "method": "rule_în"
+  },
+  {
+    "lemma": "dan",
+    "present_stem": "d",
+    "is_irregular": true,
+    "method": "manual"
+  },
+  {
+    "lemma": "nasîn",
+    "present_stem": "nas",
+    "is_irregular": false,
+    "method": "rule_în"
+  },
+  {
+    "lemma": "vedan",
+    "present_stem": "ved",
+    "is_irregular": false,
+    "method": "rule_an"
+  },
+  {
+    "lemma": "çêbûn",
+    "present_stem": "çêbûn",
+    "is_irregular": false,
+    "method": "no_rule"
+  },
+  {
+    "lemma": "hêlan",
+    "present_stem": "hêl",
+    "is_irregular": true,
+    "method": "manual"
+  },
+  {
+    "lemma": "bilîn",
+    "present_stem": "bil",
+    "is_irregular": false,
+    "method": "rule_în"
+  },
+  {
+    "lemma": "li ber bûn",
+    "present_stem": "li ber bûn",
+    "is_irregular": false,
+    "method": "no_rule"
+  },
+  {
+    "lemma": "divê",
+    "present_stem": "divê",
+    "is_irregular": false,
+    "method": "no_rule"
+  },
+  {
+    "lemma": "fitilîn",
+    "present_stem": "fitil",
+    "is_irregular": false,
+    "method": "rule_în"
+  },
+  {
+    "lemma": "xwastin",
+    "present_stem": "xwast",
+    "is_irregular": false,
+    "method": "rule_in"
+  },
+  {
+    "lemma": "xwestin",
+    "present_stem": "xwest",
+    "is_irregular": false,
+    "method": "rule_in"
+  },
+  {
+    "lemma": "weşandin",
+    "present_stem": "weşand",
+    "is_irregular": false,
+    "method": "rule_in"
+  },
+  {
+    "lemma": "herîn",
+    "present_stem": "her",
+    "is_irregular": false,
+    "method": "rule_în"
+  },
+  {
+    "lemma": "dihê",
+    "present_stem": "dihê",
+    "is_irregular": false,
+    "method": "no_rule"
+  },
+  {
+    "lemma": "man",
+    "present_stem": "mîn",
+    "is_irregular": true,
+    "method": "manual"
+  },
+  {
+    "lemma": "tewandin",
+    "present_stem": "tewand",
+    "is_irregular": false,
+    "method": "rule_in"
+  },
+  {
+    "lemma": "lîstin",
+    "present_stem": "lîst",
+    "is_irregular": false,
+    "method": "rule_in"
+  },
+  {
+    "lemma": "bestin",
+    "present_stem": "best",
+    "is_irregular": false,
+    "method": "rule_in"
+  },
+  {
+    "lemma": "ajotin",
+    "present_stem": "ajot",
+    "is_irregular": false,
+    "method": "rule_in"
+  },
+  {
+    "lemma": "kelîn",
+    "present_stem": "kel",
+    "is_irregular": false,
+    "method": "rule_în"
+  },
+  {
+    "lemma": "jê birin",
+    "present_stem": "jê bir",
+    "is_irregular": true,
+    "method": "manual"
+  },
+  {
+    "lemma": "vegerîn",
+    "present_stem": "veger",
+    "is_irregular": false,
+    "method": "rule_în"
+  },
+  {
+    "lemma": "gihandin",
+    "present_stem": "gihand",
+    "is_irregular": false,
+    "method": "rule_in"
+  },
+  {
+    "lemma": "firotin",
+    "present_stem": "firot",
+    "is_irregular": false,
+    "method": "rule_in"
+  },
+  {
+    "lemma": "bar kirin",
+    "present_stem": "bar kir",
+    "is_irregular": false,
+    "method": "rule_in"
+  },
+  {
+    "lemma": "hil kirin",
+    "present_stem": "hil kir",
+    "is_irregular": false,
+    "method": "rule_in"
+  },
+  {
+    "lemma": "ferz kirin",
+    "present_stem": "ferz kir",
+    "is_irregular": false,
+    "method": "rule_in"
+  },
+  {
+    "lemma": "hiştin",
+    "present_stem": "hişt",
+    "is_irregular": false,
+    "method": "rule_in"
+  },
+  {
+    "lemma": "girê dan",
+    "present_stem": "girê d",
+    "is_irregular": false,
+    "method": "rule_an"
+  },
+  {
+    "lemma": "avêtin ser",
+    "present_stem": "avêtin ser",
+    "is_irregular": false,
+    "method": "no_rule"
+  },
+  {
+    "lemma": "hecilîn",
+    "present_stem": "hecil",
+    "is_irregular": false,
+    "method": "rule_în"
+  },
+  {
+    "lemma": "afirand",
+    "present_stem": "afirand",
+    "is_irregular": false,
+    "method": "no_rule"
+  },
+  {
+    "lemma": "xwarin",
+    "present_stem": "xw",
+    "is_irregular": true,
+    "method": "manual"
+  },
+  {
+    "lemma": "pêçan",
+    "present_stem": "pêç",
+    "is_irregular": false,
+    "method": "rule_an"
+  },
+  {
+    "lemma": "velîstin",
+    "present_stem": "velîst",
+    "is_irregular": false,
+    "method": "rule_in"
+  },
+  {
+    "lemma": "pêk hatin",
+    "present_stem": "pêk hat",
+    "is_irregular": false,
+    "method": "rule_in"
+  },
+  {
+    "lemma": "lê hatin",
+    "present_stem": "lê hat",
+    "is_irregular": false,
+    "method": "rule_in"
+  },
+  {
+    "lemma": "standin",
+    "present_stem": "stand",
+    "is_irregular": false,
+    "method": "rule_in"
+  },
+  {
+    "lemma": "vegirtin",
+    "present_stem": "vegirt",
+    "is_irregular": false,
+    "method": "rule_in"
+  },
+  {
+    "lemma": "mêtin",
+    "present_stem": "mêt",
+    "is_irregular": false,
+    "method": "rule_in"
+  },
+  {
+    "lemma": "daxistin",
+    "present_stem": "daxist",
+    "is_irregular": false,
+    "method": "rule_in"
+  },
+  {
+    "lemma": "qilvilîn",
+    "present_stem": "qilvil",
+    "is_irregular": false,
+    "method": "rule_în"
+  },
+  {
+    "lemma": "zan",
+    "present_stem": "z",
+    "is_irregular": false,
+    "method": "rule_an"
+  },
+  {
+    "lemma": "lê bûn",
+    "present_stem": "lê bûn",
+    "is_irregular": false,
+    "method": "no_rule"
+  },
+  {
+    "lemma": "kerixîn",
+    "present_stem": "kerix",
+    "is_irregular": false,
+    "method": "rule_în"
+  },
+  {
+    "lemma": "daûrandin",
+    "present_stem": "daûrand",
+    "is_irregular": false,
+    "method": "rule_in"
+  },
+  {
+    "lemma": "derxistin",
+    "present_stem": "derxist",
+    "is_irregular": false,
+    "method": "rule_in"
+  },
+  {
+    "lemma": "dibe",
+    "present_stem": "dibe",
+    "is_irregular": false,
+    "method": "no_rule"
+  },
+  {
+    "lemma": "nepixandin",
+    "present_stem": "nepixand",
+    "is_irregular": false,
+    "method": "rule_in"
+  },
+  {
+    "lemma": "kişandin",
+    "present_stem": "kişand",
+    "is_irregular": false,
+    "method": "rule_in"
+  },
+  {
+    "lemma": "dest pê kirin",
+    "present_stem": "dest pê kir",
+    "is_irregular": false,
+    "method": "rule_in"
+  },
+  {
+    "lemma": "pê daketin",
+    "present_stem": "pê daket",
+    "is_irregular": false,
+    "method": "rule_in"
+  },
+  {
+    "lemma": "birîn",
+    "present_stem": "bir",
+    "is_irregular": false,
+    "method": "rule_în"
+  },
+  {
+    "lemma": "lê dan",
+    "present_stem": "lê d",
+    "is_irregular": false,
+    "method": "rule_an"
+  },
+  {
+    "lemma": "birin",
+    "present_stem": "bir",
+    "is_irregular": false,
+    "method": "rule_in"
+  },
+  {
+    "lemma": "hêvî kirin",
+    "present_stem": "hêvî kir",
+    "is_irregular": false,
+    "method": "rule_in"
+  },
+  {
+    "lemma": "vehandin",
+    "present_stem": "vehand",
+    "is_irregular": false,
+    "method": "rule_in"
+  },
+  {
+    "lemma": "nivistin",
+    "present_stem": "nivist",
+    "is_irregular": false,
+    "method": "rule_in"
+  },
+  {
+    "lemma": "niqniqandin",
+    "present_stem": "niqniqand",
+    "is_irregular": false,
+    "method": "rule_in"
+  },
+  {
+    "lemma": "pîst lê teng bûn",
+    "present_stem": "pîst lê teng bûn",
+    "is_irregular": false,
+    "method": "no_rule"
+  },
+  {
+    "lemma": "berê xwe dan",
+    "present_stem": "berê xwe d",
+    "is_irregular": false,
+    "method": "rule_an"
+  },
+  {
+    "lemma": "keftin",
+    "present_stem": "keft",
+    "is_irregular": false,
+    "method": "rule_in"
+  },
+  {
+    "lemma": "ragirtin",
+    "present_stem": "ragirt",
+    "is_irregular": false,
+    "method": "rule_in"
+  },
+  {
+    "lemma": "seyirandin",
+    "present_stem": "seyirand",
+    "is_irregular": false,
+    "method": "rule_in"
+  },
+  {
+    "lemma": "hebûn",
+    "present_stem": "hebûn",
+    "is_irregular": false,
+    "method": "no_rule"
+  },
+  {
+    "lemma": "veşartin",
+    "present_stem": "veşart",
+    "is_irregular": false,
+    "method": "rule_in"
+  },
+  {
+    "lemma": "xerpîn",
+    "present_stem": "xerp",
+    "is_irregular": false,
+    "method": "rule_în"
+  },
+  {
+    "lemma": "danîn",
+    "present_stem": "dan",
+    "is_irregular": false,
+    "method": "rule_în"
+  }
+]

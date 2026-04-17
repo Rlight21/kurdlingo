@@ -21,6 +21,8 @@
 9. [ADR-009: Kurmanji-Specific Technical Considerations](#adr-009-kurmanji-specific-technical-considerations)
 10. [ADR-010: CI/CD Pipeline](#adr-010-cicd-pipeline)
 11. [ADR-011: iOS Native Pivot — SwiftUI](#adr-011-ios-native-pivot--swiftui) *(supersedes ADR-001, ADR-003)*
+12. [ADR-012: Kurmanji NLP — KLPT Usage Boundaries](#adr-012-kurmanji-nlp--klpt-usage-boundaries)
+13. [ADR-013: Kurmanji NLP — KurdishHunspell for Spellcheck & Answer Validation](#adr-013-kurmanji-nlp--kurdishhunspell-for-spellcheck--answer-validation)
 
 ---
 
@@ -521,20 +523,37 @@ The Flutter app's locale for Kurmanji content:
 
 ---
 
-## ADR-010: CI/CD Pipeline
+## ADR-010: CI/CD, Deployment, Auth & Monitoring
 
-**Status:** LOCKED
-**Decision Date:** 2026-03-12
+**Status:** UPDATED (supersedes original Flutter/EAS version — see ADR-011 iOS pivot)
+**Decision Date:** 2026-03-14
 
 ### Context
 
-Kurdlingo requires a reliable, automated build and deployment pipeline that enforces code quality, runs tests on every change, and delivers tested builds to testers and stores. The pipeline must support the Flutter codebase, Supabase schema migrations, and content validation. Two environments are needed: staging (for testing) and production (for users).
+Kurdlingo is an iOS-native SwiftUI app (ADR-011). The original ADR-010 specified Flutter + EAS Build, which is now obsolete. This update defines the full CI/CD, deployment, authentication, and monitoring stack for the iOS-native codebase.
 
-### Decision
+### Decisions
 
-**GitHub Actions** for CI (linting, testing, content validation, schema migration checks) combined with **EAS Build** (Expo Application Services from Expo/Meta, also available for non-Expo Flutter) — specifically the **Fastlane** + **GitHub Actions** combination for Flutter app delivery — to build and distribute iOS and Android binaries.
+#### CI/CD — GitHub Actions + Fastlane
 
-More precisely: **GitHub Actions** for all CI steps, and **EAS Build** (via `eas-cli`) for cloud-based iOS and Android builds that do not require local macOS (for iOS signing).
+**GitHub Actions** for all CI stages. **Fastlane** for iOS build automation, code signing, and TestFlight distribution. EAS Build is dropped (Flutter-only).
+
+#### Deployment
+- **iOS app** → Fastlane → TestFlight → App Store
+- **Landing page / KLPT microservice** → **Vercel** (serverless, free tier)
+- **Supabase backend** → Supabase CLI migrations via GitHub Actions
+
+#### Authentication — Supabase Auth (ADR-002, unchanged)
+- Email/password + magic link (built-in)
+- **Sign in with Apple** — required by App Store guidelines when social login is offered
+- **Google Sign-In** — optional MVP feature, via Supabase OAuth
+- `supabase-swift` SDK handles all auth flows natively
+
+#### Monitoring
+- **UptimeRobot** — Supabase API endpoint uptime checks (free tier, 5-min intervals)
+- **Sentry** — iOS crash reporting + performance monitoring (free tier, Swift SDK)
+
+---
 
 ### Branch Strategy
 
@@ -549,9 +568,9 @@ main (protected)
 
 **Rules:**
 - `main` is protected: no direct pushes. All changes via Pull Request.
-- PRs require: 1 approving review + all CI checks green.
-- Feature branches are named `feature/`, `fix/`, `content/`, `chore/` for clarity.
-- Branch is deleted after merge.
+- PRs require: all CI checks green.
+- Feature branches named `feature/`, `fix/`, `content/`, `chore/`.
+- Branch deleted after merge.
 - Release tags follow SemVer: `v1.0.0`, `v1.1.0`, etc.
 
 ### Environments
@@ -559,13 +578,12 @@ main (protected)
 | Aspect | Staging | Production |
 |---|---|---|
 | Supabase project | `kurdlingo-staging` | `kurdlingo-prod` |
-| Supabase URL | Staging project URL | Production project URL |
-| App bundle ID (iOS) | `com.kurdlingo.app.staging` | `com.kurdlingo.app` |
-| App ID (Android) | `com.kurdlingo.app.staging` | `com.kurdlingo.app` |
-| KurdishTTS API key | Staging key (rate-limited) | Production key |
-| EAS profile | `preview` | `production` |
+| App bundle ID | `com.kurdlingo.app.staging` | `com.kurdlingo.app` |
+| KurdishTTS API key | Staging key | Production key |
+| Fastlane lane | `beta` | `release` |
+| Sentry environment | `staging` | `production` |
 
-Environment-specific configuration is injected via **Dart environment variables** (`--dart-define=SUPABASE_URL=...`) at build time. These are set as GitHub Actions secrets and referenced in the EAS `eas.json` build profiles. The Flutter app reads them via `const String.fromEnvironment('SUPABASE_URL')`. No secrets are committed to the repository.
+Swift environment config is injected via Xcode build configurations (`Debug`, `Staging`, `Release`). Secrets stored as GitHub Actions secrets — never committed to the repo.
 
 ### CI/CD Pipeline Stages
 
@@ -574,90 +592,82 @@ PR opened / commit pushed to feature branch
         │
         ▼
 ┌─────────────────────────────────────────────┐
-│  Stage 1: Lint & Format (GitHub Actions)    │
-│  - dart format --check                      │
-│  - dart analyze (zero warnings policy)      │
-│  - flutter test (unit tests)                │
+│  Stage 1: Lint & Test (GitHub Actions)      │
+│  - swift-format --lint                      │
+│  - xcodebuild test (XCTest unit tests)      │
 │  - JSON Schema validation (content files)   │
-│  Duration: ~3 minutes                       │
+│  Duration: ~5 minutes                       │
 └────────────────────┬────────────────────────┘
                      │ (on PR merge to main)
                      ▼
 ┌─────────────────────────────────────────────┐
-│  Stage 2: Integration Tests (GitHub Actions)│
-│  - flutter test integration_test/           │
+│  Stage 2: Integration Tests                 │
+│  - XCUITest on iPhone simulator             │
 │  - Supabase migration dry-run               │
 │    (supabase db push --dry-run)             │
-│  Duration: ~8 minutes                       │
+│  Duration: ~10 minutes                      │
 └────────────────────┬────────────────────────┘
                      │
                      ▼
 ┌─────────────────────────────────────────────┐
-│  Stage 3: Staging Deploy (GitHub Actions)   │
+│  Stage 3: Staging Deploy                    │
 │  - supabase db push (staging project)       │
-│  - eas build --platform all --profile       │
-│    preview (EAS cloud build)                │
-│  - eas submit to TestFlight (iOS)           │
-│  - eas submit to Firebase App Distribution  │
-│    (Android)                                │
-│  Duration: ~15 minutes (EAS cloud)          │
+│  - fastlane beta (archive + TestFlight)     │
+│  - Sentry release upload (dSYMs)            │
+│  Duration: ~15 minutes                      │
 └────────────────────┬────────────────────────┘
                      │ (on release tag push)
                      ▼
 ┌─────────────────────────────────────────────┐
 │  Stage 4: Production Release                │
-│  - supabase db push (production project)    │
-│  - eas build --platform all --profile       │
-│    production                               │
-│  - eas submit to App Store Connect          │
-│  - eas submit to Google Play (internal →    │
-│    production track, manual promotion)      │
+│  - supabase db push (prod — manual gate)    │
+│  - fastlane release (App Store submission)  │
+│  - Sentry release finalized                 │
 │  Duration: ~20 minutes                      │
 └─────────────────────────────────────────────┘
 ```
 
 ### Key GitHub Actions Workflows
 
-**`.github/workflows/ci.yml`** — Runs on every PR and push to `main`:
-- Flutter SDK setup (`subosito/flutter-action@v2`)
-- Dependency install (`flutter pub get`)
-- Code generation (`flutter pub run build_runner build --delete-conflicting-outputs`)
-- Format check, analysis, unit tests
-- Content schema validation (`npx ajv-cli validate`)
+**`.github/workflows/ci.yml`** — Every PR and push to `main`:
+- Xcode setup, SPM resolve
+- `swift-format --lint` (zero warnings policy)
+- `xcodebuild test` unit tests
+- Content JSON schema validation
 
-**`.github/workflows/staging.yml`** — Runs on merge to `main`:
+**`.github/workflows/staging.yml`** — Merge to `main`:
 - Supabase CLI migration (staging)
-- EAS build (preview profile)
-- Distribution to TestFlight / Firebase App Distribution
+- `fastlane beta` — archive, sign with `match`, upload to TestFlight
 
-**`.github/workflows/release.yml`** — Runs on `v*` tag push:
+**`.github/workflows/release.yml`** — `v*` tag push:
 - Supabase CLI migration (production) — manual approval gate via GitHub Environments
-- EAS build (production profile)
-- Store submission
+- `fastlane release` — App Store submission
+
+### Fastlane Setup
+
+- **`match`** — Code signing certificate management (git-based, encrypted repo)
+- **`beta` lane** — Archive + TestFlight upload via App Store Connect API key
+- **`release` lane** — App Store submission with metadata
 
 ### Supabase Schema Migration Workflow
 
-All database schema changes follow this process:
-1. `supabase migration new <name>` creates a timestamped SQL file in `supabase/migrations/`.
-2. The migration is tested locally with `supabase db reset`.
-3. CI runs `supabase db push --dry-run` against staging to validate syntax.
-4. On merge, CI applies the migration to the staging Supabase project.
-5. Production migration is applied only on release, behind a GitHub Environment manual approval gate.
-
-This ensures production schema is never modified by an automated process without explicit human sign-off.
+1. `supabase migration new <name>` creates timestamped SQL in `supabase/migrations/`
+2. Test locally: `supabase db reset`
+3. CI runs `supabase db push --dry-run` against staging
+4. On merge: CI applies to staging Supabase project
+5. Production: behind GitHub Environment manual approval gate
 
 ### Zero-Downtime Migration Policy
 
-FSRS state schema changes must be backwards-compatible for at least one app version (to support users who haven't updated). This means:
-- **Additive changes only** (new columns, new tables) are deployed freely.
-- **Breaking changes** (column renames, type changes) require a multi-step migration with a compatibility shim.
-- Column removals are deferred to the subsequent release after the old app version is no longer supported.
+- **Additive changes only** (new columns, new tables) deploy freely
+- **Breaking changes** require multi-step migration with compatibility shim
+- Column removals deferred until old app version is no longer supported
 
 ### Consequences
 
-- **Positive:** Fully automated quality gates. No manual build steps for testers or store submission. Staging/production isolation. Schema migration version history in Git.
-- **Negative:** EAS Build has a free-tier build queue limit (30 builds/month) — paid plan may be needed for active development periods. iOS builds require Apple Developer Program membership ($99/year) and certificate management in EAS Secrets.
-- **Neutral:** All secrets (Supabase keys, EAS token, Apple certificates, Google Play JSON key) are stored as GitHub Actions secrets and EAS secrets. A secrets audit should be performed before any open-source release of the repository.
+- **Positive:** Native iOS toolchain. No cross-platform build complexity. Fastlane + match is the iOS industry standard. Vercel handles web/microservice deploys independently. Sentry catches crashes that uptime monitors miss.
+- **Negative:** macOS runner required for iOS builds (GitHub Actions `macos-latest` — billed at 10x Linux rate). Apple Developer Program membership required ($99/year). Fastlane `match` needs a private git repo for certificates.
+- **Neutral:** All secrets (Supabase keys, App Store Connect API key, match passphrase, Sentry DSN) stored as GitHub Actions secrets. Secrets audit required before any open-source repository release.
 
 ---
 
@@ -674,7 +684,9 @@ FSRS state schema changes must be backwards-compatible for at least one app vers
 | ADR-007 | Character picker bar for ê î û ç ş | LOCKED |
 | ADR-008 | Offline-first SRS with Drift/SQLite + Supabase sync | LOCKED |
 | ADR-009 | Kurmanji-specific: LTR, Noto Sans, Unicode NFC | LOCKED |
-| ADR-010 | GitHub Actions + EAS Build CI/CD | LOCKED |
+| ADR-010 | GitHub Actions + Fastlane + TestFlight + Vercel + Sentry | UPDATED (2026-03-14) |
+| ADR-012 | KLPT usage boundaries (tokenization/normalization only) | LOCKED |
+| ADR-013 | KurdishHunspell for spellcheck + answer validation; KaiLab + UD Treebank for content | LOCKED |
 
 ---
 
@@ -732,3 +744,103 @@ The following questions are deferred to V2 design and must not block MVP develop
 ---
 
 *This document is the authoritative record of all architectural decisions for Kurdlingo. Changes to any LOCKED decision require a new ADR entry superseding the relevant section, approved by the Staff Manager and Lead Engineer.*
+
+---
+
+## ADR-012: Kurmanji NLP — KLPT Usage Boundaries
+
+**Status:** LOCKED
+**Decision Date:** 2026-03-14
+
+### Context
+
+KLPT (Kurdish Language Processing Toolkit, Ahmadi 2020, ACL NLP-OSS) is the only open-source Python toolkit with Kurmanji support. It was evaluated as a potential tool for:
+1. Verb stem extraction for the curriculum content pipeline
+2. User input validation (spellcheck, normalization) in exercises
+3. On-device morphological analysis in the iOS app
+
+### Decision
+
+**Use KLPT selectively as a backend utility only. Do NOT use it for verb stem extraction or on-device processing.**
+
+| Task | Decision | Rationale |
+|---|---|---|
+| Verb stem extraction (curriculum) | **Kaikki.org JSONL + manual `verb_stems.json`** | KLPT outputs a single `verb_stem` field; does not separate present/past stems as structured data |
+| User input normalization (spellcheck) | **KLPT via Supabase Edge Function** | Handles î/y, û/u ambiguity and Kurdish encoding normalization |
+| On-device / iOS embedding | **Rejected** | Python-only with C++ Hunspell dependency; cannot compile for ARM64 iOS |
+| Future Sorani transliteration | **KLPT deferred to V2** | Latin ↔ Arabic script support exists; out of scope for Kurmanji MVP |
+
+### Rationale
+
+- **Verb stems**: Kurmanji uses a 3-stem verb system (present, past, imperative). KLPT's `stem.analyze()` returns a single `verb_stem` field — insufficient for curriculum generation. The Kaikki.org Wiktionary JSONL dumps contain structured inflection tables (present stem, past stem, conjugated forms) and are better suited for automated extraction.
+- **Backend utility**: KLPT's tokenizer and normalizer correctly handle Kurmanji-specific grapheme ambiguities (î vs y, û vs w) that cause silent bugs in string comparison and exercise answer-checking. Worth deploying as a thin Supabase Edge Function.
+- **License**: CC-BY-SA 4.0 — commercial use permitted; modifications to the lexicon must be shared back.
+
+### Consequences
+
+- **Positive**: Content pipeline stays simple (Kaikki.org → JSON); no Python runtime dependency in the iOS app; KLPT normalization improves exercise answer accuracy.
+- **Negative**: Backend Edge Function adds one more service to maintain. If KurdishHunspell coverage gaps cause false spell-check failures, manual overrides are needed.
+
+### Attribution
+
+If KLPT morphological rules are used in production, attribute: Sina Ahmadi, "KLPT: Kurdish Language Processing Toolkit", NLP-OSS at ACL 2020. License: CC-BY-SA 4.0.
+
+---
+
+## ADR-013: Kurmanji NLP — KurdishHunspell for Spellcheck & Answer Validation
+
+**Status:** LOCKED
+**Decision Date:** 2026-03-14
+
+### Context
+
+Exercise answer validation is a core problem in Kurdlingo. When a user types a Kurmanji word, the app must determine: (a) is the spelling correct? (b) is the lemma/root form a match to the expected answer? Standard string comparison fails for Kurmanji because of diacritic ambiguity (e/ê, i/î, u/û), morphological inflections, and encoding inconsistencies. A morphological validator is required.
+
+KurdishHunspell (Ahmadi 2022, v0.1.1 June 2025) provides the most complete open-source Kurmanji morphological resource: 21,245 word forms, 400+ morphosyntactic rules, POS tags aligned with Universal Dependencies, and both Latin and Arabic script support. It is the underlying resource used by KLPT (ADR-012).
+
+### Decision
+
+**Use KurdishHunspell via a Supabase Edge Function for two purposes:**
+
+1. **Exercise answer validation** — lemmatize user input and compare lemma to expected answer lemma (handles inflection, case, tense variations)
+2. **Typing exercise spellcheck** — on-submit check (not keystroke-by-keystroke) to flag spelling errors before marking an answer wrong
+
+KurdishHunspell is accessed through KLPT's Python API deployed as a Supabase Edge Function (Python runtime). The iOS app sends POST requests to this endpoint.
+
+| Task | Decision |
+|---|---|
+| On-submit answer check (lemma match) | ✅ KurdishHunspell via Edge Function |
+| Real-time keystroke spellcheck | ❌ Too slow for mobile — not implemented |
+| On-device embedding | ❌ Python+C++ cannot compile for ARM64 iOS |
+| Verb stem extraction | ❌ Use verb_stems.json (ADR-012) |
+
+### Rationale
+
+- **Competitor gap**: Neither ZimanGo nor Bimus implement spellcheck in exercises. Morphology-aware answer checking is a differentiator — it allows lenient matching ("dibînim" and "dibînin" both acceptable if the root "bîn" is correct) while still catching genuine errors.
+- **Lexicon size**: 21,245 Kurmanji word forms is sufficient for A1–A2 vocabulary coverage. The native speaker (user) validates edge cases.
+- **License**: CC-BY-SA 4.0 — same as KLPT. Commercial use allowed; lexicon modifications must be shared back.
+- **Actively maintained**: v0.1.1 released June 2025; Zazaki update January 2026. Not abandoned.
+
+### Content Resources — Additional Decisions
+
+Research identified two additional content resources to integrate into the curriculum pipeline:
+
+| Resource | Use | When |
+|---|---|---|
+| **KaiLab Parallel Corpus** (500K Kurdish-English pairs, CC-BY-SA 4.0) | Translation exercises (A2+), vocab in context | Sprint 2 content pipeline |
+| **UD_Kurmanji-MG Treebank** (754 annotated sentences, CC-BY-SA 4.0) | Grammar exercise templates, correct syntax reference | Sprint 2 exercise generation |
+| **KASET Speech Corpus** (147hrs Kurmanji audio, LDC2024S01) | Validate KurdishTTS.com pronunciation accuracy | Pre-launch audio QA |
+
+These are content pipeline tools, not app dependencies. They are used offline during curriculum authoring, not at runtime.
+
+### Consequences
+
+- **Positive**: Morphology-aware answer validation is more learner-friendly (partial credit for inflected forms). No competitor has this. Differentiates Kurdlingo for diaspora learners who know spoken Kurdish but struggle with written forms.
+- **Negative**: Edge Function adds latency (~200–400ms on submit). Must handle graceful degradation if the function is unavailable (fall back to exact string match).
+- **Neutral**: KurdishHunspell coverage for rare vocabulary or sub-dialect forms may be incomplete — native speaker review of false positives/negatives required during QA.
+
+### Attribution
+
+KurdishHunspell: Sina Ahmadi, github.com/sinaahmadi/KurdishHunspell, CC-BY-SA 4.0.
+KaiLab Parallel Corpus: kailab.org/datasets/dataset-3/, CC-BY-SA 4.0.
+UD Kurmanji-MG: universaldependencies.org/kmr/, CC-BY-SA 4.0.

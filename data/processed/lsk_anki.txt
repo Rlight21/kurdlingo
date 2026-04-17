@@ -1,0 +1,1938 @@
+DLI KURMANJI LSK ANKI DECK — Defense Language Institute
+Source: Kurmanji Kurdish LSK / DLI (Anki deck — US Defense Language Institute)
+Total vocab: 160 | Total sentences: 590
+
+=== VOCABULARY ===
+
+EN: Good day. | KU: Roj baş.
+EN: Good day. | KU: Roj baş.
+EN: Good morning. | KU: Spêde baş.
+EN: Good evening. | KU: Êvar baş.
+EN: How are you? | KU: Çawan î?
+EN: What's your name? | KU: Navê te çi ye?
+EN: Welcome. | KU: Bixêr hatî.
+EN: Good-bye. (leaving) | KU: Bi xatirê te!
+EN: Good-bye. (remaining) | KU: Bixêr biçî!
+EN: Thank you. | KU: Spas dikim.
+EN: You're welcome. | KU: Spas xweş.
+EN: Enjoy your meal! | KU: Noşî can be.
+EN: Excuse me. | KU: Li min biborîne.
+EN: Pardon me. | KU: Qusûrê mebîne.
+EN: Please. | KU: Kerem bike.
+EN: No, thank you. | KU: Na, spas dikim.
+EN: May I enter? | KU: Ez dikarim bikevim hundurî?
+EN: Please come in. | KU: Kerem bike, were hundurî.
+EN: Please wait. | KU: Ji kerema xwe, li bendê bimîne.
+EN: Yes. | KU: Erê.
+EN: No. | KU: Na.
+EN: OK. | KU: Baş e.
+EN: Maybe. | KU: Belkî.
+EN: No problem. | KU: Çi nîne.
+EN: Are you ready? | KU: Tu amade yî?
+EN: One minute, please. | KU: Deqek, ji kerema xwe.
+EN: Is this right? | KU: Ev rast e?
+EN: No, that's wrong. | KU: Na, çewt e.
+EN: Are you sure? | KU: Tu piştrast î?
+EN: Have some tea. | KU: Çayê vexwe.
+EN: Boil the water. | KU: Avê bikelîne.
+EN: I speak Zazaki. | KU: Ez Zazakî dizanim.
+EN: Do you understand? | KU: Fam dikî?
+EN: I don't understand. | KU: Fam nakim.
+EN: Please speak slowly. | KU: Ji kerema xwe, hêdî hêdî biaxive.
+EN: Please repeat. | KU: Ji kerema xwe, dubare bike.
+EN: I don't know. | KU: Nizanim.
+EN: Follow our orders! | KU: Fermanên me bi cih bîne!
+EN: Stop! | KU: Raweste!
+EN: Don't shoot! | KU: Agir meke!
+EN: Drop your weapon! | KU: Çeka xwe deyne!
+EN: Hands up! | KU: Destên xwe bilind bike!
+EN: Surrender! | KU: Radest be!
+EN: Come here! | KU: Were virê!
+EN: Go! | KU: Here!
+EN: Lie down! | KU: Bikeve erdê!
+EN: Get up! | KU: Rabe!
+EN: Don't move! | KU: Melive!
+EN: Where? | KU: Li kûderê?
+EN: There. | KU: Li wê derê.
+EN: When? | KU: Kengî?
+EN: Tonight. | KU: Îşev.
+EN: Who? | KU: Kî?
+EN: Who are you? | KU: Tu kî yî?
+EN: What? | KU: Çi?
+EN: What is this? | KU: Ev çi ye?
+EN: Why? | KU: Çima?
+EN: Near the base. | KU: Nêzîkî bingehê.
+EN: What's your rank? | KU: Payeya te çi ye?
+EN: I'm an officer. | KU: Ez efser im.
+EN: Beware of snipers. | KU: Li dijî segvanan hişyar be.
+EN: How much? | KU: Çend?
+EN: It's 60 liras. | KU: 60 lîre ye.
+EN: Do not touch. | KU: Dest lê mede.
+EN: That's not enough. | KU: Ew bes nîne.
+EN: That's too expensive. | KU: Ew gelek giranbiha ye.
+EN: Today. | KU: Îro.
+EN: Tomorrow. | KU: Sibe.
+EN: Yesterday. | KU: Duhî.
+EN: It's one o'clock. | KU: Saet yek e.
+EN: See you soon. | KU: Di demeke nêz de hev bibînin.
+EN: Let's meet later. | KU: Bila em dû re werin cem hev.
+EN: Since 1997. | KU: Ji 1997an û pê de.
+EN: Two hours. | KU: Du saetan.
+EN: Are there taxis? | KU: Texsî hene?
+EN: No weapons. | KU: Çek qedexe ne!
+EN: Obey traffic signs. | KU: Li gorî nîşanên trafîkê bike.
+EN: Road is closed. | KU: Rê girtî ye.
+EN: Pay attention! | KU: Bala xwe bide!
+EN: Enter. | KU: Bikeve hundurî.
+EN: Danger! | KU: Talûke!
+EN: It is contaminated. | KU: Qilêrî ye.
+EN: We have latrines. | KU: Avdestxaneyên me hene.
+EN: Pull over. | KU: Bikişîne kenarî.
+EN: Slow down. | KU: Lezahiya xwe kêm bike.
+EN: Stop the vehicle. | KU: Amyarê rawestîne.
+EN: Stay over there. | KU: Li wê derê bisekine.
+EN: Stay here. | KU: Li virê bisekine.
+EN: Come with me. | KU: Bi min re were.
+EN: You are next. | KU: Piştî wî tu yî.
+EN: Move slowly. | KU: Hêdî hêdî bilive.
+EN: Move quickly. | KU: Zû zû bilive.
+EN: Form a line. | KU: Rêzekê pêk bînin.
+EN: Raise your hands. | KU: Destên xwe bilind bike.
+EN: To work. | KU: Ser karî.
+EN: My personal things. | KU: Tiştên min ên kesane.
+EN: Islam. | KU: Îslam.
+EN: Do not remove. | KU: Dermexe!
+EN: Do not move. | KU: Melive!
+EN: Answer the questions. | KU: Pirsan bibersivîne.
+EN: Tell me. | KU: Bibêje min.
+EN: I can't tell. | KU: Ez nikanim bibêjim.
+EN: I am thirsty. | KU: Ez tî me.
+EN: Have some water. | KU: Hindik avê vexwe.
+EN: Sit down. | KU: Rûne.
+EN: Get up. | KU: Rabe.
+EN: Farmer. | KU: Cotkar.
+EN: Surveillance. | KU: Raçavî.
+EN: Wan. | KU: Wan.
+EN: Are you married? | KU: Tu zewicî yî?
+EN: I am single. | KU: Ez bêkar im.
+EN: Grey and green. | KU: Gewr û kesk.
+EN: Very fast. | KU: Gelek bilez.
+EN: Where was it? | KU: Li kûderê bû?
+EN: Was anyone hurt? | KU: Tu kes birîndar bû?
+EN: A week ago. | KU: Berî hefteyekê.
+EN: A month ago. | KU: Berî mehekê.
+EN: They had rucksacks. | KU: Çanteya wan a piştê hebû.
+EN: I'm a doctor. | KU: Ez doxtor im.
+EN: Please help me! | KU: Ji kerema xwe alîkariya min bike!
+EN: Are you okay? | KU: Tu baş î?
+EN: Open your eyes. | KU: Çavên xwe veke.
+EN: Relax. | KU: Aram be.
+EN: Lie still. | KU: Bêliv razê.
+EN: Are you injured? | KU: Tu birîndar î?
+EN: Does this hurt? | KU: Ev diêşîne?
+EN: Point to it. | KU: Destnîşan bike.
+EN: Can you move? | KU: Tu dikanî bilivî?
+EN: Do you smoke? | KU: Cixarê dikêşînî?
+EN: North. | KU: Bakur.
+EN: South. | KU: Başûr.
+EN: West. | KU: Rojava.
+EN: East. | KU: Rojhilat.
+EN: These are caves. | KU: Ev şikeft in.
+EN: South of ... | KU: Başûrê ...
+EN: West of ... | KU: Rojavayê ...
+EN: East of ... | KU: Rojhilatê ...
+EN: North of ... | KU: Bakurê ...
+EN: Get down! | KU: Bikeve xwar!
+EN: Stay back! | KU: Paş de bisekine!
+EN: Get back! | KU: Paş ve here!
+EN: Keep out! | KU: Li dervê bimîne!
+EN: Beware! | KU: Hişyar be!
+EN: Be careful! | KU: Baldar be!
+EN: Do not enter! | KU: Mekeve hundurî!
+EN: Go around. | KU: Li dor ve here.
+EN: Keep away! | KU: Dûr bisekine!
+EN: Halt! | KU: Raweste!
+EN: Everybody out! | KU: Herkes derkeve!
+EN: Evacuate the area! | KU: Vê dorhêlê vala bikin!
+EN: Hurry up! | KU: Zû bike!
+EN: Everybody freeze! | KU: Tu kes nelive!
+EN: Clean your pistol. | KU: Demançeya xwe paqij bike.
+EN: Load your rifle. | KU: Tifinga xwe dagire.
+EN: Throw the grenade. | KU: Narincokê bavêje.
+EN: Identify your target. | KU: Armanca xwe biçespîne.
+EN: Use your sights. | KU: Nîşangehê bi kar bîne.
+EN: Rack the bolt! | KU: Fîşengê bide ber dêv!
+EN: Fire! | KU: Agir bike!
+EN: Cease fire! | KU: Agir bibeste!
+
+=== SENTENCES ===
+
+EN: How are you? Are you well?
+KU: Çawan î? Baş î?
+
+EN: I'm fine, thanks, and you?
+KU: Baş im, spas. Tu çawan î?
+
+EN: I'm fine, too, thank you.
+KU: Ez jî baş im, spas dikim.
+
+EN: My name is John.
+KU: Navê min John e.
+
+EN: Nice to meet you.
+KU: Bi naskirina te dilxweş bûm.
+
+EN: We will see each other tomorrow.
+KU: Em dê sibe hev bibînin.
+
+EN: Thank you very much.
+KU: Gelek spas dikim.
+
+EN: Permit me/allow me to ...
+KU: Destûrê bide ku ez ...
+
+EN: This is for you.
+KU: Ev ji bo te ye.
+
+EN: It was not necessary.
+KU: Hêç gerek ne bû.
+
+EN: No, you may not enter.
+KU: Na, tu nikarî bikevî hundurî.
+
+EN: Who is this man?
+KU: Ev mêr kî ye?
+
+EN: Who is this woman?
+KU: Ev jin kî ye?
+
+EN: Is this your child?
+KU: Ev zarokê te ye?
+
+EN: Do you have ...?
+KU: Te ... heye?
+
+EN: Yes, I have ....
+KU: Erê, min ... heye.
+
+EN: Is the food fresh?
+KU: Ev xwarin taze ye?
+
+EN: This food is spoiled.
+KU: Ev xwarin genû bûye.
+
+EN: Is this lamb or beef?
+KU: Ev goştê berxan e yan goştê golikan e?
+
+EN: This is lamb meat.
+KU: Ev goştê berxan e.
+
+EN: What kind of fruit is this?
+KU: Ev çi cûre mêwe ye?
+
+EN: This is an apple.
+KU: Ev sêv e.
+
+EN: Would you like some more?
+KU: Tu pirtir dixwazî?
+
+EN: No, thank you, I ate.
+KU: Na, spas dikim, min xwar.
+
+EN: Thank you, food was very good.
+KU: Spas dikim, ev xwarin gelek xweş bû.
+
+EN: Is this water safe to drink?
+KU: Ev av tê vexwarin?
+
+EN: We need potable water.
+KU: Ji me re ava vewxwerbar gerek e.
+
+EN: Where can I wash my hands?
+KU: Li kûderê dikarim destên xwe bişom?
+
+EN: Where is the latrine?
+KU: Avdestxane li kûderê ye?
+
+EN: Do you speak English?
+KU: Inglîzî dizanî?
+
+EN: I don't speak English.
+KU: Ez Inglîzî nizanim.
+
+EN: Does anyone here speak English?
+KU: Kes li virê Inglîzî dizane?
+
+EN: I don't speak Kurmanji (Kurdish).
+KU: Ez Kurmancî nizanim.
+
+EN: What language do you speak?
+KU: Çi zimanî dizanî?
+
+EN: I speak Kurmanji (Kurdish).
+KU: Ez Kurmancî dizanim.
+
+EN: I need an interpreter.
+KU: Ji min re wergêr divê.
+
+EN: The interpreter is coming.
+KU: Wergêr tê.
+
+EN: Where is the interpreter?
+KU: Wergêr li kûderê ye?
+
+EN: Stop or I'll shoot!
+KU: Raweste yan agir dikim!
+
+EN: Put your weapon down!
+KU: Çeka xwe deyne jêr!
+
+EN: Move to the right!
+KU: Bi rastê ve here!
+
+EN: Move to the left!
+KU: Bi çepê ve here!
+
+EN: Who is in charge?
+KU: Kî berpirsiyarê we ye?
+
+EN: He is in charge.
+KU: Ew berpirsiyarê me ye.
+
+EN: We are coalition forces.
+KU: Em hêzên hevpeyman in.
+
+EN: This is a grenade.
+KU: Ev narincok e.
+
+EN: Do you need ...?
+KU: Ji te re ... gerek e?
+
+EN: Can someone assist us?
+KU: Kes dikare alîkariya me bike?
+
+EN: Where is the airfield?
+KU: Firokgeh li kûderê ye?
+
+EN: Where is the enemy camp?
+KU: Baregeha dijminan li kûderê ye?
+
+EN: Do you have any ammunition?
+KU: Te berûbarûd heye?
+
+EN: My magazine is empty.
+KU: Carcûra min vala ye.
+
+EN: Where are the barracks?
+KU: Leşkergeh li kûderê ye?
+
+EN: Who is your leader?
+KU: Serdarê we kî ye?
+
+EN: He is our commander.
+KU: Ew qumandanê me ye.
+
+EN: Are you a soldier?
+KU: Tu leşker î?
+
+EN: Watch out for explosives.
+KU: Hişyarî teqemeniyan be.
+
+EN: Put your tent up here.
+KU: Çadira xwe li virê vegire.
+
+EN: Stay with your unit.
+KU: Li cem yekîneya xwe bimîne.
+
+EN: Do you take U.S. dollars?
+KU: Tu dolarê Emerîkayî digirî?
+
+EN: I don't have any liras.
+KU: Min lîre tune ye.
+
+EN: Do you have more?
+KU: Te pirtir heye?
+
+EN: This is all I have.
+KU: Di destê min de hemû ev e.
+
+EN: May I touch this?
+KU: Ez dikarim dest lê bidim?
+
+EN: Do you have change?
+KU: Te pareyê hûr heye?
+
+EN: I need exact change.
+KU: Divê pare tam be.
+
+EN: That's a good deal.
+KU: Bazariyeke baş e.
+
+EN: I'll take that, please.
+KU: Ez dê wê bigirim, ji kerema te.
+
+EN: Is this the correct amount?
+KU: Ev yekûn rast e?
+
+EN: What time is it?
+KU: Saet çend e?
+
+EN: It's at half past three.
+KU: Di saet sê û nîvan de ye.
+
+EN: I'm busy right now.
+KU: Ez vê gavê mijûl im.
+
+EN: I'll see you in an hour.
+KU: Ez dê te piştî saetekê bibînim.
+
+EN: How long have you been in the military?
+KU: Ji kengî ve leşkeriyê dikî?
+
+EN: When is the briefing?
+KU: Civîn kengî ye?
+
+EN: How long was the meeting?
+KU: Civîn çend dirêj bû?
+
+EN: We have to set up storage locations for supply materials in the area.
+KU: Gerek e em li vê deverê barxaneyan ji bo tedarikan damezirînin.
+
+EN: Are there any railroad tracks in this area?
+KU: Li vê deverê xeta trênan heye?
+
+EN: The nearest railroad tracks run through the city.
+KU: Xeta trênan a nêzîktirîn di bajêr re diçe.
+
+EN: Do you have transportation facilities in this area?
+KU: Li vê deverê xizmetên veguhastinê hene?
+
+EN: We have access to buses, minibuses, taxis, shared taxis, and trains.
+KU: Me xizmetên otobus û minîbus û texsî û dolmîş û trênan hene.
+
+EN: Can you use these roads during the winter?
+KU: Hûn dikarin zivistanan van rêyan bi kar bînin?
+
+EN: In the winter the roads can be icy and dangerous.
+KU: Zivistanan ev rê qeşagirtî û bitalûke dibin.
+
+EN: Are there trucking companies nearby?
+KU: Li nêzîkî vê derê dezgehên veguhêzker hene?
+
+EN: There is one trucking company in our town.
+KU: Dezgeheke veguhêzker li bajarê me heye.
+
+EN: Do you have any machinery for road-building and repair?
+KU: Makîneyên we ji bo avakirin û çêkirina rêyan hene?
+
+EN: Our equipment is out of date.
+KU: Amûrên me kevn in.
+
+EN: Who is in charge of repairing the roads?
+KU: Kî ji çêkirina rêyan berpirsiyar e?
+
+EN: The city is responsible for repairing the roads.
+KU: Şaredarî ji çêkirina rêyan berpirsiyar e.
+
+EN: We will provide assistance in building roads at this location.
+KU: Em dê ji bo avakirina rêyan a li vê derê alîkarî bikin.
+
+EN: What is the weight limit of this road?
+KU: Li ser vê rêyê sînora giraniyê çend e?
+
+EN: Are there any airports nearby?
+KU: Li nêzîkî vê derê balafirgeh heye?
+
+EN: We have one major airport and two smaller airports in the area.
+KU: Me balafirgeheke sereke û du balafirgehên biçûk li vê herêmê hene.
+
+EN: Are there any landing fields for smaller aircraft nearby?
+KU: Li nêzîkî vê derê ji bo balafirên biçûk nîşgeh heye?
+
+EN: There is a landing field just north of the airport.
+KU: Hema li bakurê balafirgehê nîşgehek heye.
+
+EN: Is the traffic heavy in this area?
+KU: Li vê herêmê trafîk xirab e?
+
+EN: Yes, this is a high-traffic area.
+KU: Erê, li vê herêmê gelek trafîk heye.
+
+EN: Can you provide a road map of this area?
+KU: Tu dikarî nexşeya rêyan a vê herêmê peyda bikî?
+
+EN: Yes, we have a local map showing major and minor roads.
+KU: Erê, nexşeya me ya herêmî ya ku rêyên sereke û yên biçûk nîşan dide heye.
+
+EN: Are there bus lines or trains to travel to other places?
+KU: Xetên otobus yan trênan hene ku mirov geşt bike cihên din?
+
+EN: There are buses and trains that travel throughout Kurdistan.
+KU: Otobus û trênên ku diçin her dera Kurdistanê hene.
+
+EN: Taxis are available in high-traffic areas.
+KU: Texsî li herêmên bi trafîk hene.
+
+EN: How many people own motor vehicles in this area?
+KU: Li vê herêmê çend kesan amyarên motordar hene?
+
+EN: Approximately one-third of the residents own a motor vehicle.
+KU: Bi nêzîkî yekî ji sê şêniyan amyara motordar heye.
+
+EN: In smaller towns, many people use the minibuses.
+KU: Li bajarên biçûk gelek kes minîbusan bi kar tînin.
+
+EN: What should I do if the convoy is attacked?
+KU: Eger êrîş li karwanî were kirin, ez çi bikim?
+
+EN: Do not stop if the convoy is attacked.
+KU: Eger êrîş li karwanî were kirin, rameweste.
+
+EN: How far should I drive before stopping?
+KU: Çend dûr biajom berî ku rawestim?
+
+EN: Drive a minimum of 3 km (1.86 miles) before stopping.
+KU: Bi kêmî ve 3 km biajo berî ku rawestî.
+
+EN: What is the following distance on the open highway?
+KU: Dûrahiya lipaşçûnê di papûra vekirî de çend e?
+
+EN: Following distance is 100 m (328 ft) on the open highway.
+KU: Dûrahiya lipaşçûnê di papûra vekirî de 100 m ye.
+
+EN: When stopped on the road, keep enough space between vehicles to drive around if required.
+KU: Eger li rêyê de werî rawestandin, di nav amyaran de bes cih bihêle ku, eger gerek be, li dor wan biajoyî.
+
+EN: If you lose sight of the convoy, slow down and follow the next military truck that passes.
+KU: Eger ji karwanî bimînî, hêdî be û bikeve pey kamyona leşkerî ya yekemîn a ku derbas dibe.
+
+EN: It is important to know how to change tires and have the proper tools.
+KU: Giring e ku mirov bizane çawa tekeran biguhêrîne û amûrên mirovî yên guncaw hebin.
+
+EN: No littering or dumping trash on military camps or staging areas!
+KU: Li kampa leşkerî û cihên kombûnê gilêş avêtin qedexe ye!
+
+EN: What if a truck breaks down?
+KU: Eger kamyonek xirab bibe?
+
+EN: Drive around any broken-down truck in the convoy.
+KU: Li dor kamyona xirabûyî ya di karwên de biajo.
+
+EN: When do I fuel my vehicle?
+KU: Kengî neftê têxim amyara xwe?
+
+EN: Fuel your vehicle every time the vehicle stops.
+KU: Her cara ku amyara te raweste neftê têxe amyara xwe.
+
+EN: Food is provided at some military camps when available.
+KU: Eger hebe, li hinde kampên leşkerî de xwarin tê dan.
+
+EN: What should I bring on the convoy?
+KU: Ez çi li gel xwe bînim karwanî?
+
+EN: Bring plenty of food and water with you.
+KU: Li gel xwe gelek av û xwarinê bîne.
+
+EN: What if I have to stop and the convoy continues without me?
+KU: Eger gerek be ez rawestim û karwan bê min berdewam bike?
+
+EN: If you have to stop for any reason and the convoy continues, wait for help from the military.
+KU: Eger gerek be tu ji ber sedemekê rawestî û karwan berdewam bike, li hêviya alîkariya ji leşkerî bimîne.
+
+EN: What will the military do if the convoy continues without my vehicle?
+KU: Leşker dê çi bike eger karwan bê amyara min berdewam bike?
+
+EN: They will escort you back into position.
+KU: Ew dê te bibin asûna te.
+
+EN: No fighting or arguing with any other driver over position in convoy.
+KU: Ji ber asûna di karwên de bi ajovanekî din re şer kirin yan devjenî kirin qedexe ye.
+
+EN: Drive in a single line.
+KU: Li ser xetekê biajo.
+
+EN: Should I assist a broken-down truck?
+KU: Alîkariya kamyona xirabûyî bikim?
+
+EN: Bobtail drivers should be prepared to stop and assist broken-down trucks.
+KU: Bikarhênerên forklîftan amade bin ku ji bo alîkariya kamyonên xirabûyî rawestin.
+
+EN: What if I have a problem with another driver?
+KU: Eger gelşa min bi ajovanekî din re hebe?
+
+EN: Report any problems with other drivers to the convoy commander.
+KU: Gelşên bi ajovanên din re ji qumandarê karwên re ragihîne.
+
+EN: No drug or alcohol use while driving.
+KU: Li ajotinê tiryak û alkol qedexe ne.
+
+EN: Loads, straps, chains, and tires are the driver's responsibility.
+KU: Bar û qayîş û zincîr û teker berpirsiyariya ajovan in.
+
+EN: What does this traffic sign mean?
+KU: Maneya vê nîşana trafîkê çi ye?
+
+EN: It's a street sign.
+KU: Nîşana kolanan e.
+
+EN: What is the speed limit?
+KU: Sînora lezahiyê çend e?
+
+EN: It's 60 kilometers (37 miles) per hour.
+KU: Di saetê de 60 kîlometre ye.
+
+EN: Can I make a U-turn here?
+KU: Ez dikarim vegera U bikim?
+
+EN: No, it's one way.
+KU: Na, yekalî ye.
+
+EN: Why are we turning around?
+KU: Em çima vedigerin?
+
+EN: This is the wrong way.
+KU: Ev rê ya çewt e.
+
+EN: Obey the speed limit.
+KU: Li gorî sînora lezahiyê bike.
+
+EN: Yield to oncoming traffic.
+KU: Rê bide trafîka li hemberî.
+
+EN: What is the condition of your water supply?
+KU: Rewşa dabîna we ya avê çawa ye?
+
+EN: Is the facility nearby?
+KU: Sazî nêzîk e?
+
+EN: There is a power plant near the river.
+KU: Santrala elektrîkê li nêzîkî robarî heye.
+
+EN: Could you fix our sewage system?
+KU: Tu dikarî pergala me ya kêzînê çê bikî?
+
+EN: We will try to fix the problem.
+KU: Em dê hewl bidin vê gelşê çareser bikin.
+
+EN: Who have you contacted to assess the problem?
+KU: Ji bo hilsengandina vê gelşê we bi kê re têkilî daniye?
+
+EN: An inspector is coming.
+KU: Venêrek tê.
+
+EN: Is there a veterinarian?
+KU: Baytar heye?
+
+EN: How many people operate the system?
+KU: Çend kes vê pergalê dixebitînin?
+
+EN: It is not functioning.
+KU: Kar nake.
+
+EN: How many people live in this area?
+KU: Çend kes li vê herêmê dijîn?
+
+EN: What is the status of your natural gas supply?
+KU: Rewşa dabîna gaza we ya xwezayî çawa ye?
+
+EN: Where do you get your electricity?
+KU: Elektrîka xwe ji kûderê digirin?
+
+EN: The herds that graze in this area are in danger.
+KU: Naxirên ku li vê herêmê diçêrin di talûkê de ne.
+
+EN: What problems in the neighborhood can we help you with?
+KU: Em dikarin bi çi gelşên taxê alîkariya we bikin?
+
+EN: We have trouble with our water and heating systems.
+KU: Gelşa me bi pergala me ya avê û ya germkirinê re heye.
+
+EN: How many water wells are there in the area?
+KU: Çend bîrên avê li vê herêmê hene?
+
+EN: How is water supplied to households?
+KU: Av ji malan re çawa tê belavkirin?
+
+EN: There is a pumping station near the river.
+KU: Nêzîkî robarî avkêş heye.
+
+EN: Is the water treated with chemicals?
+KU: Av ji kirariya bi bûjenên kîmyewî derbas bûye?
+
+EN: No, the water is cleaned with sedimentation.
+KU: Na, av bi dapalandinê tê paqijkirin.
+
+EN: Do you have indoor plumbing?
+KU: Di malan de tesîsata avê heye?
+
+EN: How far is the latrine from the water well?
+KU: Avdestxane ji bîrê çend dûr e?
+
+EN: It is far away.
+KU: Dûr e.
+
+EN: Is gas used for cooking and heating?
+KU: Ji bo çêkirina xwarinan û germkirinê gaz tê bikaranîn?
+
+EN: Yes, there are gas pipes near here.
+KU: Erê, boriyên gazê li nêzîkî virê hene.
+
+EN: Do you use propane tanks?
+KU: Hûn tûpê gazê bi kar tînin?
+
+EN: Yes, the supplier is near the factory.
+KU: Erê, peydeker li nêzîkî kargehê ye.
+
+EN: How many radios and TVs are in this area?
+KU: Li vê herêmê çend radyo û televîzyon hene?
+
+EN: Most houses have a radio and a TV.
+KU: Li piraniya malan radyo û televîzyon hene.
+
+EN: Do you have a public announcement system?
+KU: Pergaleke we ji bo danîna daxuyaniyên giştî heye?
+
+EN: There is a loudspeaker in the marketplace.
+KU: Li qada bazarê dengweş heye.
+
+EN: Where do you post announcements?
+KU: Hûn daxuyaniyan li kûderê dahênin?
+
+EN: We don't have one central place to post announcements.
+KU: Cihekî me yê navendî ji bo weşana daxuyaniyan tune ye.
+
+EN: Who distributes the fliers?
+KU: Kî belavokan belav dike?
+
+EN: The newspaper deliverymen distribute the fliers.
+KU: Belavkerê rojnameyan belavokan belav dike.
+
+EN: Do you have a radio station in this area?
+KU: Li vê herêmê weşangeha radyoyê heye?
+
+EN: We have one local radio station with a strong signal.
+KU: Yek weşangeha me ya radyoyê ya bi pêlên xurt heye.
+
+EN: Where do you buy a newspaper?
+KU: Mirov ji kûderê rojnamê dikire?
+
+EN: Is there a local newspaper?
+KU: Rojnameyeke herêmî heye?
+
+EN: Do you receive fliers?
+KU: Belavokan werdigirî?
+
+EN: Is there a news agency representative nearby?
+KU: Li cihekî nêz niwînerekî navenda nûçeyan heye?
+
+EN: Is there an information center?
+KU: Şêwirgeh heye?
+
+EN: Who confiscated the land?
+KU: Kê dest daniye ser axê?
+
+EN: The government took the land.
+KU: Dewletê dest daniye ser axê.
+
+EN: Who now occupies your farm?
+KU: Çewlika te nika di destê kê de ye?
+
+EN: The opposing tribe occupies it.
+KU: Di destê aşîreta dijber de ye.
+
+EN: Do you have documentation?
+KU: Belgeya te heye?
+
+EN: No, the tribal leader took it away.
+KU: Na, axayî ew girt.
+
+EN: Can you help me get my land back?
+KU: Tu dikarî alîkariya min bikî ku ez axa xwe şûnda bigirim?
+
+EN: I will contact the appropriate authorities to investigate this matter.
+KU: Ez dê ji bo lêkolîna vê barê bi rayedarên guncaw re têkilî dahênim.
+
+EN: What is the land currently used for?
+KU: Vê gavê ax ji bo çi tê bikaranîn?
+
+EN: It is used as an artillery range.
+KU: Wek qada çek berdanê tê bikaranîn.
+
+EN: Who has the title?
+KU: Tapû li ser navê kê ye?
+
+EN: You must allow the local authorities to conduct their investigation.
+KU: Gerek e bihêlî rayedarên cihkî lêkolînên xwe bikin.
+
+EN: You must go to the base and speak with an interpreter.
+KU: Gerek e ku tu biçî bingehê û bi wergêrekî re biaxivî.
+
+EN: What is the condition of the property?
+KU: Rewşa milkê çawa ye?
+
+EN: The building is run-down, but occupied.
+KU: Avahî kavil e, lê mirov tê de rûdinin.
+
+EN: Who can I talk to about the damage?
+KU: Ez dikarim bi kê re li ser zerarê biaxivim?
+
+EN: Let me put you in contact with someone who can help you.
+KU: Ez te bişînim cem kesekî ku dikare alîkariya te bike.
+
+EN: What happened to your car?
+KU: Çi bi tirimbêla te ve hat?
+
+EN: A CF (Civilian Forces) vehicle damaged my car.
+KU: Amyara hêzên sivîl zerar li tirimbêla min da.
+
+EN: Where is your car right now?
+KU: Tirimbêla te nika li kûderê ye?
+
+EN: It is still at the location of the accident.
+KU: Hêjî li cihê qezayê de ye.
+
+EN: Where did the accident happen?
+KU: Qeza li kûderê çêbû?
+
+EN: It happened near the village.
+KU: Li nêzîkî gundî çêbû.
+
+EN: How can I be compensated?
+KU: Ziyana min çawa tê jibartin?
+
+EN: In order to be compensated for damages, you must fill out this document.
+KU: Ji bo jibartina ziyana te gerek e tu vê belgeyê tijî bikî.
+
+EN: Show me your car registration.
+KU: Destûrnameya tirimbêla xwe nîşan bide min.
+
+EN: Can you bring your car here?
+KU: Tu dikarî tirimbêla xwe bînî virê?
+
+EN: My car is not drivable.
+KU: Tirimbêla min nayê ajotin.
+
+EN: The accident happened this afternoon.
+KU: Qeza îro paşnîvro çêbû.
+
+EN: I appreciate your patience.
+KU: Ji bo bisemaxiya te spas dikim.
+
+EN: Do you have an identity card?
+KU: Nasnameya te heye?
+
+EN: What is your leader's name?
+KU: Navê serdarê te çi ye?
+
+EN: Our leader's name is Baran.
+KU: Navê serdarê me Baran e.
+
+EN: Please write down his name.
+KU: Ji kerema xwe navê wî binivîsîne.
+
+EN: Are there schools here for the children?
+KU: Li virê ji bo zarokan xwendegeh hene?
+
+EN: Yes, there are primary and secondary schools.
+KU: Erê, xwendegehên seretayî û navîn û amadeyî hene.
+
+EN: Is there a water well?
+KU: Bîra avê heye?
+
+EN: Yes, the town has two wells.
+KU: Erê, li bajarokî du bîrên avê hene.
+
+EN: Are there any engineers?
+KU: Endazyar hene?
+
+EN: There are a number of engineers in town.
+KU: Li bajarokî çendik endazyar hene.
+
+EN: Are there any teachers?
+KU: Mamoste hene?
+
+EN: Yes, we have both primary and secondary school teachers.
+KU: Erê, mamosteyên xwendegehên seretayî û navîn û amadeyî hene.
+
+EN: Who is responsible for public safety here?
+KU: Kî li virê ji ewlekariya giştî berpirsiyar e?
+
+EN: The local administration is responsible for public safety.
+KU: Rêveberiya herêmî ji ewlekariya giştî berpirsiyar e.
+
+EN: Do you have fire-fighting equipment?
+KU: We amûrên agirkujiyê hene?
+
+EN: Why am I being stopped?
+KU: Ez çima têm rawestandin.
+
+EN: You are breaking the curfew.
+KU: Tu qedexeya derketina derve dişkînî.
+
+EN: Why do I need to go home?
+KU: Çima divê ez biçim malê?
+
+EN: Everyone must be at home at this time.
+KU: Gerek e herkes vê wextê li malê be.
+
+EN: Are you hiding anything illegal?
+KU: Tu tiştekî derqanûn vedişêrî?
+
+EN: I am not hiding anything illegal.
+KU: Ez tiştekî derqanûn venaşêrim.
+
+EN: We will escort you to your relatives.
+KU: Em dê te bibin cem merivên te.
+
+EN: Get out of your vehicle!
+KU: Ji amyara xwe dakeve!
+
+EN: May I see your ID, please?
+KU: Ji kerema te, ez dikarim nasnameya te bibînim?
+
+EN: How much money are you carrying?
+KU: Çiqas pare li ser te heye?
+
+EN: Why am I being arrested?
+KU: Ez çima têm girtin?
+
+EN: Because you broke the law, we have to arrest you.
+KU: Ji bo ku te qanûn bin pê kir, gerek e em te bigirin.
+
+EN: We have to take you to the police station.
+KU: Gerek e em te bibin baregeha polîsan.
+
+EN: Can you help verify the man's identity?
+KU: Tu dikarî alîkariya min bikî ku ez nasnameya mêrî birastînim?
+
+EN: I can help verify the man's identity.
+KU: Ez dikanim alîkariya te bikim ku tu nasnameya mêrî birastînî.
+
+EN: Where are you coming from?
+KU: Tu ji kûderê têyî?
+
+EN: I am coming from Merdin.
+KU: Ez ji Mêrdînê têm.
+
+EN: What are you transporting?
+KU: Tu çi vediguhêzî?
+
+EN: I'm taking supplies to Batman.
+KU: Ez tedarikan vediguhêzim Batmanê.
+
+EN: Where did you get this ammunition?
+KU: Te ev cebilxane ji kûderê girt?
+
+EN: It belongs to my father.
+KU: Ew ya bavê min e.
+
+EN: How long is the wait to cross the border?
+KU: Mirov çiqas li bendê dimîne ji bo ku di sînorê re derbas bibe?
+
+EN: Currently it's taking about 15 minutes.
+KU: A niha nêzîkî 15 deqîqan pê diçe.
+
+EN: Can I cross the border?
+KU: Ez dikarim di sînorê re derbas bibim?
+
+EN: No, the border crossing station is closed.
+KU: Na, dergeha sînorê girtî ye.
+
+EN: Turn off your engine.
+KU: Motorê vemirîne.
+
+EN: Please unlock the back door.
+KU: Ji kerema xwe kilîda deriyê paşê veke.
+
+EN: We are going to detain you and confiscate your truck.
+KU: Em dê te bin çav bikin û dest deynin ser kamyona te.
+
+EN: You will get your truck back if you tell us who you are taking this to.
+KU: Tu dê kamyona xwe şûnda bigirî eger ji me re bibêjî vê ji kê re dibî.
+
+EN: Who does this ammunition belong to?
+KU: Ev cebilxane ya kê ye?
+
+EN: Move your vehicle over here.
+KU: Amyara xwe bîne vê derê.
+
+EN: Please step out of the vehicle.
+KU: Ji kerema xwe ji amyarê dakeve.
+
+EN: Stay away from the vehicle.
+KU: Ji amyarê dûr bisekine.
+
+EN: One at a time.
+KU: Yek bi yek.
+
+EN: An American soldier will come and search you.
+KU: Leşkerekî Emerîkayî dê were û te seh bike.
+
+EN: We must search you.
+KU: Gerek e em te seh bikin.
+
+EN: Women and children in this room.
+KU: Jin û zarok di vê odê de ne.
+
+EN: Please move to the personal search area.
+KU: Ji kerema xwe here cihê sehkirina kesane.
+
+EN: Do you have any identification papers?
+KU: Nasnameya te heye?
+
+EN: I don't have any ID with me.
+KU: Nasnameya min li ser min nîne.
+
+EN: Do you have any weapons?
+KU: Çeka te heye?
+
+EN: Do you have a passport?
+KU: Pasaporta te heye?
+
+EN: Are these people related to you?
+KU: Ev mirov hemû meriyên te ne?
+
+EN: These people are my family.
+KU: Ev mirov malbata min in.
+
+EN: Where are you going?
+KU: Diçî kûderê?
+
+EN: What is in that bag?
+KU: Di wê tûrikê de çi heye?
+
+EN: Thank you. You are free to go now.
+KU: Spas. Tu niha dikanî biçî.
+
+EN: We will handle all EPWs and CIs (civilian internees) according to the provisions of the Geneva Convention.
+KU: Em dê li hemberî girtiyên şerî yên dijmin û sivîlên binçavkirî li gorî mercên Peymana Cenevrê tev bigerin.
+
+EN: You are under arrest.
+KU: Tu niha girtî yî.
+
+EN: I must inspect any possessions you have.
+KU: Gerek e ez tiştên te venêrim.
+
+EN: This is all I have.
+KU: Di destê min de hemû ev in.
+
+EN: You can keep it.
+KU: Ev dikare li cem te bimîne.
+
+EN: I'm going to confiscate this.
+KU: Ez dê dest dahênim ser vê.
+
+EN: What is your religion?
+KU: Ola te çi ye?
+
+EN: Are you an officer or a soldier?
+KU: Tu efser î yan serbaz î?
+
+EN: I am a soldier.
+KU: Ez serbaz im.
+
+EN: Are you a refugee?
+KU: Tu penaber î?
+
+EN: Yes, I am a refugee.
+KU: Erê, ez penaber im.
+
+EN: I need medical help.
+KU: Ji min re alîkariya bijîşkî divê.
+
+EN: First aid will be provided for all wounded.
+KU: Alîkariya pêşîn dê were dabînkirin hemû birîndaran.
+
+EN: Hands behind your back.
+KU: Destên xwe bide pişta xwe.
+
+EN: We will process enemy prisoners of war.
+KU: Em dê muameleyên girtiyên şerî yên dijmin bikin.
+
+EN: Why am I being held?
+KU: Ez çima têm girtin?
+
+EN: You are a prisoner.
+KU: Tu girtî yî.
+
+EN: What is your full name?
+KU: Navê te bi tevahî çi ye.
+
+EN: What is your date of birth?
+KU: Mêjûya jidayikbûna te çi ye?
+
+EN: Where are my possessions?
+KU: Tiştên min li kûderê ne?
+
+EN: We will safeguard your money and valuables.
+KU: Em dê pare û tiştên te yên biqîmet hilînin.
+
+EN: This is a capture tag.
+KU: Ev kûnyeya girtiyan e.
+
+EN: I am going to put a capture tag on you.
+KU: Ez dê kûnyeya girtiyan li te bikim.
+
+EN: This capture tag contains your identification information.
+KU: Ev kûnyeya girtiyan agahdariyên te yên nasnameyî dihundirîne.
+
+EN: Where is your capture tag?
+KU: Kûnyeya te ya girtiyan li kûderê ye?
+
+EN: I lost my capture tag.
+KU: Min kûnyeya xwe ya girtiyan winda kir.
+
+EN: No signaling to each other.
+KU: Ji hev re nîşan dan qedexe ye.
+
+EN: Someone will be here to question you soon.
+KU: Qasek paşê kesek dê li virê be ji bo ku te bide ber pirsan.
+
+EN: We are conducting this interrogation to gather military intelligence.
+KU: Em vê berpirsandanê çêdikin ji bo ku saloxgêriya leşkerî kom bikin.
+
+EN: We are looking for this man.
+KU: Em li vî mêrî digerin.
+
+EN: I've never seen him.
+KU: Min ew hêç ne dîtiye.
+
+EN: We have to question you.
+KU: Gerek e em te bidin ber pirsan.
+
+EN: I refuse to speak.
+KU: Ez axaftinê red dikim.
+
+EN: That's all I know.
+KU: Ya ku ez dizanim hemû ev e.
+
+EN: Is there anything else you'd like to tell us?
+KU: Tiştekî din ê ku tu dixwazî ji me re bibêjî heye?
+
+EN: What is your occupation?
+KU: Karê te çi ye?
+
+EN: What is the name of the company you work for?
+KU: Navê dezgeha ku tu lê kar dikî çi ye?
+
+EN: What is the name of your superior?
+KU: Navê serkarê te çi ye?
+
+EN: What is your rank?
+KU: Payeya te çi ye?
+
+EN: I am a sergeant.
+KU: Ez çawîş im.
+
+EN: What is the mission of your unit?
+KU: Erka yekîneya te çi ye?
+
+EN: Where were you going?
+KU: Tu diçûyî kûderê?
+
+EN: To meet up with my unit.
+KU: Ku tevî yekîneya xwe bibim.
+
+EN: Whose documents are these?
+KU: Ev belgeyên kê ne?
+
+EN: They are not mine.
+KU: Ew yên min nînin.
+
+EN: What route did you take to come here?
+KU: Li ser kîjan guzergehê hatî virê?
+
+EN: Do you have any information for us?
+KU: Te ji bo me agahdarî heye?
+
+EN: Whom do you personally know who actively opposes the U.S.?
+KU: Kê nas dikî ku çalakane dijberiya Emerîkê dike?
+
+EN: What is your first name?
+KU: Navê te çi ye?
+
+EN: What is your family name?
+KU: Paşnavê te çi ye?
+
+EN: When is your birthday?
+KU: Rojbûyîna te kengî ye?
+
+EN: What is your place of birth?
+KU: Cihê jidayikbûna te kûder e?
+
+EN: Where are you from?
+KU: Tu ji kûderê yî?
+
+EN: Where do you live?
+KU: Tu li kûderê dijî?
+
+EN: What is your nationality?
+KU: Tu çi milet î?
+
+EN: I am a Kurd.
+KU: Ez Kurd im.
+
+EN: Do you have children?
+KU: Zarokên te hene?
+
+EN: I don't have children.
+KU: Zarokê min tune ye.
+
+EN: What is your home address?
+KU: Navnîşana mala te çi ye?
+
+EN: How long have you lived there?
+KU: Tu çiqas dem li wê derê jiyayî?
+
+EN: Did you see any suspicious activity in this area?
+KU: Te li vê herêmê çalakiyeke gumanbar dît?
+
+EN: Did you see anyone?
+KU: Te kes dît?
+
+EN: What did you see?
+KU: Te çi dît?
+
+EN: Did anyone you saw have distinctive features?
+KU: Kesekî ji nav yên ku te dîtin taybetiya veqetîner hebû?
+
+EN: Were there armed men near here?
+KU: Li nêzîkî virê mêrên çekdar hebûn?
+
+EN: How many people were there?
+KU: Çend kes hebûn?
+
+EN: There were approximately 20 armed men.
+KU: Bi nêzîkî 20 mêrên çekdar hebûn.
+
+EN: What were they doing?
+KU: Wan çi dikir?
+
+EN: They were placing IEDs.
+KU: Wan amûrên teqemeniyên lihevanî bi cih dikirin.
+
+EN: How many vehicles did you see?
+KU: Te çend amyar dîtin?
+
+EN: I saw two jeeps.
+KU: Min du cîp dîtin.
+
+EN: What color were the vehicles?
+KU: Amyar çi reng bûn?
+
+EN: How fast the vehicles were moving?
+KU: Amyar çiqas bilez diçûn?
+
+EN: What were the grid coordinates?
+KU: Koordînatên erdnîgarî çi bûn?
+
+EN: Where did the fighters go?
+KU: Şervan çûn kûderê?
+
+EN: Can you show me on a map?
+KU: Tu dikanî li ser nexşeyekê nîşan bidî min?
+
+EN: Where did you see the insurgents?
+KU: Te serhildêr li kûderê dîtin?
+
+EN: I saw the insurgents in the mountains.
+KU: Min serhildêr li ser çiyan dîtin.
+
+EN: Where are they hiding?
+KU: Ew li kûderê xwe vedişêrin?
+
+EN: They are hiding in the caves.
+KU: Di şikeftan de xwe vedişêrin.
+
+EN: Where did you see unexploded ammunition?
+KU: Te li kûderê cebilxaneya neteqandî dît?
+
+EN: I saw unexploded ammunition near a village.
+KU: Min li nêzîkî gundekî cebilxaneya neteqandî dît.
+
+EN: Where was the IED built?
+KU: Amûra teqemeniya lihevanî li kûderê hat pêkanîn?
+
+EN: In which direction were the vehicles headed?
+KU: Amyar ber bi çi hêlê ve diçûn?
+
+EN: The vehicles were headed east.
+KU: Amyar ber bi rojhilatî ve diçûn.
+
+EN: In which direction did the armed men go?
+KU: Mêrên çekdar ber bi çi hêlê ve çûn?
+
+EN: The armed men went west.
+KU: Mêrên çekdar çûn rojavayî.
+
+EN: Describe the enemy unit.
+KU: Yekîneya dijminî pênas bike.
+
+EN: There were women and children with them.
+KU: Jin û zarok li gel wan hebûn.
+
+EN: How big was the unit?
+KU: Yekîne çiqas mezin bû?
+
+EN: The unit had approximately 50 people.
+KU: Bi nêzîkî 50 kes di yekînê de hebûn.
+
+EN: What were they wearing?
+KU: Wan çi li xwe kiribû?
+
+EN: They were wearing military uniforms.
+KU: Wan yekpoşiya leşkerî li xwe kiribû.
+
+EN: What language were they speaking?
+KU: Wan bi çi zimên diaxaft?
+
+EN: They were speaking Kurmanji.
+KU: Wan bi Kurmancî diaxaft.
+
+EN: Were there any officers?
+KU: Efser hebûn?
+
+EN: Someone was in charge.
+KU: Yek berpirsiyar bû.
+
+EN: I did not see any wounded.
+KU: Min kesekî birîndar ne dît.
+
+EN: Did they have any captives?
+KU: Girtiyên wan hebûn?
+
+EN: Were there civilians with them?
+KU: Li gel wan sivîl hebûn?
+
+EN: I did not see any civilians.
+KU: Min hêç sivîl ne dîtiye.
+
+EN: When did it occur?
+KU: Kengî qewimî?
+
+EN: A few minutes ago.
+KU: Berî çend deqîqan.
+
+EN: A few hours ago.
+KU: Berî çend saetan.
+
+EN: Exactly when did you see the fighters?
+KU: Te şervan tam kengî dîtin?
+
+EN: It was last night around sunset.
+KU: Duhî dema rojavayê bû.
+
+EN: What date was it?
+KU: Mêjû çi bû?
+
+EN: What time was it?
+KU: Saet çend bû?
+
+EN: What time of day did you see it?
+KU: Çi çaxa rojê te ew dît?
+
+EN: It was early morning.
+KU: Serê spêdê bû.
+
+EN: Is it still in progress?
+KU: Hêjî dewam dike?
+
+EN: It was still going on when I left.
+KU: Dema ku ez veqetîm, hêjî dewam dikir.
+
+EN: When did you see unexploded ammunition?
+KU: Te cebilxaneya neteqandî kengî dît?
+
+EN: When will the military operation start?
+KU: Operasyona leşkerî dê kengî dest pê bike?
+
+EN: What type of equipment did they have?
+KU: Çi cûre amûrên wan hebûn?
+
+EN: They had lots of explosives.
+KU: Gelek teqemeniyên wan hebûn.
+
+EN: They had RPGs with them.
+KU: Wan li gel xwe RPG hebûn.
+
+EN: What were the type and caliber of the weapons?
+KU: Cûre û çapa çekan çi bû?
+
+EN: Was it direct-fire, like from a rifle or bazooka?
+KU: Agirkirina yekser bû, wek ji tifing yan roketavêjê?
+
+EN: Was it an indirect-fire weapon like a mortar or cannon?
+KU: Agirkirina neyekser bû, wekî top yan topên hawanê?
+
+EN: They had machine guns.
+KU: Mîtralyozên wan hebûn.
+
+EN: Was the weapon mounted on a tripod?
+KU: Çek li ser sêpêyê de hatibû danîn?
+
+EN: What type of vehicles did they have?
+KU: Çi cûre amyarên wan hebûn?
+
+EN: I saw an armored vehicle.
+KU: Min amyareke zirxdar dît.
+
+EN: I saw several trucks.
+KU: Min çend kamyon dîtin.
+
+EN: What type of gear did they have?
+KU: Çi cûre alavên wan hebûn?
+
+EN: Was this vehicle military or civilian?
+KU: Amyara leşkerî bû yan ya sivîl?
+
+EN: It was a civilian vehicle.
+KU: Amyareke sivîl bû.
+
+EN: Try to answer my questions with "yes" or "no."
+KU: Hewl bide ku pirsên min bi "erê" yan "na" bibersivînî.
+
+EN: Squeeze my hand once for "yes" and twice for "no."
+KU: Destê min biguvêşe, carek ji bo "erê" û du caran ji bo "na."
+
+EN: Where is a nurse?
+KU: Hemşîre li kûderê ye?
+
+EN: Hold on. You will soon be seen by a doctor.
+KU: Bisekine. Doxtor dê qasek bi şûn de li te mêze bike.
+
+EN: Do you know where you are?
+KU: Tu dizanî li kûderê yî?
+
+EN: I don't know where I am.
+KU: Nizanim ez li kûderê me.
+
+EN: How many fingers do you see?
+KU: Çend tiliyan dibînî?
+
+EN: I see five fingers.
+KU: Pênc tiliyan dibînim.
+
+EN: Say your name out loud.
+KU: Navê xwe bi deng bibêje.
+
+EN: Are you in pain?
+KU: Êşa te heye?
+
+EN: Yes, my head hurts.
+KU: Erê, serê min diêşe.
+
+EN: What's wrong with me?
+KU: Çi yê min heye?
+
+EN: You have been injured.
+KU: Tu bûyî birîndar.
+
+EN: You have been badly burned.
+KU: Tu xirab şewitiyayî.
+
+EN: Do what I ask.
+KU: Ez çi dibêjim wer bike.
+
+EN: Keep your head still.
+KU: Serê xwe melivîne.
+
+EN: We have to move you from here.
+KU: Gerek e em te ji virê veguhêzin.
+
+EN: Do you feel dizzy?
+KU: Sergêj î?
+
+EN: Yes, I feel light-headed.
+KU: Erê, ez sergêj im.
+
+EN: Are you having trouble breathing?
+KU: Bi zorî bêhn digirî?
+
+EN: No, I can breathe just fine.
+KU: Na, ez baş bêhn digirim.
+
+EN: This will help protect you.
+KU: Ev dê bi kêrî parastina te bê.
+
+EN: What are you giving me?
+KU: Çi didî min?
+
+EN: This medicine is for pain.
+KU: Ev derman ji bo êşê ye.
+
+EN: Yes, my leg hurts.
+KU: Erê, lingê min diêşe.
+
+EN: Can you feel this?
+KU: Tu pê dihesî?
+
+EN: We will try not to hurt you further.
+KU: Em dê hewl bidin te pirtir neêşînin.
+
+EN: Show me where it hurts.
+KU: Nîşan bide min kûdera te diêşe.
+
+EN: Does your neck hurt?
+KU: Stûyê te diêşe?
+
+EN: My neck feels fine.
+KU: Stûyê min baş e.
+
+EN: We have to restrain you for your own safety.
+KU: Gerek e ji bo ewlehiya te em te girê bidin.
+
+EN: Hold this dressing and apply pressure.
+KU: Bi vê pêçê bigire û bipestîne.
+
+EN: We need to splint your arm.
+KU: Divê em pîlê te bikin nav textikan û bipêçînin.
+
+EN: What are you doing?
+KU: Tu çi dikî?
+
+EN: I am applying a bandage to stop the bleeding.
+KU: Gûsikê lê dikim ku derçûna xwînê rawestînim.
+
+EN: Are you allergic to any medications?
+KU: Alerjiya te li dijî dermanekî heye?
+
+EN: Which medications are you allergic to?
+KU: Li dijî kîjan dermanan alerjiya te heye?
+
+EN: I don't have any allergies.
+KU: Hîç alerjiya min tune ye.
+
+EN: I'm allergic to penicillin.
+KU: Alerjiya min li dijî penîsîlînê heye.
+
+EN: Do you have high blood pressure?
+KU: Te pesta xwînê ya bilind heye?
+
+EN: Do you have diabetes?
+KU: Nexweşiya te ya şekirî heye?
+
+EN: Do you drink alcohol?
+KU: Alkolê vedixwî?
+
+EN: How much do you weigh?
+KU: Tu çend kîlo yî?
+
+EN: I weigh 72 kilograms (159 lbs).
+KU: Ez 72 kîlogram dikêşim.
+
+EN: Have you had any surgeries?
+KU: Hîç ameliyat bûyî?
+
+EN: What medicines are you taking?
+KU: Çi dermanan dixwî?
+
+EN: Is your wife expecting?
+KU: Jina te ducanî ye?
+
+EN: She is four months pregnant.
+KU: Çar mehan ducanî ye.
+
+EN: Do you use any street drugs?
+KU: Tiryakê dikêşînî?
+
+EN: Let us help you.
+KU: Bihêle em alîkariya te bikin.
+
+EN: I need to clean your wounds.
+KU: Divê ez birînên te paqij bikim.
+
+EN: We must examine you carefully.
+KU: Gerek e em bi baldarî li te venêrin.
+
+EN: Would you consent to an emergency blood transfusion?
+KU: Tu jê razî yî ku di tengasiyê de xwîn were dan te?
+
+EN: A female soldier will be here soon.
+KU: Qasek bi şûn de leşkereke jin dê li virê be.
+
+EN: We have to remove your clothes.
+KU: Gerek e em kincên te ji te bikin.
+
+EN: I am going to lift you.
+KU: Ez dê te rakim.
+
+EN: Do you understand that you need surgery?
+KU: Fam dikî ku ji te re ameliyat gerek e?
+
+EN: We want your permission to operate on you.
+KU: Em destûra te dixwazin ji bo ku te ameliyat bikin.
+
+EN: You have my permission.
+KU: Destûrê didim te.
+
+EN: Why do I need surgery?
+KU: Çima ji min re ameliyat gerek e?
+
+EN: If we do not operate, you may die.
+KU: Eger em ameliyat nekin, tu dikanî bimirî.
+
+EN: If we do not operate, you may lose this.
+KU: Eger em ameliyat nekin, tu dikanî vê ji dest bidî.
+
+EN: Who will inform my family?
+KU: Kî dê malbata min jê haydar bike?
+
+EN: We will try to contact someone from your group.
+KU: Em dê hewl bidin bi kesekî ji koma te re pêwendî girê bidin.
+
+EN: Do you have a map?
+KU: Nexşeya te heye?
+
+EN: Which direction does the compass read?
+KU: Cihnuma çi hêlê nîşan dide?
+
+EN: How high is this hill?
+KU: Ev girik çiqas bilind e?
+
+EN: This hill is about 25 meters (82 ft) high.
+KU: Ev girik bi nêzîkî 25 metre ye.
+
+EN: How steep is that hill?
+KU: Ev girik çiqas tîk e?
+
+EN: According to the contour lines, very steep.
+KU: Li gorî xêzên kontûrê, gelek tîk.
+
+EN: How deep is that canyon?
+KU: Ew gelî çiqas kûr e?
+
+EN: The canyon is approximately 500 meters (1,640 ft) deep.
+KU: Gelî bi nêzîkî 500 metre kûr e.
+
+EN: Contour lines show elevation.
+KU: Xêzên ku dor lê digerin bilindahiyê nîşan didin.
+
+EN: Vertical lines show longitude.
+KU: Xêzên tîkane hêlîlaran nîşan didin.
+
+EN: Horizontal lines show latitude.
+KU: Xêzên qêrqaş hêlîpanan nîşan didin.
+
+EN: The legend is a list of symbols used on a map.
+KU: Diyarker lîsteya nîşanên ku li ser nexşê tên bikaranîn e.
+
+EN: What is the name of this village?
+KU: Navê vî gundî çi ye?
+
+EN: This village is Avanek.
+KU: Ev gund Avanek e.
+
+EN: What city is this?
+KU: Ev çi bajar e?
+
+EN: This city is Silîvan.
+KU: Ev bajar Silîvan e.
+
+EN: That's the Batman Dam.
+KU: Ew bendava Batmanê ye.
+
+EN: Which airport is this?
+KU: Ev kîjan balafirgeh e?
+
+EN: This is Amed Airport.
+KU: Ev balafirgeha Amedê ye.
+
+EN: This is a military installation.
+KU: Ev bingeha leşkerî ye.
+
+EN: This line is a road.
+KU: Ev xet rê ye.
+
+EN: This line represents the border with Iraq.
+KU: Ev xet sînora Îraqê ye.
+
+EN: It's possible that this area is contaminated with land mines.
+KU: Dibe ku ev dever tijî mayinan e.
+
+EN: This is an American military base.
+KU: Ev bingeha leşkerî ya Emerîkayî ye.
+
+EN: This is an airfield.
+KU: Ev firokgeh e.
+
+EN: This is a refugee camp.
+KU: Ev kampa penaberan e.
+
+EN: What is the lake called?
+KU: Navê golê çi ye?
+
+EN: That is Lake Wan.
+KU: Ev gola Wanê ye.
+
+EN: What is the terrain like?
+KU: Erd çawa ye?
+
+EN: The terrain here is very rugged.
+KU: Erda ha pir bi çal û mitik e.
+
+EN: What is that valley called?
+KU: Navê wê geliyê çi ye?
+
+EN: That is the Dicle Valley.
+KU: Ew geliya Dîcle ye.
+
+EN: Which river is that?
+KU: Ew kîjan robar e?
+
+EN: That is the Euphrates River.
+KU: Ew robarê Ferat e.
+
+EN: Which mountain is that?
+KU: Ew kîjan çiya ye?
+
+EN: That is Mount Nemrud.
+KU: Ew çiyayê Nemrûd e.
+
+EN: Those are the Binboxe Mountains.
+KU: Ew çiyayên Binboxe ne.
+
+EN: That is the Mus Plain.
+KU: Ew deşta Mûşê ye.
+
+EN: This is a forest.
+KU: Ev daristan e.
+
+EN: This is a desert.
+KU: Ev çol e.
+
+EN: Do you know how to read a map?
+KU: Tu dizanî nexşeyê çawa bixwînî?
+
+EN: I know how to read a map.
+KU: Ez dizanim nexşeyê çawa bixwînim.
+
+EN: What is your position?
+KU: Asûna te çi ye?
+
+EN: My position is 38°0' N 40°30' E.
+KU: Asûna min 38°0' bakur 40°30' rojhilat e.
+
+EN: How far is it from Amed to Wan?
+KU: Ji Amedê bo Wanê çend dûr e?
+
+EN: It is approximately 260 kilometers (162 miles) from Amed to Wan.
+KU: Ji Amedê bo Wanê bi nêzîkî 260 kîlometre ye.
+
+EN: Is there another way to get from Amed to Wan?
+KU: Rêyeke din ji Amedê bo Wanê heye?
+
+EN: Sert is east of Amed.
+KU: Sêrt li rojhilatê Amedê ye.
+
+EN: What is the elevation of Amed?
+KU: Bilindahiya Amedê ya ji deryayê çi ye?
+
+EN: The elevation of Amed is 675 meters (419 feet) above sea level.
+KU: Bilindahiya Amedê ya ji deryayê 675 metre ye.
+
+EN: Where is it on the map?
+KU: Li ser nexşeyê li kûderê ye?
+
+EN: How current is this map?
+KU: Ev nexşe çend rojaneyî ye?
+
+EN: The map was made in 1985.
+KU: Ev nexşe di sala 1985an de hatiye çêkirin.
+
+EN: What kind of map is that?
+KU: Ev çi cûre nexşe ye?
+
+EN: This is a city map.
+KU: Ev nexşeya bajaran e.
+
+EN: Can you show me the road on this map?
+KU: Tu dikarî rêyê li ser vê nexşê nîşan bidî min?
+
+EN: The road was destroyed last year.
+KU: Rê sala çûyî rûxiya.
+
+EN: Who lives in this area?
+KU: Kî li vê herêmê dijî?
+
+EN: Let's look at the tribal map.
+KU: Em li nexşeya aşîretan binêrin.
+
+EN: What city does that satellite map show?
+KU: Nexşeya satalîtê kîjan bajêr nîşan dide?
+
+EN: The satellite map shows Botan.
+KU: Nexşeya satalîtê Botanê nîşan dide.
+
+EN: Find your coordinates using longitude and latitude.
+KU: Koordînatên xwe bi hêlîlar û hêlîpanan peyda bike.
+
+EN: What does this symbol mean?
+KU: Maneya vê nîşanê çi ye?
+
+EN: Where is the exact location of the enemy?
+KU: Cihê dijminan tam kûder e?
+
+EN: Are there enemy units in this area?
+KU: Li vê herêmê yekîneyên dijmin hene?
+
+EN: Is there a way to bypass this obstacle?
+KU: Şêweyek heye ku em li dor vê berbestê biçin?
+
+EN: Get on the ground!
+KU: Bikeve ser erdê!
+
+EN: Stay within this area!
+KU: Li vê dorhêlê bimîne!
+
+EN: Watch for enemy aircraft.
+KU: Balafira dijminan raçav bike!
+
+EN: Watch for guerrilla activities.
+KU: Çalakiyên gerîlayan raçav bike!
+
+EN: Get down and clear your weapon.
+KU: Bikeve xwar û çeka xwe vala bike.
+
+EN: The streets are not safe right now.
+KU: Vê gavê kolan ewle nînin.
+
+EN: We will respond to any attack.
+KU: Em dê her êrîşê bibersivînin.
+
+EN: If you advance further, the American soldiers will kill you.
+KU: Eger zêdetir bi pêş ve biçî, leşkerên Emerîkayî dê te bikujin.
+
+EN: Please be advised that American soldiers will not hesitate to defend themselves if threatened.
+KU: Ji kerema xwe pê bizane ku leşkerên Emerîkayî dê bê dudilî xwe biparêzin eger werin gefkirin.
+
+EN: How should I enter?
+KU: Çawa bikevim hundurî?
+
+EN: Do you have an appointment?
+KU: Jîvana te heye?
+
+EN: With whom would you like to meet?
+KU: Tu dixwazî li gel kê bicivî?
+
+EN: What time is your appointment?
+KU: Jîvana te di saet çendan de ye?
+
+EN: My appointment is at 10 o'clock.
+KU: Jîvana min di saet 10an de ye.
+
+EN: Please wait while I contact Army investigators.
+KU: Ji kerema xwe li bendê bimîne gava ku ez pêwendî bi lêkolînerên Artêşê girê didim.
+
+EN: I must search you before you enter the compound.
+KU: Gerek e ez te seh bikim berî ku tu bikevî bingehê.
+
+EN: I can search only one person at a time.
+KU: Ez dikarim li carekê tenê kesekî seh bikim.
+
+EN: Are you here to report a crime?
+KU: Tu dixwazî li ser sûcekî ragihînî?
+
+EN: Please go to the police station to report local crimes.
+KU: Ji kerema xwe, ji bo ragihandina sûcên cihkî here baregeha polîsan.
+
+EN: I am looking for a job.
+KU: Ez li karî digerim.
+
+EN: I'm sorry, there are no jobs at this time.
+KU: Mixabin vê gavê kar tune ye.
+
+EN: Please check again in a week.
+KU: Ji kerema xwe piştî heftekê berê xwe bide.
+
+EN: This is a blocked area.
+KU: Ev devera girtî ye.
+
+EN: This is a secured area.
+KU: Ev devera ewlekirî ye.
+
+EN: Please let me through.
+KU: Ji kerema xwe bihêle ez derbas bibim.
+
+EN: Entry is prohibited. Go back.
+KU: Navketin qedexe ye. Berepaş here.
+
+EN: This is a quarantine area.
+KU: Ev cihê karantîna ye.
+
+EN: I can't leave my family behind!
+KU: Ez nikanim malbata xwe paş de bihêlim.
+
+EN: Don't push! We have plenty of food.
+KU: Daf mede! Bes xwarin heye.
+
+EN: May I make a phone call?
+KU: Ez dikanim telefonekê vekim?
+
+EN: No cell phone use.
+KU: Bikaranîna telefona destî qedexe ye.
+
+EN: Insert the magazine into your M-16.
+KU: Carcûrê têxe M-16a xwe.
+
+EN: Show me the chamber.
+KU: Fîşengdankê nîşan bide min.
+
+EN: Remove the safety clip and pull the ring.
+KU: Pîmê ewlekariyê hilke û xelekê bikêşîne.
+
+EN: Pick up your shotgun.
+KU: Tifinga xwe bigire.
+
+EN: Use a light mortar for its short-range and small-explosive charge.
+KU: Ji bo teqîna wê ya biçûk a di dûrahiya kurt de hewanê bi kar bîne.
+
+EN: Prepare your RPG (rocket-propelled grenade).
+KU: RPGya xwe amade bike!
+
+EN: Fire when given the signal.
+KU: Agir bike dema ku nîşan were dan!
+
+EN: We are looking for weapons that are being used to hurt national and coalition forces.
+KU: Em li çekên ku ji bo zerardana li hêzên netewî û yên hevalbend tên bikaranîn digerin.
+
+EN: We're looking for bomb-making materials.
+KU: Em li kelûmelên ji bo çêkirina bombeyan digerin.
+
+EN: We're looking to confiscate any illegal weapons.
+KU: Em berê xwe didin ku dest deynin ser hemû çekên derqanûn.
+
+EN: Where are the weapons?
+KU: Çek li kûderê ne?
+
+EN: Do you have weapons?
+KU: Çekên te hene?
+
+EN: Where are the weapons stored?
+KU: Çek li kûderê tên depokirin?
+
+EN: The weapons are stored in the houses.
+KU: Çek li malan tên depokirin.
+
+EN: Are you carrying weapons?
+KU: Li ser te de çek hene?
+
+EN: I have a rifle for my own protection.
+KU: Tifingeke min ji bo xweparastinê heye.
+
+EN: Are there any explosives in the area?
+KU: Li herêmê teqemenî hene?
+
+EN: There is a minefield near the village.
+KU: Li nêzîkî gund zeviya mayinan heye.
+
+EN: Did you see an IED?
+KU: Te amûra teqemeniya lihevanî dît?
+
+EN: Did you observe a bomb being placed?
+KU: Te dît ku bombe dihat bicihkirin?
+
+EN: What type of weapons?
+KU: Çi cûre çekan?
+
+EN: Bring your weapons over here.
+KU: Çekên xwe bîne virê.

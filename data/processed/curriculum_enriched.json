@@ -1,0 +1,975 @@
+{
+  "source": "headstart_anki cross-referenced with curriculum-v0",
+  "verb_example_sentences": {
+    "xwarin": [
+      {
+        "kurdish": "Jin xwarinê çêdike.",
+        "english": "The woman is making a meal.",
+        "audio": "xk_woman_cooking.mp3"
+      },
+      {
+        "kurdish": "Xwîşka me ya mezin xwarinê dide me.",
+        "english": "Our older sister is giving us food.",
+        "audio": "xk_sister_food.mp3"
+      }
+    ],
+    "girtin": [
+      {
+        "kurdish": "Xort tifinga xwe dadigire.",
+        "english": "The young man is loading his rifle.",
+        "audio": "xk_young_man_loading_rifle.mp3"
+      },
+      {
+        "kurdish": "Berfîn pasaporta xwe ya nû wergirt.",
+        "english": "Berfîn received her new passport.",
+        "audio": "xk_berfin_passport.mp3"
+      },
+      {
+        "kurdish": "Dikan saet heştdeh tê girtin.",
+        "english": "The local market closes at 18:00.",
+        "audio": "xk_market_18.mp3"
+      },
+      {
+        "kurdish": "Banqe saet pazdeh tê girtin.",
+        "english": "The bank closes at 15:00.",
+        "audio": "xk_bank_15.mp3"
+      },
+      {
+        "kurdish": "Agirbazî saet bîstûçar dest pê dikin.",
+        "english": "The fireworks start at 24:00.",
+        "audio": "xk_firework_24.mp3"
+      },
+      {
+        "kurdish": "Te ji şaredariyê destûrname girt?",
+        "english": "Did you get a permit from the city (hall)?",
+        "audio": "xk_permit_from_city.mp3"
+      },
+      {
+        "kurdish": "Texsî gelek giranbiha ye.",
+        "english": "A taxi is very expensive.",
+        "audio": "xk_taxi_expensive.mp3"
+      },
+      {
+        "kurdish": "Wezareta Parastinê ew bingeh girt.",
+        "english": "The Department of Defense closed that base.",
+        "audio": "xk_base_closed.mp3"
+      },
+      {
+        "kurdish": "Min ji doxtorê xwe jîvan girtiye.",
+        "english": "I have an appointment with my doctor.",
+        "audio": "xk_doctor_appointment.mp3"
+      },
+      {
+        "kurdish": "Hemû pencereyên nivîsgehê bigire.",
+        "english": "Close all windows of the office.",
+        "audio": "xk_close_all_windows.mp3"
+      },
+      {
+        "kurdish": "Wan dergeha xwe girtiye.",
+        "english": "They have closed their gate.",
+        "audio": "xk_closed_gate.mp3"
+      },
+      {
+        "kurdish": "Gerek e deriyê porteqalî tim girtî bimîne.",
+        "english": "The orange door must always remain closed.",
+        "audio": "xk_must_remain_closed.mp3"
+      },
+      {
+        "kurdish": "Çadira xwe ya xakî li virê vegire!",
+        "english": "Mount your khaki tent here!",
+        "audio": "xk_mount_khaki_tent.mp3"
+      },
+      {
+        "kurdish": "Vî cawê xakî bigire.",
+        "english": "Take this khaki cloth.",
+        "audio": "xk_take_khaki_cloth.mp3"
+      },
+      {
+        "kurdish": "Zivistanan piraniya rêyan girtî ne.",
+        "english": "Most of the roads are closed in the winter.",
+        "audio": "xk_dry_winter.mp3"
+      },
+      {
+        "kurdish": "Li ser çiyayê Agirê berf dê bibare.",
+        "english": "It's going to snow on Mount Ararat.",
+        "audio": "xk_snow_ararat.mp3"
+      },
+      {
+        "kurdish": "Xortî bi stûyê xwe digirt.",
+        "english": "The young man was holding his neck.",
+        "audio": "xk_young_man_holding_neck.mp3"
+      },
+      {
+        "kurdish": "Li ser sînga min giraniyek heye.",
+        "english": "There is a weight on my chest.",
+        "audio": "xk_weight_on_chest.mp3"
+      },
+      {
+        "kurdish": "Lawikî sermaya sîngê girtiye.",
+        "english": "The boy has a chest cold.",
+        "audio": "xk_boy_chest_cold.mp3"
+      },
+      {
+        "kurdish": "Wî tiştên xwe girt ser pişta xwe.",
+        "english": "He took his stuff on his back.",
+        "audio": "xk_took_stuff_on_back.mp3"
+      },
+      {
+        "kurdish": "Mêrik ji helgirtina paşî ameliyatê ditirse.",
+        "english": "The man is afraid of infection after the surgery.",
+        "audio": "xk_infection_surgery.mp3"
+      },
+      {
+        "kurdish": "Îro bêhngirtina wî rêkûpêk e.",
+        "english": "Today his breathing is regular.",
+        "audio": "xk_breathing_regular.mp3"
+      },
+      {
+        "kurdish": "Wê bi tiliyên xwe rehjena wî girt.",
+        "english": "She took his pulse with her fingers.",
+        "audio": "xk_pulse_with_fingers.mp3"
+      },
+      {
+        "kurdish": "Helgirtina çavê wî bû xirabtir.",
+        "english": "His eye infection got worse.",
+        "audio": "xk_eye_infection.mp3"
+      },
+      {
+        "kurdish": "Bijîşkî li bêhngirtina wî sehêt kir.",
+        "english": "The doctor checked his breathing.",
+        "audio": "xk_checked_breathing.mp3"
+      },
+      {
+        "kurdish": "Ji ber helgirtinê janê dikêşîne.",
+        "english": "He is hurting because of the infection.",
+        "audio": "xk_hurting_infection.mp3"
+      },
+      {
+        "kurdish": "Bêhngirtina wî gelek sivik e.",
+        "english": "His breathing is very shallow.",
+        "audio": "xk_breathing_shallow.mp3"
+      },
+      {
+        "kurdish": "Di nav du giran de şiverê heye.",
+        "english": "There is a path between the two hills.",
+        "audio": "xk_path_between_hills.mp3"
+      },
+      {
+        "kurdish": "Li giravê şeş xanî hene.",
+        "english": "There are six houses on the island.",
+        "audio": "xk_houses_on_island.mp3"
+      },
+      {
+        "kurdish": "Ev kartoleke gir e.",
+        "english": "This is a large potato.",
+        "audio": "xk_large_potato.mp3"
+      },
+      {
+        "kurdish": "Stêrka tifenga ravker bigire.",
+        "english": "Aim the sniper rifle.",
+        "audio": "xk_aim_sniper_rifle.mp3"
+      },
+      {
+        "kurdish": "Cifteya dagirtiye?",
+        "english": "Is the shotgun loaded?",
+        "audio": "xk_is_shotgun_loaded.mp3"
+      },
+      {
+        "kurdish": "Stêrka sîlehê dijî-tank bigire!",
+        "english": "Aim the anti-tank weapon!",
+        "audio": "xk_aim_anti_tank.mp3"
+      }
+    ],
+    "man": [
+      {
+        "kurdish": "Fermana mîrî ye.",
+        "english": "It is the king's order.",
+        "audio": "xk_the_kings_order.flv"
+      },
+      {
+        "kurdish": "Qumandarê gurdanê bi me re deng kir.",
+        "english": "The battalion commander talked to us.",
+        "audio": "xk_battalion_commander.mp3"
+      },
+      {
+        "kurdish": "Du hezar mirov li vê leşkergehê dimînin.",
+        "english": "Two thousand people stay in these barracks.",
+        "audio": "xk_people_in_barracks.mp3"
+      },
+      {
+        "kurdish": "Ev fermana qumandanî ye.",
+        "english": "This is the order of the commander.",
+        "audio": "xk_commander_order.mp3"
+      },
+      {
+        "kurdish": "Alan li Hêzên Asmanî balafirvan e.",
+        "english": "Alan is a pilot in the Air Force.",
+        "audio": "xk_pilot_air_force.mp3"
+      },
+      {
+        "kurdish": "Bingeha Hêzên Asmanî ye.",
+        "english": "It is an air force base.",
+        "audio": "xk_t7_th_02.flv"
+      },
+      {
+        "kurdish": "Qumandên ferman daye.",
+        "english": "The commander has ordered.",
+        "audio": "xk_t7_th_04.flv"
+      },
+      {
+        "kurdish": "Leşker li ber dergehê li bendê dimînin.",
+        "english": "Soldiers are waiting at the gate.",
+        "audio": "xk_waiting_at_gate.mp3"
+      },
+      {
+        "kurdish": "Li nêzîkî kamyonê li bendê bimîne!",
+        "english": "Wait near the truck!",
+        "audio": "xk_wait_near_truck.mp3"
+      },
+      {
+        "kurdish": "Gerek e deriyê porteqalî tim girtî bimîne.",
+        "english": "The orange door must always remain closed.",
+        "audio": "xk_must_remain_closed.mp3"
+      },
+      {
+        "kurdish": "Hemû malbata wî li Amedê dimîne.",
+        "english": "All his family lives in Amed.",
+        "audio": "xk_family_amed.mp3"
+      },
+      {
+        "kurdish": "Xalê wê yê mezintirîn dermansaz e.",
+        "english": "Her oldest uncle is a pharmacist.",
+        "audio": "xk_uncle_pharmacist.mp3"
+      },
+      {
+        "kurdish": "Xwîşka min li Xarputê dimîne.",
+        "english": "My sister lives in Xarput.",
+        "audio": "xk_sister_xarput.mp3"
+      },
+      {
+        "kurdish": "Îro asman şîn e û dunya bitav e.",
+        "english": "Today the sky is blue, and it's sunny.",
+        "audio": "xk_sky_sunny.mp3"
+      },
+      {
+        "kurdish": "Qumandên serê xwe hejand.",
+        "english": "The commander shook his head.",
+        "audio": "xk_commander_shook_head.mp3"
+      },
+      {
+        "kurdish": "Jê re du cûre dermanan didin.",
+        "english": "They gave him two types of medicine.",
+        "audio": "xk_two_types_medicine.mp3"
+      },
+      {
+        "kurdish": "Ew li benda alîkariya pêşîn diman.",
+        "english": "They were waiting for first aid.",
+        "audio": "xk_waiting_fa.mp3"
+      },
+      {
+        "kurdish": "Vî dermanî bixwe heta ku nexweşiya te derbas bûbe.",
+        "english": "Take the medicine until your sickness is gone.",
+        "audio": "xk_medicine_sickness.mp3"
+      },
+      {
+        "kurdish": "Hişyarî mînan be.",
+        "english": "Watch out for any landmines!",
+        "audio": "xk_watch_landmines.mp3"
+      }
+    ],
+    "zanîn": [
+      {
+        "kurdish": "Ev zembîl erzan in.",
+        "english": "These baskets are cheap.",
+        "audio": "xk_baskets_cheap.mp3"
+      },
+      {
+        "kurdish": "Berzan bi motorsikletê diçe ser karê xwe.",
+        "english": "Berzan goes to work by motorcycle.",
+        "audio": "xk_motorcycle_work.mp3"
+      },
+      {
+        "kurdish": "Piraniya gundan heywanên xwe birin zozanan.",
+        "english": "Most villagers took their animals to mountain pastures.",
+        "audio": "xk_animals_to_mp.mp3"
+      }
+    ],
+    "hez kirin": [
+      {
+        "kurdish": "Ji zîvî pirtir hez dikim.",
+        "english": "I like silver more.",
+        "audio": "xk_like_silver_more.mp3"
+      },
+      {
+        "kurdish": "Di henga me de du hezar leşker hene.",
+        "english": "There are two thousand soldiers in our regiment.",
+        "audio": "xk_soldiers_regiment.mp3"
+      },
+      {
+        "kurdish": "Du hezar mirov li vê leşkergehê dimînin.",
+        "english": "Two thousand people stay in these barracks.",
+        "audio": "xk_people_in_barracks.mp3"
+      },
+      {
+        "kurdish": "Kurd ji rengê sor hez dikin.",
+        "english": "Kurds love the color red.",
+        "audio": "xk_kurds_love_red.mp3"
+      },
+      {
+        "kurdish": "Ez ji laciwerdî hez dikim.",
+        "english": "I like the color navy blue.",
+        "audio": "xk_like_navy_blue.mp3"
+      },
+      {
+        "kurdish": "Kurd ji çolê hez nakin.",
+        "english": "Kurds don't like the desert.",
+        "audio": "xk_kurds_desert.mp3"
+      },
+      {
+        "kurdish": "Bavê min ji goştê mirîşkan hez nake.",
+        "english": "My father does not like chicken.",
+        "audio": "xk_no_like_chicken.mp3"
+      },
+      {
+        "kurdish": "Ez ji şîrê sar hez dikim.",
+        "english": "I like cold milk.",
+        "audio": "xk_cold_milk.mp3"
+      },
+      {
+        "kurdish": "Ji qehweya sade hez dike.",
+        "english": "He likes black coffee.",
+        "audio": "xk_black_coffee.mp3"
+      },
+      {
+        "kurdish": "Ez ji tiriya sor hez dikim.",
+        "english": "I like red grapes.",
+        "audio": "xk_red_grapes.mp3"
+      }
+    ],
+    "dan": [
+      {
+        "kurdish": "Seredana gora wan dikin.",
+        "english": "They visit their graves.",
+        "audio": "xk_visit_their_graves.mp3"
+      },
+      {
+        "kurdish": "Mirov seredana gora wan dikin.",
+        "english": "People visit their graves.",
+        "audio": "xk_people_visit_graves.mp3"
+      },
+      {
+        "kurdish": "Delalê seredana gora bavê xwe kir.",
+        "english": "Delal visited her father's grave.",
+        "audio": "xk_t1_s5_grave.mp3"
+      },
+      {
+        "kurdish": "Qumandarê gurdanê bi me re deng kir.",
+        "english": "The battalion commander talked to us.",
+        "audio": "xk_battalion_commander.mp3"
+      },
+      {
+        "kurdish": "Balafir di saet çendan de radibe?",
+        "english": "At what time is the airplane departing?",
+        "audio": "xk_what_time_airplane_depart.mp3"
+      },
+      {
+        "kurdish": "Ev fermana qumandanî ye.",
+        "english": "This is the order of the commander.",
+        "audio": "xk_commander_order.mp3"
+      },
+      {
+        "kurdish": "Cendirmeya Amedê li gundan operasyonan dike.",
+        "english": "Amed Gendarmerie is doing operations in villages.",
+        "audio": "xk_amed_gendarmerie.mp3"
+      },
+      {
+        "kurdish": "Baran kengî tê seredana me?",
+        "english": "When is Baran coming to visit us?",
+        "audio": "xk_when_baran_visit_us.mp3"
+      },
+      {
+        "kurdish": "Em di saet çendan de bi rê ve bikevin?",
+        "english": "At what time should we get on our way?",
+        "audio": "xk_what_time_way.mp3"
+      },
+      {
+        "kurdish": "Ez dê Yekşemê seredana te bikim.",
+        "english": "I will visit you on Sunday.",
+        "audio": "xk_visit_sun.mp3"
+      },
+      {
+        "kurdish": "Civîn di saet çendan de dest pê dike?",
+        "english": "At what time does the meeting start?",
+        "audio": "xk_meeting_what_time.mp3"
+      },
+      {
+        "kurdish": "Delal û xaltiya xwe bi hev re danûstandinê dikin.",
+        "english": "Delal and her aunt are shopping together.",
+        "audio": "xk_aunt_shopping.mp3"
+      },
+      {
+        "kurdish": "Ew çû seredana lêzimên xwe",
+        "english": "She went to visit her relatives.",
+        "audio": "xk_visit_relatives.mp3"
+      },
+      {
+        "kurdish": "Hemû lêzimên wê xelat dan wê.",
+        "english": "All her relatives gave her gifts.",
+        "audio": "xk_relatives_gifts.mp3"
+      },
+      {
+        "kurdish": "Du mirovên navsere seredana wan kir.",
+        "english": "Two middle-aged men visited them.",
+        "audio": "xk_middleaged_men.mp3"
+      },
+      {
+        "kurdish": "Zivistanê em dê seredana lêzimên xwe bikin.",
+        "english": "In winter we will visit our relatives.",
+        "audio": "xk_in_winter_relatives.mp3"
+      },
+      {
+        "kurdish": "Wî destê xwe danî ser dilê xwe.",
+        "english": "He rested his hand on his heart.",
+        "audio": "xk_rested_hand_on_chest.mp3"
+      },
+      {
+        "kurdish": "Rûdaneke pir xirab li delava Basrayê peyda bû.",
+        "english": "A very bad incident occurred in the Persian Gulf.",
+        "audio": "xk_incident_persian_gulf.mp3"
+      },
+      {
+        "kurdish": "Piraniya gundan heywanên xwe birin zozanan.",
+        "english": "Most villagers took their animals to mountain pastures.",
+        "audio": "xk_animals_to_mp.mp3"
+      }
+    ],
+    "nasîn": [
+      {
+        "kurdish": "Tu vî mêrî nas dikî?",
+        "english": "Do you know this man?",
+        "audio": "xk_know_this_man.mp3"
+      },
+      {
+        "kurdish": "Nasnameyê hilîne!",
+        "english": "Pick up the ID!",
+        "audio": "xk_pick_up_id.mp3"
+      },
+      {
+        "kurdish": "Tu kes wî mêrî nas nake.",
+        "english": "No one knows that man.",
+        "audio": "xk_knows_man.mp3"
+      }
+    ],
+    "hebûn": [
+      {
+        "kurdish": "Mîrzayekî Kurd ê gelek ciwan hebû.",
+        "english": "There was a very handsome Kurdish prince.",
+        "audio": "xk_handsome_kurdish_prince.mp3"
+      },
+      {
+        "kurdish": "Mîrzayekî Kurd ê gelek ciwan hebû.",
+        "english": "There was a very handsome Kurdish prince.",
+        "audio": "xk_t1_s5_prince.mp3"
+      },
+      {
+        "kurdish": "Di encama êrîşê de gelek winda hebûn.",
+        "english": "There were many casualties in the attack.",
+        "audio": "xk_casualties_in_attack.mp3"
+      },
+      {
+        "kurdish": "Di destê wî de du hestiyên şikestî hebûn.",
+        "english": "He had two broken bones in his hand.",
+        "audio": "xk_bb_in_hand.mp3"
+      },
+      {
+        "kurdish": "Gelek windayên dijminî hebûn.",
+        "english": "The enemy had many casualties.",
+        "audio": "xk_enemy_casualties.mp3"
+      }
+    ],
+    "gotin": [
+      {
+        "kurdish": "Ji min re navê xwe bibêje",
+        "english": "Tell me your name.",
+        "audio": "xk_tell_your_name.mp3"
+      },
+      {
+        "kurdish": "Ders gotin li saet hevdeh ye.",
+        "english": "The lecture is at 17:00.",
+        "audio": "xk_lecture_17.mp3"
+      }
+    ],
+    "kirin": [
+      {
+        "kurdish": "Wî dest bi çêkirina zembîlan kir.",
+        "english": "He started to make baskets.",
+        "audio": "xk_make_baskets.mp3"
+      },
+      {
+        "kurdish": "Wî gelek zembîl çêkirine.",
+        "english": "He has made many baskets.",
+        "audio": "xk_made_many_baskets.mp3"
+      },
+      {
+        "kurdish": "Me hemû ode seh kirin.",
+        "english": "We searched all rooms.",
+        "audio": "xk_searched_all_rooms.mp3"
+      },
+      {
+        "kurdish": "Di hewşê de êzing hatine lodkirin.",
+        "english": "In the yard, firewood has been stacked up.",
+        "audio": "xk_firewood_in_yard.mp3"
+      },
+      {
+        "kurdish": "Wan deriyê xwe da tamîrkirin.",
+        "english": "They had their door repaired.",
+        "audio": "xk_had_door_repaired.mp3"
+      },
+      {
+        "kurdish": "Wî ji tirsa xwe çavên xwe venekirin.",
+        "english": "He did not open his eyes out of fear.",
+        "audio": "xk_did_not_open_eyes.mp3"
+      },
+      {
+        "kurdish": "Ji ber seqaya dijwar xwedîkirina li qadê bizehmet bû.",
+        "english": "Due to harsh weather conditions, field care was difficult.",
+        "audio": "xk_fc_difficult.mp3"
+      },
+      {
+        "kurdish": "Piştî trawmaya serî xewkirin baş nîne.",
+        "english": "Sleeping is not good after a head trauma.",
+        "audio": "xk_sleeping_ht.mp3"
+      },
+      {
+        "kurdish": "Hemû gundên li deştê hatine valakirin.",
+        "english": "All the villages in the plains have been emptied.",
+        "audio": "xk_villages_plains.mp3"
+      }
+    ],
+    "nivîsîn": [
+      {
+        "kurdish": "Wî navê xwe nivîsand.",
+        "english": "He wrote his name.",
+        "audio": "xk_wrote_his_name.mp3"
+      },
+      {
+        "kurdish": "Hemû pencereyên nivîsgehê bigire.",
+        "english": "Close all windows of the office.",
+        "audio": "xk_close_all_windows.mp3"
+      },
+      {
+        "kurdish": "Rapora windayan binivîsîne!",
+        "english": "Write a casualty report!",
+        "audio": "xk_casualty_report.mp3"
+      }
+    ],
+    "axaftin": [
+      {
+        "kurdish": "Ez bi mêrî re diaxivim.",
+        "english": "I am talking to the man.",
+        "audio": "xk_talk_to_man.mp3"
+      },
+      {
+        "kurdish": "Du kes di dalanê de diaxivin.",
+        "english": "Two people are speaking in the corridor.",
+        "audio": "xk_two_speaking_in_corridor.mp3"
+      },
+      {
+        "kurdish": "Pîrejin bi neviya xwe re diaxive.",
+        "english": "The old woman is talking to her grandchild.",
+        "audio": "xk_woman_grandchild.mp3"
+      },
+      {
+        "kurdish": "Ew bi ajovanê kej re diaxive.",
+        "english": "He is talking to the blond driver.",
+        "audio": "xk_blond_driver.mp3"
+      },
+      {
+        "kurdish": "Trawmaya serî axaftina wî guharand.",
+        "english": "The head trauma caused his speech to change.",
+        "audio": "xk_ht_speech.mp3"
+      }
+    ],
+    "bûn": [
+      {
+        "kurdish": "Em di wext de li trênê siwar bûn.",
+        "english": "We got on the train on time.",
+        "audio": "xk_train_on_time.mp3"
+      },
+      {
+        "kurdish": "Em di bazarê re derbas bûn.",
+        "english": "We passed through the market.",
+        "audio": "xk_t5_th_03.flv"
+      },
+      {
+        "kurdish": "Em bi keştiyê derbasî aliyê golê yê din bûn.",
+        "english": "We crossed to the other side of the lake by ship.",
+        "audio": "xk_cross_by_ship.mp3"
+      },
+      {
+        "kurdish": "Em li otobusê siwar bûn.",
+        "english": "We got on the bus.",
+        "audio": "xk_t6_th_02.flv"
+      },
+      {
+        "kurdish": "Leşker li derveyî gund kom bûn.",
+        "english": "Soldiers gathered outside the village.",
+        "audio": "xk_soldiers_gathered.mp3"
+      },
+      {
+        "kurdish": "Niwînerên hemû yekîneyan li civînê amade bûn.",
+        "english": "Representatives of all units were present in the meeting.",
+        "audio": "xk_representatives_unit.mp3"
+      },
+      {
+        "kurdish": "Birînpêçî destên xwe bi sabûnê şuştin.",
+        "english": "The paramedic washed his hands with soap.",
+        "audio": "xk_paramedic_washed_hands.mp3"
+      },
+      {
+        "kurdish": "Di encama êrîşê de gelek winda hebûn.",
+        "english": "There were many casualties in the attack.",
+        "audio": "xk_casualties_in_attack.mp3"
+      },
+      {
+        "kurdish": "Di destê wî de du hestiyên şikestî hebûn.",
+        "english": "He had two broken bones in his hand.",
+        "audio": "xk_bb_in_hand.mp3"
+      },
+      {
+        "kurdish": "Leşkeran fêrî alîkariya pêşîn bûn.",
+        "english": "The troops all learned first aid.",
+        "audio": "xk_learned_fa.mp3"
+      },
+      {
+        "kurdish": "Gelek windayên dijminî hebûn.",
+        "english": "The enemy had many casualties.",
+        "audio": "xk_enemy_casualties.mp3"
+      },
+      {
+        "kurdish": "Windayên qezayê du polîs bûn.",
+        "english": "The casualties of the accident were two police officers.",
+        "audio": "xk_casualties_po.mp3"
+      },
+      {
+        "kurdish": "Du kom di vê geliyê re derbas bûn.",
+        "english": "Two groups passed through this valley.",
+        "audio": "xk_groups_thru_valley.mp3"
+      },
+      {
+        "kurdish": "Şeva çûyî çar kes derbasî robarî bûn.",
+        "english": "Four people crossed the river last night.",
+        "audio": "xk_crossed_river.mp3"
+      }
+    ],
+    "hatin": [
+      {
+        "kurdish": "Leşkerên biyanî bi paraşûtan dahatin.",
+        "english": "Foreign soldiers landed using parachutes.",
+        "audio": "xk_soldiers_parachute.mp3"
+      },
+      {
+        "kurdish": "Di operasyona leşkerî de bîst kes hatin kuştin.",
+        "english": "Twenty people were killed in the military operation.",
+        "audio": "xk_people_operation.mp3"
+      },
+      {
+        "kurdish": "Di hewşê de êzing hatine lodkirin.",
+        "english": "In the yard, firewood has been stacked up.",
+        "audio": "xk_firewood_in_yard.mp3"
+      },
+      {
+        "kurdish": "Hemû gundên li deştê hatine valakirin.",
+        "english": "All the villages in the plains have been emptied.",
+        "audio": "xk_villages_plains.mp3"
+      }
+    ],
+    "anîn": [
+      {
+        "kurdish": "Leşkeran li du deveran operasyon pêk anîn.",
+        "english": "Soldiers carried out operations in two regions.",
+        "audio": "xk_soldiers_operation.mp3"
+      },
+      {
+        "kurdish": "Avdestxane nayê bikaranîn.",
+        "english": "The WC (water closet) cannot be used.",
+        "audio": "xk_bathroom_cannot_be_used.mp3"
+      },
+      {
+        "kurdish": "Meta min sifrê datîne.",
+        "english": "My aunt is setting the table.",
+        "audio": "xk_aunt_table.mp3"
+      },
+      {
+        "kurdish": "Gelek xwê bi kar tîne.",
+        "english": "She uses too much salt.",
+        "audio": "xk_too_much_salt.mp3"
+      }
+    ],
+    "çûn": [
+      {
+        "kurdish": "Leşker bi trênê çûn mala xwe.",
+        "english": "Soldiers went to their homes by train.",
+        "audio": "xk_soldiers_train.mp3"
+      },
+      {
+        "kurdish": "Çûn li saet bîstûsê ye.",
+        "english": "The departure is at 23:00.",
+        "audio": "xk_departure_23.mp3"
+      },
+      {
+        "kurdish": "Ji derçûna xwînê ya lapî zêde mir.",
+        "english": "He died of excessive bleeding.",
+        "audio": "xk_died_of_bleeding.mp3"
+      },
+      {
+        "kurdish": "Ji ber derçûna xwînê ya zêde lawaz ketiye.",
+        "english": "He felt weak because of excessive bleeding.",
+        "audio": "xk_weak_bleeding.mp3"
+      },
+      {
+        "kurdish": "Birîna kêran bû sedema zêde derçûna xwînê.",
+        "english": "The stab wound caused heavy bleeding.",
+        "audio": "xk_stab_wound.mp3"
+      },
+      {
+        "kurdish": "Serhildêr çûn ser çiyan.",
+        "english": "The rebels went into the mountains.",
+        "audio": "xk_rebels_mountains.mp3"
+      }
+    ],
+    "ketin": [
+      {
+        "kurdish": "Em dê li kûderê ji trênê dakevin?",
+        "english": "Where will we get off the train?",
+        "audio": "xk_where_get_off.mp3"
+      },
+      {
+        "kurdish": "Em dê li rawesteka bê de dakevin.",
+        "english": "We will get off at the next stop.",
+        "audio": "xk_get_off_next_stop.mp3"
+      },
+      {
+        "kurdish": "Ketina nav leşkergehê qedexe ye.",
+        "english": "Entering the barracks is forbidden.",
+        "audio": "xk_entering_barracks.mp3"
+      },
+      {
+        "kurdish": "Em di saet çendan de bi rê ve bikevin?",
+        "english": "At what time should we get on our way?",
+        "audio": "xk_what_time_way.mp3"
+      },
+      {
+        "kurdish": "Em dê roja Sêşemê bi rê ve bikevin.",
+        "english": "We will leave on Tuesday.",
+        "audio": "xk_leave_tue.mp3"
+      },
+      {
+        "kurdish": "Leşker hilketin ser banî.",
+        "english": "Soldiers got onto the roof.",
+        "audio": "xk_soldiers_onto_roof.mp3"
+      },
+      {
+        "kurdish": "Ev nêrdewan bi kûderê ve hildikeve?",
+        "english": "Where do these stairs lead?",
+        "audio": "xk_where_stairs_lead.mp3"
+      },
+      {
+        "kurdish": "Ji ber êşa xwe ne karî bikeve xewê.",
+        "english": "He could not fall asleep because of his pain.",
+        "audio": "xk_not_asleep_pain.mp3"
+      },
+      {
+        "kurdish": "Leşker ji avgîzê derketin.",
+        "english": "Soldiers got out of the wetland.",
+        "audio": "xk_soldiers_out_wetland.mp3"
+      }
+    ],
+    "xwendin": [
+      {
+        "kurdish": "Keça cîranê min bijîşkiyê dixwîne.",
+        "english": "My neighbor's daughter is studying medicine.",
+        "audio": "xk_daughter_studying.mp3"
+      },
+      {
+        "kurdish": "Birîna wî bixwîn bû.",
+        "english": "His wound was bloody.",
+        "audio": "xk_wound_bloody.mp3"
+      },
+      {
+        "kurdish": "Ji derçûna xwînê ya lapî zêde mir.",
+        "english": "He died of excessive bleeding.",
+        "audio": "xk_died_of_bleeding.mp3"
+      },
+      {
+        "kurdish": "Ji ber derçûna xwînê ya zêde lawaz ketiye.",
+        "english": "He felt weak because of excessive bleeding.",
+        "audio": "xk_weak_bleeding.mp3"
+      },
+      {
+        "kurdish": "Birîna kêran bû sedema zêde derçûna xwînê.",
+        "english": "The stab wound caused heavy bleeding.",
+        "audio": "xk_stab_wound.mp3"
+      }
+    ],
+    "hînbûn": [
+      {
+        "kurdish": "Mehîneke spî ya apê min heye.",
+        "english": "My uncle has a white mare.",
+        "audio": "xk_uncle_mare.mp3"
+      },
+      {
+        "kurdish": "Hestiyê wê yê şikestî hînî diêşe.",
+        "english": "Her broken bone still hurts.",
+        "audio": "xk_bb_hurts.mp3"
+      }
+    ],
+    "dîtin": [
+      {
+        "kurdish": "Hestiyê şikestî vebîne!",
+        "english": "Detect the broken bone!",
+        "audio": "xk_detect_bb.mp3"
+      },
+      {
+        "kurdish": "Me di daristanê de rêç dîtin.",
+        "english": "We saw tracks in the forest.",
+        "audio": "xk_tracks_forest.mp3"
+      },
+      {
+        "kurdish": "Ez nikanim şekirî vebînim.",
+        "english": "I cannot find the sugar.",
+        "audio": "xk_no_sugar.mp3"
+      }
+    ]
+  },
+  "vocab_with_audio": {
+    "mêr": {
+      "english": "man",
+      "audio": "xk_man.mp3"
+    },
+    "jin": {
+      "english": "woman",
+      "audio": "xk_woman.mp3"
+    },
+    "bav": {
+      "english": "father",
+      "audio": "xk_father.mp3"
+    },
+    "dê": {
+      "english": "mother",
+      "audio": "xk_mother.mp3"
+    },
+    "bira": {
+      "english": "brother",
+      "audio": "xk_brother.mp3"
+    },
+    "xwişk": {
+      "english": "sister",
+      "audio": "xk_sister.mp3"
+    },
+    "keç": {
+      "english": "daughter",
+      "audio": "xk_daughter.mp3"
+    },
+    "ser": {
+      "english": "head",
+      "audio": "xk_head.mp3"
+    },
+    "çav": {
+      "english": "eye",
+      "audio": "xk_eye.mp3"
+    },
+    "poz": {
+      "english": "nose",
+      "audio": "xk_nose.mp3"
+    },
+    "dev": {
+      "english": "mouth",
+      "audio": "xk_mouth.mp3"
+    },
+    "dest": {
+      "english": "hand",
+      "audio": "xk_hand.mp3"
+    },
+    "dil": {
+      "english": "heart",
+      "audio": "xk_heart.mp3"
+    },
+    "nan": {
+      "english": "bread",
+      "audio": "xk_bread.mp3"
+    },
+    "şîr": {
+      "english": "milk",
+      "audio": "xk_milk.mp3"
+    },
+    "çay": {
+      "english": "tea",
+      "audio": "xk_tea.mp3"
+    },
+    "goşt": {
+      "english": "meat",
+      "audio": "xk_meat.mp3"
+    },
+    "hêk": {
+      "english": "egg",
+      "audio": "xk_egg.mp3"
+    },
+    "mast": {
+      "english": "yogurt",
+      "audio": "xk_yogurt.mp3"
+    },
+    "mal": {
+      "english": "house",
+      "audio": "xk_house.mp3"
+    },
+    "gund": {
+      "english": "village",
+      "audio": "xk_village.mp3"
+    },
+    "bajar": {
+      "english": "city",
+      "audio": "xk_city.mp3"
+    },
+    "derî": {
+      "english": "door",
+      "audio": "xk_door.mp3"
+    },
+    "pencere": {
+      "english": "window",
+      "audio": "xk_window.mp3"
+    },
+    "reş": {
+      "english": "black",
+      "audio": "xk_black.mp3"
+    },
+    "spî": {
+      "english": "white",
+      "audio": "xk_white.mp3"
+    },
+    "sor": {
+      "english": "red",
+      "audio": "xk_red.mp3"
+    },
+    "zer": {
+      "english": "yellow",
+      "audio": "xk_yellow.mp3"
+    },
+    "kesk": {
+      "english": "green",
+      "audio": "xk_green.mp3"
+    },
+    "şîn": {
+      "english": "blue",
+      "audio": "xk_blue.mp3"
+    },
+    "germ": {
+      "english": "hot",
+      "audio": "xk_hot.mp3"
+    },
+    "sar": {
+      "english": "cold",
+      "audio": "xk_cold.mp3"
+    }
+  }
+}

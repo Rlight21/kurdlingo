@@ -1,0 +1,94 @@
+[
+  {
+    "word": "gotin",
+    "3sg_present": "dibêje",
+    "past_stem": "got",
+    "pres_stem": "bêj",
+    "pres_prefix": "di",
+    "past_stem2": "got",
+    "imp_prefix": "bi"
+  },
+  {
+    "word": "hatin"
+  },
+  {
+    "word": "çûn",
+    "3sg_present": "diçe",
+    "past_stem": "çû"
+  },
+  {
+    "word": "dîtin",
+    "3sg_present": "dibîne",
+    "past_stem": "dît",
+    "pres_stem": "bîn",
+    "pres_prefix": "di",
+    "past_stem2": "dît",
+    "imp_prefix": "bi"
+  },
+  {
+    "word": "kirin",
+    "3sg_present": "dike",
+    "past_stem": "kir"
+  },
+  {
+    "word": "xwarin"
+  },
+  {
+    "word": "dan",
+    "pres_stem": "d",
+    "pres_prefix": "di",
+    "past_stem2": "",
+    "imp_prefix": "bi",
+    "transitivity": "intransitive"
+  },
+  {
+    "word": "girtin",
+    "3sg_present": "digire",
+    "past_stem": "girt",
+    "pres_stem": "gir",
+    "pres_prefix": "di",
+    "past_stem2": "girt",
+    "imp_prefix": "bi"
+  },
+  {
+    "word": "ketin",
+    "pres_stem": "kev",
+    "pres_prefix": "di",
+    "past_stem2": "ket",
+    "imp_prefix": "bi"
+  },
+  {
+    "word": "bûn"
+  },
+  {
+    "word": "xwestin",
+    "3sg_present": "dixwaze",
+    "past_stem": "xwest"
+  },
+  {
+    "word": "zanîn"
+  },
+  {
+    "word": "nasîn"
+  },
+  {
+    "word": "nivîsîn"
+  },
+  {
+    "word": "anîn",
+    "3sg_present": "tîne",
+    "past_stem": "anî"
+  },
+  {
+    "word": "vexwarin"
+  },
+  {
+    "word": "axaftin"
+  },
+  {
+    "word": "rabûn"
+  },
+  {
+    "word": "rûniştin"
+  }
+]

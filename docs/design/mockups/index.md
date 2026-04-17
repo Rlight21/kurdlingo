@@ -55,6 +55,87 @@ _Iterated version: 3D textured mountains · Roj sun visible above nodes · Agir�
 
 ---
 
+---
+
+# Nano Banana Mockups (High-Fidelity, March 2026)
+
+Style: warm amber-gold palette, golden eagle mascot, Kurdish mountain trail theme.
+Tool: Nano Banana AI. These supersede the Stitch wireframes as the target visual design.
+
+**Design notes:**
+- Sun checkpoint nodes must have **21 teeth** (not 8) — matches Kurdistan Roj sun
+- Mountain trail home screen is **zoomed-in** (summit never visible, no bird's-eye view)
+- Scrolling the trail **orbits the camera** around the mountain while climbing
+
+## 7. Welcome / Onboarding (Nano Banana)
+_Eagle on ledge, "DEST PÊ BIKE" CTA, Kurmancî selector, soft wall (lesson before sign-up)._
+
+`nb-01-welcome.png`
+
+## 8. Mountain Trail — Zoomed In (Nano Banana)
+_Close-up view of trail on mountainside. 3-4 checkpoints visible, summit hidden. Eagle ahead on rock._
+
+`nb-02-mountain-trail.png`
+
+## 9. Mountain Trail — Scroll/Spin Concept (Nano Banana)
+_Three-frame diagram showing how vertical scroll rotates camera around mountain._
+
+`nb-03-mountain-scroll.png`
+
+## 10. Multiple Choice Exercise (Nano Banana)
+_"NAN" — What does this mean? Four answer pills, green CHECK button._
+
+`nb-04-multiple-choice.png`
+
+## 11. Word Bank / Sentence Build (Nano Banana)
+_"My name is Roni" → drag word pills into slots. Kurdish char bar (ê î û ç ş)._
+
+`nb-05-word-bank.png`
+
+## 12. Listening Exercise (Nano Banana)
+_Speaker button, "What do you hear?", eagle cupping ear. Four answer choices._
+
+`nb-06-listening.png`
+
+## 13. Skill Tree Detail / Checkpoint Tap (Nano Banana)
+_Bottom sheet: DERSA 3 — Xwarin/Food. Rounds 1-4, word strength meters._
+
+`nb-07-skill-detail.png`
+
+## 14. Leaderboard / League (Nano Banana)
+_LÎGA ZÊRÎN shield, ranked user list, green promotion zone, red demotion zone._
+
+`nb-08-leaderboard.png`
+
+## 15. Hearts / Lives Overlay (Nano Banana)
+_"DILÊ TE QEDIYA!" — sad eagle, practice or upgrade options, countdown timer._
+
+`nb-09-hearts.png`
+
+## 16. Lesson Complete (Nano Banana)
+_"AFERIN!" — eagle holding Newroz torch (Kawa's fire), wings spread, Kurdish flag confetti, XP/accuracy/words/time stats._
+
+`nb-10-lesson-complete.png`
+
+## 17. Profile / Stats (Nano Banana)
+_Streak, XP, gems, weekly activity heatmap, achievements, friends leaderboard._
+
+`nb-11-profile.png`
+
+## 18. Settings / MÎHENG (Nano Banana)
+_Daily goal selector, sound/notification toggles, Kurmancî/English switch, dark mode._
+
+`nb-12-settings.png`
+
+## 19. First Batch — All Screens Combined (Nano Banana)
+_Original combined output with welcome, multiple choice, lesson complete, profile, settings._
+
+`nb-00-combined-first-batch.png`
+
+---
+
+# Stitch Wireframes (Early Sketches, March 2026)
+
 ## Stitch Project Reference
 
 All screens live in Stitch project `14141357589722961557` and can be exported as HTML.

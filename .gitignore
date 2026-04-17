@@ -1,4 +1,4 @@
-# Flutter / Dart
+# Flutter / Dart (kept in case of future cross-platform consideration)
 .dart_tool/
 .flutter-plugins
 .flutter-plugins-dependencies
@@ -8,6 +8,16 @@
 build/
 *.g.dart
 *.freezed.dart
+
+# Xcode / Swift
+*.xcodeproj/xcuserdata/
+*.xcworkspace/xcuserdata/
+DerivedData/
+*.xcuserstate
+*.hmap
+*.ipa
+*.dSYM.zip
+*.dSYM
 
 # IDE
 .idea/
@@ -24,15 +34,19 @@ Thumbs.db
 *.pem
 supabase/.env
 
+# MCP config (contains server tokens and API keys)
+.mcp.json
+
+# Claude local settings
+.claude/settings.local.json
+.claude/plans/
+.claude/todos/
+
 # Audio assets (large files — store in Supabase Storage, not git)
 assets/audio/generated/
 
 # Logs
 *.log
 
-# Claude local state (but keep agents and memory)
-.claude/plans/
-.claude/todos/
-
-# Raw data dumps (too large for git)
+# Raw data dumps (too large for git — re-download from kaikki.org)
 data/raw/

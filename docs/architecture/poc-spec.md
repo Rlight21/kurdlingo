@@ -42,8 +42,8 @@ is in scope for Sprint 1.
 - Audio playback (deferred to Sprint 2)
 - Streak tracking and last-active-date logic
 - Multiple exercise types (only Multiple Choice L2 → L1)
-- Leagues, leaderboards, and XP rankings (dropped permanently)
-- Hearts / lives system (dropped permanently)
+- Leagues, leaderboards, and XP rankings (deferred to Sprint 2+)
+- Hearts / lives system (deferred to Sprint 2+)
 - Sorani / Zazaki dialects
 - Push notifications
 - Offline content download

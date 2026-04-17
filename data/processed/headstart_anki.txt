@@ -1,0 +1,2091 @@
+DLI KURMANJI HEADSTART ANKI DECK — Defense Language Institute
+Source: Kurmanji Kurdish Headstart (Anki deck)
+Total vocab: 523 | Total sentences: 520
+
+=== VOCABULARY ===
+
+EN: man | KU: mêr
+EN: woman | KU: jin
+EN: young man | KU: xort
+EN: king | KU: mîr
+EN: queen | KU: jinmîr
+EN: prince | KU: mîrza
+EN: palace | KU: qesr
+EN: name | KU: nav
+EN: age | KU: salî
+EN: basket | KU: zembîl
+EN: gold | KU: zêr
+EN: silver | KU: zîv
+EN: bed | KU: nivîn
+EN: cliff | KU: zinar
+EN: grave | KU: gor
+EN: Gold is expensive. | KU: Zêr giranbiha ye.
+EN:  | KU: televîzyon
+EN:  | KU: radyo
+EN:  | KU: kompûter
+EN:  | KU: înternet
+EN: elektrîk | KU: Elektrîk (electricity) is used as commonly as its Kurmanji equivalent "kareba."
+EN:  | KU: lampe
+EN:  | KU: trafîk
+EN:  | KU: bank
+EN: system | KU: sîstem
+EN: report | KU: rapor
+EN:  | KU: pasaport
+EN:  | KU: sînema
+EN:  | KU: trên
+EN:  | KU: ferîbot
+EN:  | KU: telefon
+EN: officer | KU: efser
+EN:  | KU: tank
+EN: plan | KU: plan
+EN: regime | KU: rejîm
+EN:  | KU: roket
+EN:  | KU: bombe
+EN:  | KU: sabotaj
+EN: mine | KU: mayin
+EN:  | KU: paraşût
+EN: operasyon | KU: operasyon
+EN: agent | KU: ajan
+EN: uniform | KU: unîforma
+EN: propaganda | KU: propaganda
+EN: signal | KU: sinyal
+EN:  | KU: satalît
+EN: Welcome to Amed. | KU: Bixêr hatî Amedê.
+EN:  | KU: sifir
+EN:  | KU: yek
+EN:  | KU: du
+EN:  | KU: sê
+EN:  | KU: çar
+EN:  | KU: pênc
+EN:  | KU: şeş
+EN:  | KU: heft
+EN:  | KU: heşt
+EN:  | KU: neh
+EN:  | KU: deh
+EN: number | KU: jimar
+EN: identification card number | KU: jimara nasnameyê
+EN: telephone number | KU: jimara telefonê
+EN: country code | KU: koda welatî
+EN: city code | KU: koda bajarî
+EN: serial number | KU: jimara rêzê
+EN: registration number | KU: jimara tomarê
+EN: ten soldiers | KU: deh leşker
+EN: two soldiers | KU: du leşker
+EN: seven soldiers | KU: heft leşker
+EN: one tank | KU: tankek
+EN: eight tanks | KU: heşt tank
+EN: three tanks | KU: sê tank
+EN: five generals | KU: pênc general
+EN: six generals | KU: şeş general
+EN: nine meters | KU: neh metre
+EN: zero meters | KU: sifir metre
+EN: four meters | KU: çar metre
+EN: It's 10:00. | KU: Saet deh ye.
+EN: It's 11:00. | KU: Saet yazdeh ye.
+EN: It's 12:00. | KU: Saet duazdeh ye.
+EN: It's 13:00. | KU: Saet sêzdeh ye.
+EN: It's 14:00. | KU: Saet çardeh ye.
+EN: It's 15:00. | KU: Saet pazdeh ye.
+EN: It's 16:00. | KU: Saet şazdeh ye.
+EN: It's 17:00. | KU: Saet hevdeh ye.
+EN: It's 18:00. | KU: Saet heşdeh ye.
+EN: It's 19:00. | KU: Saet nuzdeh ye.
+EN: It's 20:00. | KU: Saet bîst e.
+EN: It's 21:00. | KU: Saet bîstûyek e.
+EN: It's 22:00. | KU: Saet bîstûdu ye.
+EN: It's 23:00. | KU: Saet bîstûsê ye.
+EN: It's 24:00. | KU: Saet bîstûçar e.
+EN: school | KU: xwendegeh
+EN: hospital | KU: nexweşxane
+EN: mosque | KU: mizgeft
+EN: church | KU: dêr
+EN: bridge | KU: pir
+EN: post office | KU: postexane
+EN: city | KU: şaredarî
+EN: factory | KU: karxane
+EN: police station | KU: baregeha polîsan
+EN: traffic light | KU: lampeya trafîkê
+EN: crossroad | KU: xaçerê
+EN: right | KU: rast
+EN: left | KU: çep
+EN: straight | KU: rasterast
+EN: back | KU: berepaş
+EN: car | KU: tirimbêl
+EN: airplane | KU: balafir
+EN: ship | KU: keştî
+EN: bus | KU: otobus
+EN: share taxi | KU: dolmîş
+EN: taxi | KU: texsî
+EN: subway | KU: metro
+EN: motorcycle | KU: motorsiklet
+EN: bicycle | KU: duçerxe
+EN: on foot | KU: peyar
+EN: ticket | KU: bilêt
+EN: information | KU: agahdarî
+EN: to get on | KU: siwar bûn
+EN: to get off | KU: daketin
+EN: soldier | KU: leşker
+EN: Peshmerge | KU: pêşmerge
+EN: guerrilla | KU: gerîla
+EN: military forces | KU: artêş
+EN: base | KU: bingeh
+EN: headquarters | KU: baregeh
+EN: barracks | KU: leşkergeh
+EN: unit | KU: yekîne
+EN: commander | KU: qumandan
+EN: security | KU: ewlekarî
+EN: checkpoint | KU: zalgeh
+EN: special forces | KU: Hêzên taybet
+EN: peacekeeping forces | KU: hêzên aştiyê
+EN: gendarmerie | KU: cendirme
+EN: army | KU: Hêzên Bejayî
+EN: navy | KU: Hêzên Deryayî
+EN: air force | KU: Hêzên Asmanî
+EN: marines | KU: Piyadeyên Deryayî
+EN: enemy soldiers | KU: leşkerên dijminan
+EN: Kurdish Peshmerge | KU: Pêşmergeyên Kurdan
+EN: national military forces | KU: artêşa neteweyî
+EN: military headquarters | KU: baregeha leşkerî
+EN: air force barracks | KU: leşkergeha Hêzên Asmanî
+EN: military unit | KU: yekîneya leşkerî
+EN: unit commander | KU: qumandanê yekînê
+EN: national security | KU: ewlekariya neteweyî
+EN: police checkpoint | KU: zalgeha polîsan
+EN: strong Marines | KU: piyadeyên Deryayî yên xurt
+EN: army vehicle | KU: amyareke Hêzên Bejajî
+EN: air force pilot | KU: balafirvanekî Hêzên Asmanî
+EN: special forces | KU: Hêzên taybet
+EN: Soldiers are exercising. | KU: Leşker meşq dikin.
+EN: Sunday | KU: Yekşem
+EN: Monday | KU: Duşem
+EN: Tuesday | KU: Sêşem
+EN: Wednesday | KU: Çarşem
+EN: Thursday | KU: Pêncşem
+EN: Friday | KU: Înî
+EN: Saturday | KU: Şemî
+EN: during the week | KU: nava heftê
+EN: weekend | KU: dawiya heftê
+EN: convenient | KU: guncaw
+EN: when | KU: kengî
+EN: At what time? | KU: di saet çendan de
+EN: appointment | KU: jîvan
+EN: late | KU: dereng
+EN: early | KU: zû
+EN: Yesterday was Monday. | KU: Duhî Duşem bû.
+EN: Today is Tuesday. | KU: Îro Sêşem e.
+EN: Tomorrow is Wednesday. | KU: Sibe Çarşem e.
+EN: neighborhood | KU: tax
+EN: house | KU: mal
+EN: gate | KU: dergeh
+EN: fence | KU: çeper
+EN: yard | KU: hewş
+EN: door | KU: derî
+EN: window | KU: pencere
+EN: corridor | KU: dalan
+EN: room | KU: ode
+EN: kitchen | KU: metbex
+EN: bathroom | KU: serşok
+EN: WC (water closet) | KU: avdestxane
+EN: roof | KU: ban
+EN: ceiling | KU: asraq
+EN: stairs | KU: nêrdewan
+EN: Sit! | KU: Rûne!
+EN: Stand up! | KU: Rabe!
+EN: Wait! | KU: Li bendê bimîne!
+EN: Come! | KU: Were!
+EN: Go! | KU: Biçe!
+EN: Stop! | KU: Raweste!
+EN: Take! | KU: Bistîne!
+EN: Give! | KU: Bide!
+EN: Put down! | KU: Deyne!
+EN: Pick up! | KU: Hilîne!
+EN: Speak! | KU: Biaxive!
+EN: Listen! | KU: Guhdarî bike!
+EN: Open! | KU: Veke!
+EN: Close! | KU: Bigire!
+EN: Let go! | KU: Berde!
+EN: Turn off! | KU: Vemirîne!
+EN: Load! | KU: Barî dagire!
+EN: Unload! | KU: Barî deyne!
+EN: Rûne ser sendeliyê! | KU: Sit on the chair!
+EN: Vê gavê rabe! | KU: Stand up now!
+EN: Were virê! | KU: Come here!
+EN: Ji virê biçe! | KU: Go away!
+EN: Kaxêzê bistîne! | KU: Take the paper!
+EN: Çanteya piştê hilîne! | KU: Pick up the backpack!
+EN: Guhdariya min bike! | KU: Listen to me!
+EN: Derî veke! | KU: Open the door!
+EN: Pencerê bigire! | KU: Close the window!
+EN: Hêdî hêdî rabe! | KU: Stand up slowly!
+EN: Destê wî berde! | KU: Let go of his hand!
+EN: Çanteya piştê veke! | KU: Open the bag!
+EN: Barî deyne! | KU: Unload!
+EN: Speak to her! | KU: Bi wê re biaxive!
+EN: Listen to him! | KU: Guhdariya wî bike!
+EN: Open the window! | KU: Pencerê veke!
+EN: Close the door! | KU: Derî bigire!
+EN: Load the ammunition! | KU: Cebilxanê dagire!
+EN: Unload the car! | KU: Barî ji tirimbêlê deyne!
+EN: Go outside! | KU: Biçe dervê!
+EN: red | KU: sor
+EN: yellow | KU: zer
+EN: blue | KU: şîn
+EN: white | KU: spî
+EN: black | KU: reş
+EN: green | KU: kesk
+EN: gray | KU: gewr
+EN: orange | KU: porteqalî
+EN: purple | KU: mor
+EN: khaki | KU: xakî
+EN: brown | KU: qehweyî
+EN: beige | KU: bej
+EN: navy blue | KU: lacîwerd
+EN: olive green | KU: keskê zeytûnî
+EN: silver | KU: zîvî
+EN: gold | KU: zêrî
+EN: bronze | KU: bronzî
+EN: gunmetal gray | KU: qerşûnî
+EN: Red Crescent | KU: Heyva Sor
+EN: yellow line | KU: xeta zer
+EN: blue airplane | KU: balafira şîn
+EN: white ambulance | KU: canparêza spî
+EN: black boots | KU: spostalên reş
+EN: green backpack | KU: çanteya piştê ya kesk
+EN: gray helmet | KU: kaska gewr
+EN: orange door | KU: deriyê porteqalî
+EN: purple shirt | KU: kirasê mor
+EN: khaki tent | KU: çadira xakî
+EN: brown canteen | KU: cewdikê qehweyî
+EN: beige cap | KU: kumê bej
+EN: navy blue pants | KU: pantolê lacîwerd
+EN: silver shawl | KU: şala zîvî
+EN: gold button | KU: bişkoja zer
+EN: bronze horse | KU: hespê bronzî
+EN: gunmetal gray car | KU: tirimbêla qerşûnî
+EN: mother | KU: dê
+EN: father | KU: bav
+EN: grandmother | KU: dapîr
+EN: grandfather | KU: bapîr
+EN: son | KU: law
+EN: daughter | KU: keç
+EN: grandchild | KU: nevî
+EN: relative | KU: lêzim
+EN: sister | KU: xwişk
+EN: brother | KU: bira
+EN: aunt (paternal) | KU: met
+EN: aunt (maternal) | KU: xaltî
+EN: uncle (paternal) | KU: ap
+EN: uncle (maternal) | KU: xal
+EN: wife | KU: jin
+EN: husband | KU: mêr
+EN: family | KU: malbat
+EN: baby | KU: bebik
+EN: Diya ciwan | KU: young mother
+EN: Bavê mijûl | KU: busy father
+EN: Lawê bejnbilind | KU: tall son.
+EN: Bapîrê çalak | KU: active grandfather
+EN: Dapîra jîr | KU: wise grandmother
+EN: Keça bedew | KU: beautiful daughter
+EN: Neviyê dengbilind | KU: loud grandchild In
+EN: Apê destvekirî | KU: generous uncle
+EN: Xalê bejnkin | KU: short uncle In
+EN: Mêrê dewlemend | KU: rich husband
+EN: Meta porsor | KU: read-headed aunt
+EN: Xaltiya kej | KU: blond aunt
+EN: Birayê biçûk | KU: younger brother
+EN: Xwîşka mezin | KU: older sister
+EN: Malbata rewşenbîr | KU: intellectual family
+EN: young | KU: ciwan
+EN: old | KU: pîr
+EN: short | KU: bejnkin
+EN: tall | KU: bejnbilind
+EN: thin | KU: zirav
+EN: overweight | KU: qelew
+EN: blond | KU: kej
+EN: brunette | KU: esmer
+EN: boy | KU: law
+EN: girl | KU: keç
+EN: fair-skinned | KU: tenspî
+EN: middle-aged | KU: navsere
+EN: bald | KU: serzelût
+EN: young student | KU: xwendakarê ciwan
+EN: bald doctor | KU: bijîşkê serzelût
+EN: old teacher | KU: mamosteya pîr
+EN: his short brother | KU: birayê wî yê bejnkin
+EN: my middle-aged neighbor | KU: cîranê min ê navsere
+EN: someone tall | KU: kesekî bejnbilind
+EN: thin saleswoman | KU: firoşera zirav
+EN: fair-skinned child | KU: zarokekî tenspî
+EN: overweight young man | KU: xortê qelew
+EN: blond pharmacist | KU: dermansazê kej
+EN: middle sister | KU: keça navîn
+EN: her brunette sister | KU: xwîşka wê ya esmer
+EN: rich man | KU: mêrekî dewlemend
+EN: capable woman | KU: jineke jêhatî
+EN: older boy | KU: lawê mezin
+EN: foggy | KU: bimij
+EN: cloudy | KU: biewr
+EN: dry | KU: hişk
+EN: humid | KU: nemdar
+EN: to rain | KU: baran barîn
+EN: to snow | KU: berf barîn
+EN: to hail | KU: zîpik barîn
+EN: sunny | KU: bitav
+EN: windy | KU: biba
+EN: cold | KU: sar
+EN: hot | KU: germ
+EN: summer | KU: havîn
+EN: winter | KU: zivistan
+EN: spring | KU: bihar
+EN: fall | KU: payîz
+EN: season | KU: demsal
+EN: storm | KU: bahoz
+EN: tornado | KU: babelîsk
+EN: foggy day | KU: roja bimij
+EN: forceful tornado | KU: babelîska bihêz
+EN: cloudy sky | KU: asmanê biewr
+EN: violent storm | KU: bahoza dijwar
+EN: dry season | KU: demsala hişk
+EN: best season | KU: demsala baştirîn
+EN: humid climate | KU: avûhewaya nemdar
+EN: nice fall | KU: payîza xweş
+EN: It is raining. | KU: Baran dibare.
+EN: colorful spring | KU: bihara rengîn
+EN: long winter | KU: zivistana dirêj
+EN: short summer | KU: havîna kurt
+EN: It is hailing. | KU: Zîpik dibare.
+EN: It is snowing. | KU: Berf dibare.
+EN: sunny day | KU: roja bitav
+EN: windy area | KU: herêma biba
+EN: cold weather | KU: seqaya sar
+EN: hot day | KU: roja germ
+EN: It's cold today. | KU: Îro sar e.
+EN: It's hot today. | KU: Îro germ e.
+EN: I like fall. | KU: Ez ji payîzê hez dikim.
+EN: head | KU: ser
+EN: neck | KU: stû
+EN: chest | KU: sîng
+EN: back | KU: pişt
+EN: arm | KU: pîl
+EN: hand | KU: dest
+EN: finger | KU: tilî
+EN: leg | KU: çêq
+EN: foot | KU: pê
+EN: eye | KU: çav
+EN: nose | KU: poz
+EN: mouth | KU: dev
+EN: heart | KU: dil
+EN: stomach | KU: zik
+EN: skin | KU: çerm
+EN: head wound | KU: birîna serî
+EN: thick neck | KU: stûyê qalind
+EN: chest compression | KU: tengbûna sîngê
+EN: backache | KU: êşa piştê
+EN: left arm | KU: pîlê çepê
+EN: broken hand | KU: destê şikestî
+EN: ring finger | KU: tiliya gustîlkê
+EN: short legs | KU: çêqên kin
+EN: big feet | KU: piyên mezin
+EN: bulging eyes | KU: çavên beliqî
+EN: crooked nose | KU: pozê xwar
+EN: closed mouth | KU: devê girtî
+EN: sick heart | KU: dilê nexweş
+EN: full stomach | KU: zikê têr
+EN: burned skin | KU: çermê şewitî
+EN: My head hurts. | KU: Serê min diêşe.
+EN: casualty | KU: winda
+EN: field care | KU: xwedîkirina li qadê
+EN: wound | KU: birîn
+EN: burn | KU: sotin
+EN: bandage | KU: gûsik
+EN: shock | KU: şok
+EN: broken bone | KU: hestiyê şikestî
+EN: head trauma | KU: hejana serî
+EN: first aid | KU: alîkariya pêşîn
+EN: bleeding | KU: xwînderçûn
+EN: infection | KU: helgirtin
+EN: breathing | KU: bêhn girtin
+EN: pulse | KU: rehjen
+EN: medic | KU: doxtor
+EN: resuscitation | KU: vejiyandin
+EN: patient | KU: nexweş
+EN: pain | KU: êş
+EN: medicine | KU: derman
+EN: Give field care! | KU: Li qadê xwedî bike!
+EN: Treat the burn! | KU: Şewatê tedawî bike!
+EN: Apply a bandage! | KU: Gûsikê lê bike!
+EN: Minimize his shock! | KU: Şoka wî bike kêmtirîn!
+EN: Give first aid. | KU: Alîkariya pêşîn bide
+EN: Stop the bleeding! | KU: Derçûna xwînê rawestîne!
+EN: Prevent infection! | KU: Pêşî li helgirtinê bigire!
+EN: Monitor his breathing! | KU: Çavnêriya bêhngirtina wî bike!
+EN: Take his pulse! | KU: Rehjena wî bigire!
+EN: Call the medic! | KU: Bangî birînpêçî bike!
+EN: Begin the resuscitation! | KU: Dest bi vejiyandinê bike!
+EN: Burns often blister. | KU: Bi gelemperî bilq li cihê şewatê peyda dibin.
+EN: mountain | KU: çiya
+EN: forest | KU: daristan
+EN: valley | KU: gelî
+EN: plains | KU: deşt
+EN: hill | KU: gir
+EN: island | KU: girav
+EN: wetland | KU: avgîz
+EN: lake | KU: gol
+EN: waterfall | KU: avşir
+EN: river | KU: robar
+EN: ocean | KU: okyanûs
+EN: cave | KU: şikeft
+EN: gulf | KU: delav
+EN: desert | KU: çol
+EN: mountain pasture | KU: zozan
+EN: Mount Ararat | KU: çiyayê Agirî
+EN: big forest | KU: daristana mezin
+EN: Zîlan Valley | KU: geliya Zîlan
+EN: Mûş Plain | KU: deşta Mûşê
+EN: Navok Hill | KU: girê Navokê
+EN: small island | KU: girava biçûk
+EN: southern wetland | KU: avgîza başûrê
+EN: green lake | KU: gola hêşîn
+EN: tall waterfall | KU: avşira bilind
+EN: Euphrates River | KU: robarê Ferat
+EN: Pacific Ocean | KU: okyanûsa Pasîfîkê
+EN: mountain caves | KU: şikeftên çiyan
+EN: Gulf of Îskenderûn | KU: delava Îskenderûnê
+EN: stone desert | KU: çola kevirî
+EN: Mount Qendîl pasture | KU: zozana Qendîlê
+EN: tunnel | KU: tûnel
+EN: major road | KU: şahrê
+EN: minor road | KU: rêya biçûk
+EN: canal | KU: co
+EN: railroad | KU: rêya hesinî
+EN: city | KU: bajar
+EN: capital | KU: paytext
+EN: airport | KU: balafirgeh
+EN: farm | KU: çewlik
+EN: military area | KU: herêma leşkerî
+EN: mine | KU: kan
+EN: dam | KU: bendav
+EN: shrine | KU: ziyaretgeh
+EN: village | KU: gund
+EN: harbor | KU: bender
+EN: long tunnel | KU: tûnela dirêj
+EN: new major road | KU: şahrêya nû
+EN: old minor road | KU: rêya biçûk a kevn
+EN: narrow canal | KU: coya teng
+EN: railroad tracks | KU: xeta rêya hesinî
+EN: big city | KU: bajarê mezin
+EN: former capital | KU: paytexta berê
+EN: international airport | KU: balafirgeha navneteweyî
+EN: tribe's farms | KU: çewlikên aşîretê
+EN: large military area | KU: herêma leşkerî ya fireh
+EN: coal mine | KU: kana komirê
+EN: small dam | KU: bendava biçûk
+EN: holy shrine | KU: ziyatetgeha pîroz
+EN: rich village | KU: gundê dewlemend
+EN: harbor road | KU: rêya benderê
+EN: Iraqi border | KU: sînora Îraqê
+EN: thick pipeline | KU: boriya neftê ya stûr
+EN: fruit | KU: mêwe
+EN: grapes | KU: tirî
+EN: vegetables | KU: zerzewat
+EN: potato | KU: kartol
+EN: meat | KU: goşt
+EN: beef | KU: goştê golikan
+EN: chicken | KU: goştê mirîşkan
+EN: lamb | KU: goştê berxan
+EN: milk | KU: şîr
+EN: cheese | KU: penîr
+EN: egg | KU: hêk
+EN: bread | KU: nan
+EN: salt | KU: xwê
+EN: sugar | KU: şekir
+EN: tea | KU: çay
+EN: coffee | KU: qehwe
+EN: yogurt | KU: mast
+EN: olive | KU: zeytûn
+EN: I ate fruit. | KU: Min mêwe xwar.
+EN: weapon | KU: çek
+EN: pistol | KU: demançe
+EN: revolver | KU: şeşar
+EN: automatic rifle | KU: tifinga xweger
+EN: sniper rifle | KU: tifinga segvanan
+EN: shotgun | KU: tifing
+EN: machine gun | KU: mîtralyoz
+EN: sub-machine gun | KU: xweşkêş
+EN: grenade | KU: narincok
+EN: landmine | KU: mayin
+EN: UXO (unexploded ordnance) | KU: teqemeniya neteqandî
+EN: ammunition | KU: cebilxane
+EN: mortar | KU: topa hawanê
+EN: anti-tank weapon | KU: tankşikên
+EN: anti-aircraft weapon | KU: balafirşikên
+EN: body armor | KU: zirxê laşî
+EN: bullet-proof vest | KU: zirxpûş
+EN: Load the pistol! | KU: Demançê dagire!
+EN: Fire the revolver! | KU: Şeşagirê berde!
+EN: Throw the grenade! | KU: Narincokê bihavêje!
+EN: Load the ammunition! | KU: Posatê barke!
+EN: Load the mortar! | KU: Hawinê topê barke!
+EN: Load the RPG! | KU: RPGyê barke!
+
+=== SENTENCES ===
+
+EN: The woman is making a meal.
+KU: Jin xwarinê çêdike.
+
+EN: The young man is loading his rifle.
+KU: Xort tifinga xwe dadigire.
+
+EN: It is the king's order.
+KU: Fermana mîrî ye.
+
+EN: The queen fell in love with him.
+KU: Dilê jinmîrê pê ket.
+
+EN: The prince was very honest.
+KU: Mîrza pir durust bû.
+
+EN: The palace is very big.
+KU: Qesr gelek mezin e.
+
+EN: What is your name?
+KU: Navê te çi ye?
+
+EN: Baran is 14 years old.
+KU: Baran 14 salî ye.
+
+EN: These baskets are cheap.
+KU: Ev zembîl erzan in.
+
+EN: I like silver more.
+KU: Ji zîvî pirtir hez dikim.
+
+EN: He is sleeping in his bed.
+KU: Di nivîna xwe de xew dike.
+
+EN: He fell off the cliff.
+KU: Ji serê zinarî ket xwar.
+
+EN: They visit their graves.
+KU: Seredana gora wan dikin.
+
+EN: Do you know this man?
+KU: Tu vî mêrî nas dikî?
+
+EN: Zembîlfiroş's wife agreed to it.
+KU: Jina Zembîlfiroşî pê razî bû.
+
+EN: A young man from their village has died.
+KU: Xortekî ji gundê wan miriye.
+
+EN: The king of Farqîn was old.
+KU: Mîrê Farqînê kal bû.
+
+EN: Zembîlfiroş told the queen that he is penitent.
+KU: Zembîlfiroşî got jinmîrê ku ew tobedar e.
+
+EN: There was a very handsome Kurdish prince.
+KU: Mîrzayekî Kurd ê gelek ciwan hebû.
+
+EN: She called him to her palace.
+KU: Wê ew ji qesra xwe re bang kir.
+
+EN: Tell me your name.
+KU: Ji min re navê xwe bibêje
+
+EN: He saw the burial of a fourteen-year-old.
+KU: Wî veşartina yekî çardeh salî dît.
+
+EN: He started to make baskets.
+KU: Wî dest bi çêkirina zembîlan kir.
+
+EN: Her anklet was gold.
+KU: Xirxalê wê zêr bû.
+
+EN: Her belt is silver.
+KU: Kembera wê zîv e.
+
+EN: She lay in their bed.
+KU: Di nivîna wan de raza.
+
+EN: He threw himself off the top of the cliffs.
+KU: Wî xwe ji serê zinaran berda jêr.
+
+EN: People visit their graves.
+KU: Mirov seredana gora wan dikin.
+
+EN: That man is from Kangal.
+KU: Ew mêr ji Kangalê ye.
+
+EN: The woman bought two big baskets.
+KU: Jinê du zembîlên mezin kirîn.
+
+EN: One day, the prince saw the burial of a 14-year-old young man.
+KU: Rojekê mîrzayî veşartina xortekî çardeh salî dît.
+
+EN: The king sent his soldiers to the region.
+KU: Mîrî leşkerên xwe şandin herêmê.
+
+EN: The queen fell in love with Zembîlfiroş.
+KU: Dilê jinmîrê li Zembîlfiroşî ket.
+
+EN: There was a very handsome Kurdish prince.
+KU: Mîrzayekî Kurd ê gelek ciwan hebû.
+
+EN: The queen called Zembîlfiroş to her palace.
+KU: Jinmîrê Zembîlfiroş ji qesra xwe re bang kir.
+
+EN: He wrote his name.
+KU: Wî navê xwe nivîsand.
+
+EN: My friend Dilovan is nineteen years old.
+KU: Hevalê min Dilovan nozdeh salî ye.
+
+EN: He has made many baskets.
+KU: Wî gelek zembîl çêkirine.
+
+EN: The price of gold has increased.
+KU: Bihayê zêrî bûye bilindtir.
+
+EN: She has put a silver ring on her finger.
+KU: Wê gustîlka zîvî li tiliya xwe kiriye.
+
+EN: He threw his bag onto his bed.
+KU: Wî çanteya xwe avêt ser nivîna xwe.
+
+EN: He looked at the black cliff.
+KU: Wî li zinarê reş nihêrî.
+
+EN: Delal visited her father's grave.
+KU: Delalê seredana gora bavê xwe kir.
+
+EN: I am talking to the man.
+KU: Ez bi mêrî re diaxivim.
+
+EN: Baran works on the computer all day long.
+KU: Baran hemû rojê li ser kompûterê kar dike.
+
+EN: Last night the power [supply] was cut.
+KU: Şeva çûyî elektrîk qut bû.
+
+EN: I withdrew money from the bank today.
+KU: Min îro ji bankê pere kişand.
+
+EN: Berfîn received her new passport.
+KU: Berfîn pasaporta xwe ya nû wergirt.
+
+EN: We got on the train on time.
+KU: Em di wext de li trênê siwar bûn.
+
+EN: Our sergeant changed his plans.
+KU: Çawîşê me planên xwe guhartin.
+
+EN: The Iraqi regime was changed after the war.
+KU: Piştî şerî rejîma Îraqê hat guharandin.
+
+EN: A bomb exploded in the center of the city this afternoon.
+KU: Vê paşnîvroyê di navenda bajêr de bombe teqiya.
+
+EN: Foreign soldiers landed using parachutes.
+KU: Leşkerên biyanî bi paraşûtan dahatin.
+
+EN: Soldiers carried out operations in two regions.
+KU: Leşkeran li du deveran operasyon pêk anîn.
+
+EN: The president met with the generals.
+KU: Serokkomar bi payedaran re kom bû.
+
+EN: Our colonel works until late at night.
+KU: Serhengê me heta derengî şevê kar dike.
+
+EN: Captain Nesrîn called the sergeant.
+KU: Pêşenga Nesrîn bangî çawîşî kir.
+
+EN: Our people support our army.
+KU: Xelkê me piştevaniya artêşa me dike.
+
+EN: There are two thousand soldiers in our regiment.
+KU: Di henga me de du hezar leşker hene.
+
+EN: I saw this news on television.
+KU: Min ev nûçe li ser televîzyonê dît.
+
+EN: The sergeant turned on the lamp in the room.
+KU: Çawîş lampeya odê vêxist.
+
+EN: The Department of Defense modernized its system.
+KU: Wezareta Parastinê sîstema xwe nûjen kir.
+
+EN: Dilşad went to the cinema with his friends.
+KU: Dilşad bi hevalên xwe re çû sînemê.
+
+EN: Soldiers went to their homes by train.
+KU: Leşker bi trênê çûn mala xwe.
+
+EN: They attacked the people with tanks.
+KU: Wan bi tankan êrîşî xelkî kir.
+
+EN: The terrorists threw rockets on that village.
+KU: Terorîstan roket avêtine ser wî gundî.
+
+EN: Twenty people were killed in the military operation.
+KU: Di operasyona leşkerî de bîst kes hatin kuştin.
+
+EN: They were wearing uniforms.
+KU: Wan unîforma li xwe kiribû.
+
+EN: People don't listen to the propaganda of the parties.
+KU: Xelk êdî guhdariya propagandên partiyan nake.
+
+EN: The major gave us permission.
+KU: Pêşrewî destûr da me.
+
+EN: I asked the lieutenant.
+KU: Min ji cîdarê pirsî.
+
+EN: The biggest division is in the north of the country.
+KU: Liqa herî mezin li bakurê welatî ye.
+
+EN: He is the smartest in his brigade.
+KU: Ew di tîpa xwe de yê zîrektirîn e.
+
+EN: The battalion commander talked to us.
+KU: Qumandarê gurdanê bi me re deng kir.
+
+EN: Her name is Delal.
+KU: Navê wê Delal e.
+
+EN: How old is Baran?
+KU: Baran çend salî yî?
+
+EN: What are you doing here?
+KU: Tu li vurê çi dikî?
+
+EN: The wedding is at 12:00.
+KU: Dawet saet duazde ye.
+
+EN: Lunch is at 13:00.
+KU: Firavîn li saet sêzde ye.
+
+EN: The appointment is at 16:00.
+KU: Jivan li saet şazdeh ye.
+
+EN: The meeting starts at 14:00.
+KU: Civîn li saet çardeh dest pê dike.
+
+EN: The lecture is at 17:00.
+KU: Ders gotin li saet hevdeh ye.
+
+EN: The local market closes at 18:00.
+KU: Dikan saet heştdeh tê girtin.
+
+EN: The train leaves at 20:00 sharp.
+KU: Şemendefir yan qîtar saet bîst dirist diçe.
+
+EN: The ball is at 21:00.
+KU: Aheng li saet bîstûyek e.
+
+EN: The departure is at 23:00.
+KU: Çûn li saet bîstûsê ye.
+
+EN: Class starts at 10:00.
+KU: Pol saet deh dest pê dike.
+
+EN: The speech is at 11:00.
+KU: Gotar li saet yazdeh ye.
+
+EN: The bank closes at 15:00.
+KU: Banqe saet pazdeh tê girtin.
+
+EN: The fireworks start at 24:00.
+KU: Agirbazî saet bîstûçar dest pê dikin.
+
+EN: The movie starts at 22:00.
+KU: Filim li saet bîstûdu dest pê dike.
+
+EN: The game ends at 19:00.
+KU: Yarî saet nuzdeh bi dawî dibe.
+
+EN: Baran is going to school.
+KU: Baran diçe xwendegehê.
+
+EN: How does one go to the hospital?
+KU: Mirov çawa diçe nexweşxanê?
+
+EN: Azad is at the mosque.
+KU: Azad li mizgeftê ye.
+
+EN: Who works at the factory?
+KU: Kî li karxanê kar dike?
+
+EN: He was taken to the police station.
+KU: Ew hat birin baregeha polîsan.
+
+EN: Did you get a permit from the city (hall)?
+KU: Te ji şaredariyê destûrname girt?
+
+EN: Where is the Saffron Church?
+KU: Dêra Zeferan li kûderê ye?
+
+EN: Go over the bridge.
+KU: Di ser pirê re biçe.
+
+EN: I am going to the post office.
+KU: Ez diçim postexanê.
+
+EN: People have gathered at the crossroad.
+KU: Xelk li ser xaçerêyê kom bûye.
+
+EN: Berfîn stopped at the traffic light.
+KU: Berfîn li lampeya trafîkê rawestiya.
+
+EN: Our building is on the right side.
+KU: Avahiya me li aliyê rastê ye.
+
+EN: The bank is on your left.
+KU: Banka li çepa te ye.
+
+EN: Turning around is forbidden.
+KU: Berepaş vegerîn qedexe ye.
+
+EN: The store is on this street.
+KU: Dikan li ser vê kolanê ye.
+
+EN: The mosque is on the right.
+KU: Mizgeft li rastê ye.
+
+EN: We passed through the market.
+KU: Em di bazarê re derbas bûn.
+
+EN: The airport is outside the city.
+KU: Balafirgeh li derveyî bajêr e.
+
+EN: How does one go to the school?
+KU: Mirov çawa diçe xwendegehê?
+
+EN: Where is the hospital?
+KU: Nexweşxane li kûderê ye?
+
+EN: Where is the mosque?
+KU: Mizgeft li kûderê ye?
+
+EN: Where is the post office?
+KU: Postexane li kûderê ye?
+
+EN: How does one go to the city hall?
+KU: Mirov çawa diçe şaredariyê ?
+
+EN: Where is the police station?
+KU: Baregeha polîsan li kûderê ye?
+
+EN: How long does it take to get there by car?
+KU: Bi tirimbêlê di çiqas demê de digehîjin wê derê?
+
+EN: At what time is the airplane departing?
+KU: Balafir di saet çendan de radibe?
+
+EN: When is the train arriving?
+KU: Trên kengî digehîje?
+
+EN: How many people travel on this ship?
+KU: Çend kes di vê keştiyê de geşt dikin?
+
+EN: How many buses are there in a day?
+KU: Di rojekê de çend otobus hene?
+
+EN: Does this share taxi pass by the hospital?
+KU: Ev dolmîş di ber nexweşxanê re derbas dibe?
+
+EN: Who paid the taxi fare?
+KU: Heq (right) also means compensation.
+
+EN: Is there a subway in your city?
+KU: Li bajarê we metro heye?
+
+EN: Can one drive a motorcycle on this street?
+KU: Mirov dikane li ser vê kolanê de motorsikletê biajo?
+
+EN: Can one go there by bicycle?
+KU: Mirov dikare bi duçerxê biçe wê derê?
+
+EN: Is it better if I go there on foot?
+KU: Baştir e eger ez peyar biçim wê derê?
+
+EN: Where can you buy a ticket?
+KU: Bilêt li kûderê tên firotin?
+
+EN: Can you give me some information?
+KU: Tu dikanî hin agahdariyê bidî min?
+
+EN: Which bus do I need to get on?
+KU: Divê ez li kîjan otobusê siwar bibim?
+
+EN: Where will we get off the train?
+KU: Em dê li kûderê ji trênê dakevin?
+
+EN: Delal is driving a red car.
+KU: Delal tirimbêleke sor diajo.
+
+EN: Every day there is a flight to Amed.
+KU: Ji Amedê re hero balafirek heye.
+
+EN: There are many people on the train.
+KU: Di trênê de gelek kes hene.
+
+EN: We crossed to the other side of the lake by ship.
+KU: Em bi keştiyê derbasî aliyê golê yê din bûn.
+
+EN: The bus to Xarput departed half an hour ago.
+KU: Otobusa Xarputê berî nîv saetê rabû.
+
+EN: There is no space in the shared taxi.
+KU: Di dolmîşê de cih tune ye.
+
+EN: A taxi is very expensive.
+KU: Texsî gelek giranbiha ye.
+
+EN: There is no subway in our city.
+KU: Li bajarê me metro tune ye.
+
+EN: Berzan goes to work by motorcycle.
+KU: Berzan bi motorsikletê diçe ser karê xwe.
+
+EN: Ronahî went to school by bicycle.
+KU: Ronahî bi duçerxê çû xwendegehê.
+
+EN: I came here on foot.
+KU: Ez peyar hatim virê.
+
+EN: Delal bought her ticket for Reha.
+KU: Delalê bilêta xwe ya ji Rehayê re kirî.
+
+EN: I received information on this.
+KU: Min li ser vê yekê agahdarî stand.
+
+EN: We will get in the shared taxi.
+KU: Em dê li dolmîşê siwar bibin.
+
+EN: We will get off at the next stop.
+KU: Em dê li rawesteka bê de dakevin.
+
+EN: Can you drive a car?
+KU: Tu dikanî tirimbêlê biajoyî?
+
+EN: We got on the bus.
+KU: Em li otobusê siwar bûn.
+
+EN: There is no flight to Zaxo.
+KU: Balafir naçe Zaxoyê.
+
+EN: I bought my ticket.
+KU: Min bilêta xwe kirî.
+
+EN: guerrillas in the mountains
+KU: gerîlayên li ser çiyan
+
+EN: the gates of the base
+KU: dergehên bingehê
+
+EN: peacekeeping forces in Afghanistan
+KU: hêzên aştiyê yên li Efxanistanê
+
+EN: the police of this region
+KU: cendirmeya vê herêmê
+
+EN: a warship of the navy
+KU: keştiya şerî ya Hêzên Deryayî
+
+EN: Soldiers surrounded the village.
+KU: Leşkeran gund dorpêç kir.
+
+EN: The city is under the control of the Peshmerge.
+KU: Bajar di destê pêşmergeyan de ye.
+
+EN: Guerrillas fight against the government policy.
+KU: Gerîla li dijî siyaseta dewletê şer dikin.
+
+EN: Our military forces are very strong.
+KU: Artêşa me gelek xurt e.
+
+EN: Sîdar works at the military base.
+KU: Sîdar li bingeha leşkerî kar dike.
+
+EN: My friend is a sergeant at the headquarters.
+KU: Hevalê min li baregehê çawîş e.
+
+EN: Two thousand people stay in these barracks.
+KU: Du hezar mirov li vê leşkergehê dimînin.
+
+EN: All soldiers are going to their units.
+KU: Hemû leşker terin cem yekîneya xwe.
+
+EN: This is the order of the commander.
+KU: Ev fermana qumandanî ye.
+
+EN: Police are responsible for the security.
+KU: Polîs ji ewlekariyê berpirsiyar in.
+
+EN: You must stop at the checkpoint.
+KU: Gerek e hûn li ber zalgehê de rawestin.
+
+EN: This is the vehicle of peacekeeping forces.
+KU: Ev amyara hêzên aştiyê ye.
+
+EN: Amed Gendarmerie is doing operations in villages.
+KU: Cendirmeya Amedê li gundan operasyonan dike.
+
+EN: Alan is a pilot in the Air Force.
+KU: Alan li Hêzên Asmanî balafirvan e.
+
+EN: Soldiers gathered outside the village.
+KU: Leşker li derveyî gund kom bûn.
+
+EN: Guerrillas are fighting in the mountains.
+KU: Gerîla li ser çiyan şer dikin.
+
+EN: The president thanked the military forces.
+KU: Serokî spasî artêşê kir.
+
+EN: The Department of Defense closed that base.
+KU: Wezareta Parastinê ew bingeh girt.
+
+EN: This decision came from the headquarters.
+KU: Ev biryar ji baregehê hat.
+
+EN: Entering the barracks is forbidden.
+KU: Ketina nav leşkergehê qedexe ye.
+
+EN: Representatives of all units were present in the meeting.
+KU: Niwînerên hemû yekîneyan li civînê amade bûn.
+
+EN: In this city martial law has been declared.
+KU: Li vî bajarî rewşa awarte hatiye ragihandin.
+
+EN: The armored unit is ready.
+KU: Yekîneya zirxdar amade ye.
+
+EN: It is an air force base.
+KU: Bingeha Hêzên Asmanî ye.
+
+EN: The commander has ordered.
+KU: Qumandên ferman daye.
+
+EN: The day before yesterday was Sunday.
+KU: Pêr Yekşem bû.
+
+EN: The day after tomorrow is Thursday.
+KU: Dusibe Pêncşem e.
+
+EN: It was last Friday.
+KU: Îniya çûyî bû.
+
+EN: It will be next Saturday.
+KU: Dê Şemiya bê be.
+
+EN: I don't have any time during the week.
+KU: Di nava heftê de hêç wexta min tune ye.
+
+EN: This weekend we are going to Dersîm.
+KU: Vê dawiya heftê em terin Dersîmê.
+
+EN: What day is convenient for you?
+KU: Çi roj ji bo te guncaw e?
+
+EN: When is Baran coming to visit us?
+KU: Baran kengî tê seredana me?
+
+EN: At what time should we get on our way?
+KU: Em di saet çendan de bi rê ve bikevin?
+
+EN: I postponed my appointment.
+KU: Min jîvana xwe paş ve xist.
+
+EN: You started very late.
+KU: Te pir dereng dest pê kir.
+
+EN: My mother wakes up early.
+KU: Dayika min zû ji xewê radibe.
+
+EN: I will visit you on Sunday.
+KU: Ez dê Yekşemê seredana te bikim.
+
+EN: I am not working this Monday.
+KU: Vê Duşemê kar nakim.
+
+EN: We will leave on Tuesday.
+KU: Em dê roja Sêşemê bi rê ve bikevin.
+
+EN: My appointment is on Wednesday.
+KU: Jîvana min di roja Çarşemê de ye.
+
+EN: We must finish our work by Thursday.
+KU: Gerek e em karê xwe heta Pêncşemê xelas bikin.
+
+EN: The best day is Friday.
+KU: Roja baştirîn Înî ye.
+
+EN: We will go to a picnic on Saturday.
+KU: Şemiyê emê biçin bingehê.
+
+EN: During the week we are very busy.
+KU: Di nava heftê de em gelek bilî ne.
+
+EN: My brother will go to Amed this weekend.
+KU: Birayê min dê vê dawiya heftê biçe Amedê.
+
+EN: The fifteenth of the month is not convenient for the meeting.
+KU: 15ê mehê ji bo civînê guncaw nîne.
+
+EN: When will you come to our village?
+KU: Tu dê kengî werî gundê me?
+
+EN: At what time does the meeting start?
+KU: Civîn di saet çendan de dest pê dike?
+
+EN: I have an appointment with my doctor.
+KU: Min ji doxtorê xwe jîvan girtiye.
+
+EN: Baran was late to his meeting.
+KU: Baran ji civîna xwe re dereng ket.
+
+EN: I came to my unit early today.
+KU: Ez îro zû hatim yekîneya xwe.
+
+EN: Their neighborhood is in the center of the city.
+KU: Taxa wan di navenda bajêr de ye.
+
+EN: It is a very big house.
+KU: Maleke gelek mezin e.
+
+EN: Soldiers are waiting at the gate.
+KU: Leşker li ber dergehê li bendê dimînin.
+
+EN: A military vehicle destroyed their fence.
+KU: Amyareke leşkerî çeperê wan rûxand.
+
+EN: Children are in the yard.
+KU: Zarok di hewşê de ne.
+
+EN: The door of the building was open.
+KU: Deriyê avahiyê vekirî bû.
+
+EN: Close all windows of the office.
+KU: Hemû pencereyên nivîsgehê bigire.
+
+EN: The gunmen are hiding in the corridors.
+KU: Çekdar di dalanan da xwe vedişêrin.
+
+EN: We searched all rooms.
+KU: Me hemû ode seh kirin.
+
+EN: There is a woman and a girl in the kitchen.
+KU: Di metbexê de jinek û keçek hene.
+
+EN: There is nobody in the bathroom.
+KU: Di serşokê de tu kes tune ye.
+
+EN: There is somebody in the WC (water closet).
+KU: Di avdestxanê de kesek heye.
+
+EN: Soldiers got onto the roof.
+KU: Leşker hilketin ser banî.
+
+EN: Something is hanging from the ceiling.
+KU: Tiştek bi asraqê ve dadiliqe.
+
+EN: There is a bag on the stairs.
+KU: Li ser nêrdewanê tûrikek heye.
+
+EN: There is a church in their neighborhood.
+KU: Di taxa wan dêrek heye.
+
+EN: Their house is the color brown.
+KU: Mala wan bi rengê qehweyî ye.
+
+EN: They have closed their gate.
+KU: Wan dergeha xwe girtiye.
+
+EN: They have painted their fence white.
+KU: Wan çeperê xwe bi rengê spî boyax kiriye.
+
+EN: Their yard is not very big.
+KU: Hewşa wan pir mezin nîne.
+
+EN: They have locked their door.
+KU: Wan deriyê xwe kilîd kiriye.
+
+EN: There are four windows on the right side of the building.
+KU: Li aliyê rastê yê avahiyê çar pencere hene.
+
+EN: There is a closet in the corridor.
+KU: Di dalanê de dolavek heye.
+
+EN: Everybody has gathered in the big room.
+KU: Her kes di oda mezin de kom bûye.
+
+EN: There is a propane tank in the kitchen.
+KU: Di metbexê de tûpê gazê heye.
+
+EN: The boy is in the bathroom.
+KU: Lawik di serşokê de ye.
+
+EN: The WC (water closet) cannot be used.
+KU: Avdestxane nayê bikaranîn.
+
+EN: There is a box on the roof.
+KU: Li ser banî de qutiyek heye.
+
+EN: Something fell down from the ceiling.
+KU: Tiştek ji asraqê ket xwar.
+
+EN: The stairs have been destroyed.
+KU: Nêrdewan xirab bûye.
+
+EN: He lives in the Christian neighborhood.
+KU: Li taxa Filehan de rûdine.
+
+EN: Bêrîvan has a spacious house.
+KU: Bêrîvanê maleke fireh heye.
+
+EN: The old man is sitting outside the gate.
+KU: Kalik li derveyî dergehê rûdine.
+
+EN: The hut is inside the fence.
+KU: Holik di hundurê çepêr de ye.
+
+EN: In the yard, firewood has been stacked up.
+KU: Di hewşê de êzing hatine lodkirin.
+
+EN: They had their door repaired.
+KU: Wan deriyê xwe da tamîrkirin.
+
+EN: The glass of their window is broken.
+KU: Cama pencera wan şikiyaye.
+
+EN: There is a rug in the corridor.
+KU: Di dalanê de xelîçe heye.
+
+EN: There is a rifle in the big room.
+KU: Di oda mezin de tifingek heye.
+
+EN: They had their dinner in the kitchen.
+KU: Wan şîva xwe di metbexê de xwar.
+
+EN: There is fuel in the bathroom.
+KU: Di serşokê de sotemenî heye.
+
+EN: The WC (water closet) is on the lower floor.
+KU: Avdestxane li qata jêrîn de ye.
+
+EN: Four men are on the roof.
+KU: Çar mirov li ser banî ne.
+
+EN: The lamp is in the ceiling.
+KU: Lampe li asraqê ve ye.
+
+EN: There are two sacks under the stairs.
+KU: Li bin nêrdewanê de du çewal hene.
+
+EN: The kitchen is on the left.
+KU: Metbex li çepê ye.
+
+EN: There is a big yard in the back.
+KU: Li paşê de hewşeke mezin heye.
+
+EN: We have three rooms.
+KU: Sê odeyên me hene.
+
+EN: Where do these stairs lead?
+KU: Ev nêrdewan bi kûderê ve hildikeve?
+
+EN: They threw a grenade onto the roof.
+KU: Wan narincok avêt ser banî .
+
+EN: Open the gate from inside.
+KU: Ji hundurî ve dergehê veke!
+
+EN: Soldiers searched the house.
+KU: Leşkeran mal seh kir.
+
+EN: All windows are open.
+KU: Hemû pencere vekirî ne.
+
+EN: The WC (water closet) downstairs is locked.
+KU: Avdestxaneya li qata jêrîn kilîdkirî ye.
+
+EN: Two people are speaking in the corridor.
+KU: Du kes di dalanê de diaxivin.
+
+EN: Li ber derî li bendê bimîne!
+KU: Wait at the door!
+
+EN: Li ber xêzê raweste!
+KU: Stop here! (or) Stop at the line!
+
+EN: Nasnameya xwe bide min!
+KU: Give me your ID!
+
+EN: Çanteya piştê deyne xwar!
+KU: Put the backpack down!
+
+EN: Bi min re biaxive!
+KU: Speak to me!
+
+EN: Wait near the truck!
+KU: Li nêzîkî kamyonê li bendê bimîne!
+
+EN: Put down the weapon!
+KU: Çekê deyne jêr!
+
+EN: Pick up the ID!
+KU: Nasnameyê hilîne!
+
+EN: Let go of his hand!
+KU: Destê wî berde!
+
+EN: Turn off the lights!
+KU: Lampê vemirîne!
+
+EN: Sit on the stool!
+KU: Rûne ser kursiyê!
+
+EN: Give me your passport!
+KU: Pasaporta xwe bide min!
+
+EN: olive green baggy trousers
+KU: şalwarê bi rengê keskê zeytûnî
+
+EN: The Red Crescent helps the wounded.
+KU: Heyva Sor arîkariya birîndaran dike.
+
+EN: The white ambulance is at the accident scene.
+KU: Canparêza spî li cihê qezayê ye.
+
+EN: The soldier's black boots are shining.
+KU: Postalên leşkerî yên reş dibiriqin.
+
+EN: The green barrel is full.
+KU: Bermîla kesk tijî ye.
+
+EN: The little girl is wearing an orange dress.
+KU: Li keçika biçûk fîstanekî porteqalî heye.
+
+EN: He wore his khaki jacket today.
+KU: Wî îro çakêtê xwe yê xakî li xwe kir.
+
+EN: The building's gate is gray.
+KU: Dergeha avahiyê gewr e.
+
+EN: There is a yellow bicycle in the yard.
+KU: Duçerxeke zer li hewşê heye.
+
+EN: He drew a silver line on the board.
+KU: Wî xêzeke zîvî li ser textê kişand.
+
+EN: The blue seats are for soldiers.
+KU: Rûniştekên şîn ji bo leşkeran in.
+
+EN: The backpack is under the green table.
+KU: Çanteya piştê di bin maseya kesk de ye.
+
+EN: The gray coat is too tight.
+KU: Saqoyê gewr gelek teng e.
+
+EN: The orange door must always remain closed.
+KU: Gerek e deriyê porteqalî tim girtî bimîne.
+
+EN: Wear your purple shirt.
+KU: Kirasê xwe yê mor li xwe bike!
+
+EN: Mount your khaki tent here!
+KU: Çadira xwe ya xakî li virê vegire!
+
+EN: Your things are in the brown closet.
+KU: Tiştên te di dolava qehweyî de ne.
+
+EN: The beige fabric looks nicer.
+KU: Qumaşê bej xweştir dixuye.
+
+EN: The navy officer is wearing a navy blue jacket.
+KU: Efserê ji Hêzên Deryayî çakêtê lacîwerd li xwe kiriye.
+
+EN: The soldier's clothes are in the olive green bag.
+KU: Kincên leşkerî di tûrika bi rengê keskê zeytûnî de ne.
+
+EN: The old woman is wearing a silver dress.
+KU: Pîrejin fîstanekî zîvî li xwe kiriye.
+
+EN: Kurds love the color red.
+KU: Kurd ji rengê sor hez dikin.
+
+EN: The gunmetal gray tool was under the table.
+KU: Amûra qerşûnî di bin maseyê de bû.
+
+EN: She put on her white apron.
+KU: Wê pêşmala xwe ya spî li xwe kir.
+
+EN: There are black tire marks on the road.
+KU: Li ser rêyê şopên tekeran ên reş hene.
+
+EN: The gray gloves are small.
+KU: Lepikên gewr biçûk in.
+
+EN: Paint it in orange.
+KU: Bi rengê porteqalî boyax bike.
+
+EN: The woman was wearing a purple chador.
+KU: Jinikê çarşeva mor li xwe kiribû.
+
+EN: Take this khaki cloth.
+KU: Vî cawê xakî bigire.
+
+EN: Sit on the brown stool.
+KU: Li ser kursiya qehweyî rûne.
+
+EN: Is the beige coat yours?
+KU: Çakêtê bej yê te ye?
+
+EN: I like the color navy blue.
+KU: Ez ji laciwerdî hez dikim.
+
+EN: The picture was in a gold frame.
+KU: Wêne di çarçoveke bi rengê zêrî de bû.
+
+EN: He was driving a silver car.
+KU: Tirimbêleke bi rengê zîvî diajo.
+
+EN: Azad is calling his mother.
+KU: Azad telefonî diya xwe dike.
+
+EN: Zîlan is playing with the baby.
+KU: Zîlan bi bebikî re dilîze.
+
+EN: All his family lives in Amed.
+KU: Hemû malbata wî li Amedê dimîne.
+
+EN: His old father is sick.
+KU: Bavê wî yê kal nexweş e.
+
+EN: My grandmother's house is brown.
+KU: Mala dapîra min qehweyî ye.
+
+EN: Berfîn is giving tea to her husband.
+KU: Berfîn çayê dide mêrê xwe.
+
+EN: Berfîn's son goes to high school.
+KU: Lawê Berfînê diçe xwendegeha amadeyî.
+
+EN: Our older sister is giving us food.
+KU: Xwîşka me ya mezin xwarinê dide me.
+
+EN: Her grandfather gave me this book.
+KU: Bapîrê min ev pirtûk da min.
+
+EN: My neighbor's daughter is studying medicine.
+KU: Keça cîranê min bijîşkiyê dixwîne.
+
+EN: Delal and her aunt are shopping together.
+KU: Delal û xaltiya xwe bi hev re danûstandinê dikin.
+
+EN: The old woman is talking to her grandchild.
+KU: Pîrejin bi neviya xwe re diaxive.
+
+EN: My uncle has a white mare.
+KU: Mehîneke spî ya apê min heye.
+
+EN: She went to visit her relatives.
+KU: Ew çû seredana lêzimên xwe
+
+EN: My aunt is setting the table.
+KU: Meta min sifrê datîne.
+
+EN: Dilovan is helping his brother.
+KU: Dilovan arîkariya birayê xwe dike.
+
+EN: He thanked his wife.
+KU: Wî spasî jina xwe kir.
+
+EN: Baran went to his uncle's house.
+KU: Baran çû mala xalê xwe.
+
+EN: All her relatives gave her gifts.
+KU: Hemû lêzimên wê xelat dan wê.
+
+EN: There are nine people in their family.
+KU: Di malbata wan de neh kes hene.
+
+EN: Her oldest uncle is a pharmacist.
+KU: Xalê wê yê mezintirîn dermansaz e.
+
+EN: Her uncle is a farmer.
+KU: Apê wê cotkar e.
+
+EN: My aunt's house is far from here.
+KU: Mala xaltiya min ji virê dûr e.
+
+EN: Berfîn will go to Qers with her aunt.
+KU: Berfîn dê bi meta xwe re biçe Qersê.
+
+EN: My sister lives in Xarput.
+KU: Xwîşka min li Xarputê dimîne.
+
+EN: Is your brother married?
+KU: Birayê te bijin e?
+
+EN: His grandchild is learning English.
+KU: Neviyê wî fêrî Inglîzî dibe.
+
+EN: He has only two sons.
+KU: Tenê du lawên wî hene.
+
+EN: His grandfather covers his head.
+KU: Bapîrê wê serê xwe dipoşîne.
+
+EN: His grandmother's headscarf is white.
+KU: Çîta dapîra min spî ye.
+
+EN: What is your father's job?
+KU: Karê bavê te çi ye?
+
+EN: Berfîn is shorter than her mother.
+KU: Berfîn ji diya xwe kintir e.
+
+EN: One of them was bald.
+KU: Yekî ji wan serzelût bû.
+
+EN: Two middle-aged men visited them.
+KU: Du mirovên navsere seredana wan kir.
+
+EN: Zelal is very fair-skinned.
+KU: Zelal gelekî tenspî ye.
+
+EN: The girl is about 15 years old.
+KU: Keç bi nêzîkî 15 salî bû.
+
+EN: How tall is your son?
+KU: Lawê te çend dirêj e?
+
+EN: What did the woman look like?
+KU: Jinik çawa dixuya?
+
+EN: No one knows that man.
+KU: Tu kes wî mêrî nas nake.
+
+EN: Every single person in the room was brunette.
+KU: Her kesekî di odê de esmer bû.
+
+EN: He is talking to the blond driver.
+KU: Ew bi ajovanê kej re diaxive.
+
+EN: My cousin became overweight.
+KU: Pismamê min bûye qelew.
+
+EN: My colleague is very thin.
+KU: Hevalkara min pir zirav e.
+
+EN: Temo is a tall man.
+KU: Temo mirovekî bejnbilind e.
+
+EN: His friend is very short.
+KU: Hevalê wî gelek bejnkin e.
+
+EN: Zîşan is an old servant.
+KU: Zîşan xizmetkareke pîr e.
+
+EN: He is a young soldier.
+KU: Ew leşkerekî ciwan e.
+
+EN: It's very dry this afternoon.
+KU: Vê paşnîvroyê dunya pir hişk e.
+
+EN: It rained all night.
+KU: Hemû şevê baran barî.
+
+EN: Humid days are ahead of us.
+KU: Rojên nemdar li pêşiya me ne.
+
+EN: It was windy early in the morning.
+KU: Serê spêdê dunya biba bû.
+
+EN: Days are longer in summer.
+KU: Havînan roj dirêjtir in.
+
+EN: Most of the roads are closed in the winter.
+KU: Zivistanan piraniya rêyan girtî ne.
+
+EN: Newroz is the start of spring.
+KU: Newroz destpêka biharê ye.
+
+EN: It's sunny throughout the year.
+KU: Di domahiya salê de bitav e.
+
+EN: The tornado was far from our village.
+KU: Babelîsk ji gundê me dûr bû.
+
+EN: It does not snow in their area.
+KU: Li herêma wan berf nabare.
+
+EN: It can be foggy early in the morning.
+KU: Serê spêdê dunya bimij dibe.
+
+EN: Tomorrow it will be cloudy.
+KU: Dê sibe biewr be.
+
+EN: It was reported that the weather will be dry.
+KU: Hat ragihandin ku dunya dê hişk be.
+
+EN: It is humid this week.
+KU: Vê heftê dunya nemdar e.
+
+EN: It will rain tomorrow in Meletî.
+KU: Sibe li Meletiyê baran dê bibare.
+
+EN: It's going to snow on Mount Ararat.
+KU: Li ser çiyayê Agirê berf dê bibare.
+
+EN: Today the sky is blue, and it's sunny.
+KU: Îro asman şîn e û dunya bitav e.
+
+EN: It's usually windy in February.
+KU: Di meha Sibatê de bi gelemperî dunya biba dibe.
+
+EN: It is very hot in Kerkuk during this time of the year.
+KU: Di vê dema salê de li Kerkûkê gelekî germ e.
+
+EN: The climate is generally nice during this season.
+KU: Seqa di vê demsalê de bi gelemperî xweş e.
+
+EN: In the summer, villagers have a lot of work.
+KU: Havînan pir karê gundiyan heye.
+
+EN: My sister is afraid of tornadoes.
+KU: Xwîşka min ji babelîskan ditirse.
+
+EN: Spring is a new start for nature.
+KU: Bihar ji bo sirûştê destpêka ji nû ve ye.
+
+EN: In winter we will visit our relatives.
+KU: Zivistanê em dê seredana lêzimên xwe bikin.
+
+EN: It was cloudy yesterday.
+KU: Duhî dunya biewr bû.
+
+EN: Storms do not occur in our region.
+KU: Li herêma me bahoz çênabe.
+
+EN: The commander shook his head.
+KU: Qumandên serê xwe hejand.
+
+EN: The young man was holding his neck.
+KU: Xortî bi stûyê xwe digirt.
+
+EN: There is a weight on my chest.
+KU: Li ser sînga min giraniyek heye.
+
+EN: There is a wound on his back.
+KU: Li pişta wî birînek heye.
+
+EN: I can't move my arm.
+KU: Ez nikanim pîlê xwe bilivînim.
+
+EN: My hand is swollen.
+KU: Destê min perçiviya.
+
+EN: His finger is broken.
+KU: Tiliya wî şikiya.
+
+EN: His right leg was hurting very much.
+KU: Çêqê wî yê rastê gelek diêşiya.
+
+EN: A hammer fell on my foot.
+KU: Çakûç ket ser piyê min.
+
+EN: He waited with his eyes closed.
+KU: Ew bi çavên damilandî li bendê ma.
+
+EN: He did not open his mouth for more than an hour.
+KU: Pirtirî saetekê devê xwe venekir.
+
+EN: The old man has heart disease.
+KU: Kalik ji dilê xwe nexweş e.
+
+EN: He was lying on his stomach.
+KU: Li ser zikê xwe radimediya.
+
+EN: The boy has a skin disease.
+KU: Newxeşiya çermî li lawikî heye.
+
+EN: Her neck turned black and blue.
+KU: Stûyê wê reş û şîn bûye.
+
+EN: The doctor bandaged the man's head.
+KU: Doxtorî serê mêrikî pêçand.
+
+EN: He is injured in the neck.
+KU: Ji stûyê xwe birîndar e.
+
+EN: The boy has a chest cold.
+KU: Lawikî sermaya sîngê girtiye.
+
+EN: He took his stuff on his back.
+KU: Wî tiştên xwe girt ser pişta xwe.
+
+EN: Your arm is badly burned.
+KU: Pîlê te xirab şewitiyaye.
+
+EN: The paramedic washed his hands with soap.
+KU: Birînpêçî destên xwe bi sabûnê şuştin.
+
+EN: The soldier cut his finger.
+KU: Leşkerî tiliya xwe biriye.
+
+EN: The bullet hit my leg.
+KU: Gulê li çêqê min xist.
+
+EN: My foot is swollen.
+KU: Piyê min werimiya.
+
+EN: He did not open his eyes out of fear.
+KU: Wî ji tirsa xwe çavên xwe venekirin.
+
+EN: I hit him in the nose.
+KU: Min li pozê wî xist.
+
+EN: Soldiers taped his mouth shut.
+KU: Leşkeran devê wî band kir.
+
+EN: He rested his hand on his heart.
+KU: Wî destê xwe danî ser dilê xwe.
+
+EN: I can't work on an empty stomach.
+KU: Ez nikanim bi zikê birçî kar bikim.
+
+EN: My skin became cracked and dry.
+KU: Çermê min bûye hişk û qelişiya.
+
+EN: Write a casualty report!
+KU: Rapora windayan binivîsîne!
+
+EN: Take care of the wound!
+KU: Birînê tîmar bike!
+
+EN: Detect the broken bone!
+KU: Hestiyê şikestî vebîne!
+
+EN: Evaluate the head trauma!
+KU: Trawmaya serî helsengîne!
+
+EN: There were many casualties in the attack.
+KU: Di encama êrîşê de gelek winda hebûn.
+
+EN: Due to harsh weather conditions, field care was difficult.
+KU: Ji ber seqaya dijwar xwedîkirina li qadê bizehmet bû.
+
+EN: His wound was bloody.
+KU: Birîna wî bixwîn bû.
+
+EN: There is a bandage on his face.
+KU: Li rûyê wî gûsik heye.
+
+EN: Everybody was still in shock.
+KU: Herkes hêjî di şokê de bû.
+
+EN: He had two broken bones in his hand.
+KU: Di destê wî de du hestiyên şikestî hebûn.
+
+EN: He fell off the roof and had a head trauma.
+KU: Ji ser banî de ket xwar û trawmaya serî lê peyda bû.
+
+EN: The troops all learned first aid.
+KU: Leşkeran fêrî alîkariya pêşîn bûn.
+
+EN: He died of excessive bleeding.
+KU: Ji derçûna xwînê ya lapî zêde mir.
+
+EN: The man is afraid of infection after the surgery.
+KU: Mêrik ji helgirtina paşî ameliyatê ditirse.
+
+EN: Today his breathing is regular.
+KU: Îro bêhngirtina wî rêkûpêk e.
+
+EN: She took his pulse with her fingers.
+KU: Wê bi tiliyên xwe rehjena wî girt.
+
+EN: The medic quickly came to his help.
+KU: Birînpêç zû hat hawara wî.
+
+EN: After he was taken out of the water, resuscitation began.
+KU: Piştî ku ew ji avê hat derxistin, vejiyandin dest pê kir.
+
+EN: The enemy had many casualties.
+KU: Gelek windayên dijminî hebûn.
+
+EN: He could not fall asleep because of his pain.
+KU: Ji ber êşa xwe ne karî bikeve xewê.
+
+EN: He put salt on his wound.
+KU: Wî xwê kir ser birîna xwe.
+
+EN: The burn on his hand has healed.
+KU: Şewata li destê wî baş bûye.
+
+EN: He changes the bandage on his foot every day.
+KU: Hero gûsika li piyê xwe diguhêrîne.
+
+EN: They gave him two types of medicine.
+KU: Jê re du cûre dermanan didin.
+
+EN: Her broken bone still hurts.
+KU: Hestiyê wê yê şikestî hînî diêşe.
+
+EN: Sleeping is not good after a head trauma.
+KU: Piştî trawmaya serî xewkirin baş nîne.
+
+EN: They were waiting for first aid.
+KU: Ew li benda alîkariya pêşîn diman.
+
+EN: He felt weak because of excessive bleeding.
+KU: Ji ber derçûna xwînê ya zêde lawaz ketiye.
+
+EN: His eye infection got worse.
+KU: Helgirtina çavê wî bû xirabtir.
+
+EN: The doctor checked his breathing.
+KU: Bijîşkî li bêhngirtina wî sehêt kir.
+
+EN: His pulse dropped suddenly.
+KU: Rehjena wî ji nişka ve daket.
+
+EN: The nurse gave the patient a shot.
+KU: Hemşîrê derzî li nexweşî kir.
+
+EN: It was too late for resuscitation.
+KU: Ji bo vejiyandinê pir dereng bû.
+
+EN: The casualties of the accident were two police officers.
+KU: Windayên qezayê du polîs bûn.
+
+EN: She complained of severe pain.
+KU: Ji êşa dijwar gilî kir.
+
+EN: He cleaned the wound with cold water.
+KU: Wî birînê bi ava sar pak kir.
+
+EN: There are burn marks on his body.
+KU: Li laşê wî de bizmateyên şewatê hene.
+
+EN: The nurse applied the bandage to the patient's wound.
+KU: Hemşîrê gûsik li birîna nexweşî kir.
+
+EN: Take the medicine until your sickness is gone.
+KU: Vî dermanî bixwe heta ku nexweşiya te derbas bûbe.
+
+EN: We must put the broken bone in a cast.
+KU: Gerek e em hestiyê şikestî bikin gêçê.
+
+EN: The head trauma caused his speech to change.
+KU: Trawmaya serî axaftina wî guharand.
+
+EN: The first-aid box is on the wall.
+KU: Qutiya alîkariya pêşîn li dîwêr ve ye.
+
+EN: The stab wound caused heavy bleeding.
+KU: Birîna kêran bû sedema zêde derçûna xwînê.
+
+EN: He is hurting because of the infection.
+KU: Ji ber helgirtinê janê dikêşîne.
+
+EN: His breathing is very shallow.
+KU: Bêhngirtina wî gelek sivik e.
+
+EN: His pulse is very high.
+KU: Rehjena wî gelek bilind e.
+
+EN: The patient will be transferred to another hospital.
+KU: Nexweş dê were veguhastin nexweşxaneyeke din.
+
+EN: The resuscitation efforts were successful.
+KU: Hewla vejiyandinê bikêr bû.
+
+EN: The rebels went into the mountains.
+KU: Serhildêr çûn ser çiyan.
+
+EN: We saw tracks in the forest.
+KU: Me di daristanê de rêç dîtin.
+
+EN: Two groups passed through this valley.
+KU: Du kom di vê geliyê re derbas bûn.
+
+EN: All the villages in the plains have been emptied.
+KU: Hemû gundên li deştê hatine valakirin.
+
+EN: There is a path between the two hills.
+KU: Di nav du giran de şiverê heye.
+
+EN: There are six houses on the island.
+KU: Li giravê şeş xanî hene.
+
+EN: Soldiers got out of the wetland.
+KU: Leşker ji avgîzê derketin.
+
+EN: The lake water is very clear.
+KU: Ava golê pir zelal e.
+
+EN: There is no hiding place near the waterfall.
+KU: Li nêzîkî avşirê cihê xweveşartinê tune ye.
+
+EN: Four people crossed the river last night.
+KU: Şeva çûyî çar kes derbasî robarî bûn.
+
+EN: In the last ten years, the ocean level rose.
+KU: Di deh salên dawîn de dûşa okyanûsê rabû.
+
+EN: Terrorists hide in the caves.
+KU: Terorîst di şikeftan de xwe vedişêrin.
+
+EN: A very bad incident occurred in the Persian Gulf.
+KU: Rûdaneke pir xirab li delava Basrayê peyda bû.
+
+EN: Kurds don't like the desert.
+KU: Kurd ji çolê hez nakin.
+
+EN: Most villagers took their animals to mountain pastures.
+KU: Piraniya gundan heywanên xwe birin zozanan.
+
+EN: city wall of Amed
+KU: bedena Amedê
+
+EN: The fruit is not ripe.
+KU: Mêwe xav e.
+
+EN: These grapes are ripe.
+KU: Ev tirî gehîştî ne.
+
+EN: The vegetables are fresh.
+KU: Zerzewat taze ne.
+
+EN: This is a large potato.
+KU: Ev kartoleke gir e.
+
+EN: The meat is spoiled (rotten).
+KU: Goşt genû bûye.
+
+EN: The beef is dry.
+KU: Goştê golikan hişk e.
+
+EN: My father does not like chicken.
+KU: Bavê min ji goştê mirîşkan hez nake.
+
+EN: This lamb meat is very tasty.
+KU: Goştê berxan gelek çêjdar e.
+
+EN: I like cold milk.
+KU: Ez ji şîrê sar hez dikim.
+
+EN: The cheese is soft.
+KU: Penîr nerm e.
+
+EN: They sell brown eggs.
+KU: Hêkên qehweyî difiroşin.
+
+EN: The baker sells warm bread.
+KU: Nanpêj nanê germ difiroşe.
+
+EN: She uses too much salt.
+KU: Gelek xwê bi kar tîne.
+
+EN: I cannot find the sugar.
+KU: Ez nikanim şekirî vebînim.
+
+EN: My sister drinks green tea.
+KU: Xwîşka min çaya hêşîn vedixwe.
+
+EN: He likes black coffee.
+KU: Ji qehweya sade hez dike.
+
+EN: This yogurt is sour.
+KU: Ev mast tirş e.
+
+EN: I bought green olives.
+KU: Min zeytûnên hêşîn kirîn.
+
+EN: There is an olive tree behind our house.
+KU: Li paş mala me dara zeytûnan heye.
+
+EN: No vegetables were left in the fridge.
+KU: Di sarincokê de hêç zerzewat ne maye.
+
+EN: My mother makes the best yogurt.
+KU: Dayika min mastê xweştirîn çêdike.
+
+EN: My mother is making bread.
+KU: Dayika min nanî çêdike.
+
+EN: My mother cooked potatoes.
+KU: Dayika min kartol patiye.
+
+EN: My father does not eat lamb.
+KU: Bavê min goştê berxan naxwe.
+
+EN: My brother is eating beef.
+KU: Birayê min goştê golikan dixwe.
+
+EN: Milk is very good for children.
+KU: Ji bo zarokan şîr pir baş e.
+
+EN: Meat gives one strength.
+KU: Goşt hêzê dide mirovî.
+
+EN: She bought sugar today.
+KU: Wê îro şekir kirî.
+
+EN: I put salt in my soup.
+KU: Min xwê kir şorbeya xwe.
+
+EN: I like red grapes.
+KU: Ez ji tiriya sor hez dikim.
+
+EN: I have my breakfast with tea.
+KU: Taştêya xwe bi çayê dixwim.
+
+EN: I eat an egg every day.
+KU: Hero hêkekê dixwim.
+
+EN: I drink my coffee black.
+KU: Ez qehweya xwe sade vedixwim.
+
+EN: I ate chicken at lunch.
+KU: Min li firavînê goştê mirîşkan xwar.
+
+EN: Goat cheese is very good.
+KU: Penîrê bizinan gelek xweş e.
+
+EN: IED (improvised explosive device)
+KU: teqemeniya lihevanî
+
+EN: What type of weapon is that?
+KU: Ew çi curê sîlehî ye?
+
+EN: Clean the automatic rifle!
+KU: Tifenga otomatik paqij bike!
+
+EN: Aim the sniper rifle.
+KU: Stêrka tifenga ravker bigire.
+
+EN: Is the shotgun loaded?
+KU: Cifteya dagirtiye?
+
+EN: Fire the machine gun!
+KU: Topa xwekar biavêje!
+
+EN: Watch out for any landmines!
+KU: Hişyarî mînan be.
+
+EN: Aim the anti-tank weapon!
+KU: Stêrka sîlehê dijî-tank bigire!
+
+EN: Fire the anti-aircraft weapon!
+KU: Remiya sîlehê dijî-balafirê bike!
+
+EN: Put on the body armor!
+KU: Êlekê parastina leşî li ber xwe bike.

@@ -1,0 +1,158 @@
+{
+  "gotin": {
+    "verb": "gotin",
+    "transitivity": "transitive",
+    "present_stem": "bêj",
+    "past_stem": "got"
+  },
+  "hatin": {
+    "verb": "hatin",
+    "transitivity": "intransitive",
+    "present_stem": "ê",
+    "past_stem": "hat"
+  },
+  "man": {
+    "verb": "man",
+    "transitivity": "intransitive",
+    "present_stem": "mîn",
+    "past_stem": "ma"
+  },
+  "çûn": {
+    "verb": "çûn",
+    "transitivity": "intransitive",
+    "present_stem": "ç",
+    "past_stem": "çû"
+  },
+  "kirin": {
+    "verb": "kirin",
+    "transitivity": "transitive",
+    "present_stem": "k",
+    "past_stem": "kir"
+  },
+  "xwarin": {
+    "verb": "xwarin",
+    "transitivity": "transitive",
+    "present_stem": "xw",
+    "past_stem": "xwar"
+  },
+  "vexwarin": {
+    "verb": "vexwarin",
+    "transitivity": "transitive",
+    "present_stem": "xw",
+    "past_stem": "xwar"
+  },
+  "dîtin": {
+    "verb": "dîtin",
+    "transitivity": "transitive",
+    "present_stem": "bîn",
+    "past_stem": "dît"
+  },
+  "dan": {
+    "verb": "dan",
+    "transitivity": "transitive",
+    "present_stem": "d",
+    "past_stem": "da"
+  },
+  "girtin": {
+    "verb": "girtin",
+    "transitivity": "transitive",
+    "present_stem": "gir",
+    "past_stem": "girt"
+  },
+  "ketin": {
+    "verb": "ketin",
+    "transitivity": "intransitive",
+    "present_stem": "kev",
+    "past_stem": "ket"
+  },
+  "bûn": {
+    "verb": "bûn",
+    "transitivity": "intransitive",
+    "present_stem": "b",
+    "past_stem": "bû"
+  },
+  "xwestin": {
+    "verb": "xwestin",
+    "transitivity": "transitive",
+    "present_stem": "xwaz",
+    "past_stem": "xwest"
+  },
+  "zanîn": {
+    "verb": "zanîn",
+    "transitivity": "transitive",
+    "present_stem": "zan",
+    "past_stem": "zanî"
+  },
+  "nasîn": {
+    "verb": "nasîn",
+    "transitivity": "transitive",
+    "present_stem": "nas",
+    "past_stem": "nasî"
+  },
+  "nivîsîn": {
+    "verb": "nivîsîn",
+    "transitivity": "transitive",
+    "present_stem": "nivîs",
+    "past_stem": "nivîsî"
+  },
+  "anîn": {
+    "verb": "anîn",
+    "transitivity": "transitive",
+    "present_stem": "în",
+    "past_stem": "anî"
+  },
+  "rabûn": {
+    "verb": "rabûn",
+    "transitivity": "intransitive",
+    "present_stem": "b",
+    "past_stem": "bû"
+  },
+  "rûniştin": {
+    "verb": "rûniştin",
+    "transitivity": "intransitive",
+    "present_stem": "n",
+    "past_stem": "nişt"
+  },
+  "meşîn": {
+    "verb": "meşîn",
+    "transitivity": "intransitive",
+    "present_stem": "meş",
+    "past_stem": "meşî"
+  },
+  "bezîn": {
+    "verb": "bezîn",
+    "transitivity": "intransitive",
+    "present_stem": "bez",
+    "past_stem": "bezî"
+  },
+  "xwendin": {
+    "verb": "xwendin",
+    "transitivity": "transitive",
+    "present_stem": "xwîn",
+    "past_stem": "xwend"
+  },
+  "bihîstin": {
+    "verb": "bihîstin",
+    "transitivity": "transitive",
+    "present_stem": "bîz",
+    "past_stem": "bihîst"
+  },
+  "birin": {
+    "verb": "birin",
+    "transitivity": "transitive",
+    "present_stem": "b",
+    "past_stem": "bir"
+  },
+  "mirin": {
+    "verb": "mirin",
+    "transitivity": "intransitive",
+    "present_stem": "mir",
+    "past_stem": "mir"
+  },
+  "vekirin": {
+    "verb": "vekirin",
+    "transitivity": "transitive",
+    "present_stem": "k",
+    "past_stem": "kir"
+  }
+}

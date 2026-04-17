@@ -1,0 +1,5259 @@
+{
+  "source": "Kurmanji Kurdish LSK / DLI (Anki deck — US Defense Language Institute)",
+  "total_vocab": 160,
+  "total_sentences": 590,
+  "vocab": [
+    {
+      "english": "Good day.",
+      "kurdish": "Roj baş.",
+      "audio": "xk0001_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "vocab"
+    },
+    {
+      "english": "Good day.",
+      "kurdish": "Roj baş.",
+      "audio": "xk0002_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "vocab"
+    },
+    {
+      "english": "Good morning.",
+      "kurdish": "Spêde baş.",
+      "audio": "xk0003_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "vocab"
+    },
+    {
+      "english": "Good evening.",
+      "kurdish": "Êvar baş.",
+      "audio": "xk0005_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "vocab"
+    },
+    {
+      "english": "How are you?",
+      "kurdish": "Çawan î?",
+      "audio": "xk0006_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "vocab"
+    },
+    {
+      "english": "What's your name?",
+      "kurdish": "Navê te çi ye?",
+      "audio": "xk0009_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "vocab"
+    },
+    {
+      "english": "Welcome.",
+      "kurdish": "Bixêr hatî.",
+      "audio": "xk0012_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "vocab"
+    },
+    {
+      "english": "Good-bye. (leaving)",
+      "kurdish": "Bi xatirê te!",
+      "audio": "xk0013_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "vocab"
+    },
+    {
+      "english": "Good-bye. (remaining)",
+      "kurdish": "Bixêr biçî!",
+      "audio": "xk0014_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "vocab"
+    },
+    {
+      "english": "Thank you.",
+      "kurdish": "Spas dikim.",
+      "audio": "xk0016_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "vocab"
+    },
+    {
+      "english": "You're welcome.",
+      "kurdish": "Spas xweş.",
+      "audio": "xk0018_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "vocab"
+    },
+    {
+      "english": "Enjoy your meal!",
+      "kurdish": "Noşî can be.",
+      "audio": "xk0019_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "vocab"
+    },
+    {
+      "english": "Excuse me.",
+      "kurdish": "Li min biborîne.",
+      "audio": "xk0020_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "vocab"
+    },
+    {
+      "english": "Pardon me.",
+      "kurdish": "Qusûrê mebîne.",
+      "audio": "xk0021_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "vocab"
+    },
+    {
+      "english": "Please.",
+      "kurdish": "Kerem bike.",
+      "audio": "xk0024_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "vocab"
+    },
+    {
+      "english": "No, thank you.",
+      "kurdish": "Na, spas dikim.",
+      "audio": "xk0026_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "vocab"
+    },
+    {
+      "english": "May I enter?",
+      "kurdish": "Ez dikarim bikevim hundurî?",
+      "audio": "xk0027_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "vocab"
+    },
+    {
+      "english": "Please come in.",
+      "kurdish": "Kerem bike, were hundurî.",
+      "audio": "xk0028_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "vocab"
+    },
+    {
+      "english": "Please wait.",
+      "kurdish": "Ji kerema xwe, li bendê bimîne.",
+      "audio": "xk0030_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "vocab"
+    },
+    {
+      "english": "Yes.",
+      "kurdish": "Erê.",
+      "audio": "xk0031_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "vocab"
+    },
+    {
+      "english": "No.",
+      "kurdish": "Na.",
+      "audio": "xk0032_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "vocab"
+    },
+    {
+      "english": "OK.",
+      "kurdish": "Baş e.",
+      "audio": "xk0033_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "vocab"
+    },
+    {
+      "english": "Maybe.",
+      "kurdish": "Belkî.",
+      "audio": "xk0034_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "vocab"
+    },
+    {
+      "english": "No problem.",
+      "kurdish": "Çi nîne.",
+      "audio": "xk0035_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "vocab"
+    },
+    {
+      "english": "Are you ready?",
+      "kurdish": "Tu amade yî?",
+      "audio": "xk0036_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "vocab"
+    },
+    {
+      "english": "One minute, please.",
+      "kurdish": "Deqek, ji kerema xwe.",
+      "audio": "xk0037_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "vocab"
+    },
+    {
+      "english": "Is this right?",
+      "kurdish": "Ev rast e?",
+      "audio": "xk0038_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "vocab"
+    },
+    {
+      "english": "No, that's wrong.",
+      "kurdish": "Na, çewt e.",
+      "audio": "xk0039_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "vocab"
+    },
+    {
+      "english": "Are you sure?",
+      "kurdish": "Tu piştrast î?",
+      "audio": "xk0043_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "vocab"
+    },
+    {
+      "english": "Have some tea.",
+      "kurdish": "Çayê vexwe.",
+      "audio": "xk0057_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "vocab"
+    },
+    {
+      "english": "Boil the water.",
+      "kurdish": "Avê bikelîne.",
+      "audio": "xk0059_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "vocab"
+    },
+    {
+      "english": "I speak Zazaki.",
+      "kurdish": "Ez Zazakî dizanim.",
+      "audio": "xk0069_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "vocab"
+    },
+    {
+      "english": "Do you understand?",
+      "kurdish": "Fam dikî?",
+      "audio": "xk0070_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "vocab"
+    },
+    {
+      "english": "I don't understand.",
+      "kurdish": "Fam nakim.",
+      "audio": "xk0071_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "vocab"
+    },
+    {
+      "english": "Please speak slowly.",
+      "kurdish": "Ji kerema xwe, hêdî hêdî biaxive.",
+      "audio": "xk0072_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "vocab"
+    },
+    {
+      "english": "Please repeat.",
+      "kurdish": "Ji kerema xwe, dubare bike.",
+      "audio": "xk0073_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "vocab"
+    },
+    {
+      "english": "I don't know.",
+      "kurdish": "Nizanim.",
+      "audio": "xk0077_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "vocab"
+    },
+    {
+      "english": "Follow our orders!",
+      "kurdish": "Fermanên me bi cih bîne!",
+      "audio": "xk0078_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "vocab"
+    },
+    {
+      "english": "Stop!",
+      "kurdish": "Raweste!",
+      "audio": "xk0079_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "vocab"
+    },
+    {
+      "english": "Don't shoot!",
+      "kurdish": "Agir meke!",
+      "audio": "xk0081_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "vocab"
+    },
+    {
+      "english": "Drop your weapon!",
+      "kurdish": "Çeka xwe deyne!",
+      "audio": "xk0083_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "vocab"
+    },
+    {
+      "english": "Hands up!",
+      "kurdish": "Destên xwe bilind bike!",
+      "audio": "xk0084_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "vocab"
+    },
+    {
+      "english": "Surrender!",
+      "kurdish": "Radest be!",
+      "audio": "xk0085_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "vocab"
+    },
+    {
+      "english": "Come here!",
+      "kurdish": "Were virê!",
+      "audio": "xk0086_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "vocab"
+    },
+    {
+      "english": "Go!",
+      "kurdish": "Here!",
+      "audio": "xk0087_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "vocab"
+    },
+    {
+      "english": "Lie down!",
+      "kurdish": "Bikeve erdê!",
+      "audio": "xk0090_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "vocab"
+    },
+    {
+      "english": "Get up!",
+      "kurdish": "Rabe!",
+      "audio": "xk0091_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "vocab"
+    },
+    {
+      "english": "Don't move!",
+      "kurdish": "Melive!",
+      "audio": "xk0092_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "vocab"
+    },
+    {
+      "english": "Where?",
+      "kurdish": "Li kûderê?",
+      "audio": "xk0093_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "vocab"
+    },
+    {
+      "english": "There.",
+      "kurdish": "Li wê derê.",
+      "audio": "xk0094_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "vocab"
+    },
+    {
+      "english": "When?",
+      "kurdish": "Kengî?",
+      "audio": "xk0095_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "vocab"
+    },
+    {
+      "english": "Tonight.",
+      "kurdish": "Îşev.",
+      "audio": "xk0096_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "vocab"
+    },
+    {
+      "english": "Who?",
+      "kurdish": "Kî?",
+      "audio": "xk0097_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "vocab"
+    },
+    {
+      "english": "Who are you?",
+      "kurdish": "Tu kî yî?",
+      "audio": "xk0100_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "vocab"
+    },
+    {
+      "english": "What?",
+      "kurdish": "Çi?",
+      "audio": "xk0102_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "vocab"
+    },
+    {
+      "english": "What is this?",
+      "kurdish": "Ev çi ye?",
+      "audio": "xk0103_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "vocab"
+    },
+    {
+      "english": "Why?",
+      "kurdish": "Çima?",
+      "audio": "xk0105_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "vocab"
+    },
+    {
+      "english": "Near the base.",
+      "kurdish": "Nêzîkî bingehê.",
+      "audio": "xk0113_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "vocab"
+    },
+    {
+      "english": "What's your rank?",
+      "kurdish": "Payeya te çi ye?",
+      "audio": "xk0116_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "vocab"
+    },
+    {
+      "english": "I'm an officer.",
+      "kurdish": "Ez efser im.",
+      "audio": "xk0118_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "vocab"
+    },
+    {
+      "english": "Beware of snipers.",
+      "kurdish": "Li dijî segvanan hişyar be.",
+      "audio": "xk0120_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "vocab"
+    },
+    {
+      "english": "How much?",
+      "kurdish": "Çend?",
+      "audio": "xk0125_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "vocab"
+    },
+    {
+      "english": "It's 60 liras.",
+      "kurdish": "60 lîre ye.",
+      "audio": "xk0126_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "vocab"
+    },
+    {
+      "english": "Do not touch.",
+      "kurdish": "Dest lê mede.",
+      "audio": "xk0130_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "vocab"
+    },
+    {
+      "english": "That's not enough.",
+      "kurdish": "Ew bes nîne.",
+      "audio": "xk0136_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "vocab"
+    },
+    {
+      "english": "That's too expensive.",
+      "kurdish": "Ew gelek giranbiha ye.",
+      "audio": "xk0137_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "vocab"
+    },
+    {
+      "english": "Today.",
+      "kurdish": "Îro.",
+      "audio": "xk0138_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "vocab"
+    },
+    {
+      "english": "Tomorrow.",
+      "kurdish": "Sibe.",
+      "audio": "xk0139_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "vocab"
+    },
+    {
+      "english": "Yesterday.",
+      "kurdish": "Duhî.",
+      "audio": "xk0140_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "vocab"
+    },
+    {
+      "english": "It's one o'clock.",
+      "kurdish": "Saet yek e.",
+      "audio": "xk0142_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "vocab"
+    },
+    {
+      "english": "See you soon.",
+      "kurdish": "Di demeke nêz de hev bibînin.",
+      "audio": "xk0145_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "vocab"
+    },
+    {
+      "english": "Let's meet later.",
+      "kurdish": "Bila em dû re werin cem hev.",
+      "audio": "xk0146_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "vocab"
+    },
+    {
+      "english": "Since 1997.",
+      "kurdish": "Ji 1997an û pê de.",
+      "audio": "xk0149_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "vocab"
+    },
+    {
+      "english": "Two hours.",
+      "kurdish": "Du saetan.",
+      "audio": "xk0152_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "vocab"
+    },
+    {
+      "english": "Are there taxis?",
+      "kurdish": "Texsî hene?",
+      "audio": "xk0178_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "vocab"
+    },
+    {
+      "english": "No weapons.",
+      "kurdish": "Çek qedexe ne!",
+      "audio": "xk0190_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "vocab"
+    },
+    {
+      "english": "Obey traffic signs.",
+      "kurdish": "Li gorî nîşanên trafîkê bike.",
+      "audio": "xk0222_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "vocab"
+    },
+    {
+      "english": "Road is closed.",
+      "kurdish": "Rê girtî ye.",
+      "audio": "xk0224_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "vocab"
+    },
+    {
+      "english": "Pay attention!",
+      "kurdish": "Bala xwe bide!",
+      "audio": "xk0225_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "vocab"
+    },
+    {
+      "english": "Enter.",
+      "kurdish": "Bikeve hundurî.",
+      "audio": "xk0226_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "vocab"
+    },
+    {
+      "english": "Danger!",
+      "kurdish": "Talûke!",
+      "audio": "xk0227_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "vocab"
+    },
+    {
+      "english": "It is contaminated.",
+      "kurdish": "Qilêrî ye.",
+      "audio": "xk0229_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "vocab"
+    },
+    {
+      "english": "We have latrines.",
+      "kurdish": "Avdestxaneyên me hene.",
+      "audio": "xk0251_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "vocab"
+    },
+    {
+      "english": "Pull over.",
+      "kurdish": "Bikişîne kenarî.",
+      "audio": "xk0348_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "vocab"
+    },
+    {
+      "english": "Slow down.",
+      "kurdish": "Lezahiya xwe kêm bike.",
+      "audio": "xk0349_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "vocab"
+    },
+    {
+      "english": "Stop the vehicle.",
+      "kurdish": "Amyarê rawestîne.",
+      "audio": "xk0350_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "vocab"
+    },
+    {
+      "english": "Stay over there.",
+      "kurdish": "Li wê derê bisekine.",
+      "audio": "xk0354_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "vocab"
+    },
+    {
+      "english": "Stay here.",
+      "kurdish": "Li virê bisekine.",
+      "audio": "xk0355_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "vocab"
+    },
+    {
+      "english": "Come with me.",
+      "kurdish": "Bi min re were.",
+      "audio": "xk0356_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "vocab"
+    },
+    {
+      "english": "You are next.",
+      "kurdish": "Piştî wî tu yî.",
+      "audio": "xk0357_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "vocab"
+    },
+    {
+      "english": "Move slowly.",
+      "kurdish": "Hêdî hêdî bilive.",
+      "audio": "xk0358_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "vocab"
+    },
+    {
+      "english": "Move quickly.",
+      "kurdish": "Zû zû bilive.",
+      "audio": "xk0359_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "vocab"
+    },
+    {
+      "english": "Form a line.",
+      "kurdish": "Rêzekê pêk bînin.",
+      "audio": "xk0360_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "vocab"
+    },
+    {
+      "english": "Raise your hands.",
+      "kurdish": "Destên xwe bilind bike.",
+      "audio": "xk0362_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "vocab"
+    },
+    {
+      "english": "To work.",
+      "kurdish": "Ser karî.",
+      "audio": "xk0374_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "vocab"
+    },
+    {
+      "english": "My personal things.",
+      "kurdish": "Tiştên min ên kesane.",
+      "audio": "xk0376_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "vocab"
+    },
+    {
+      "english": "Islam.",
+      "kurdish": "Îslam.",
+      "audio": "xk0385_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "vocab"
+    },
+    {
+      "english": "Do not remove.",
+      "kurdish": "Dermexe!",
+      "audio": "xk0402_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "vocab"
+    },
+    {
+      "english": "Do not move.",
+      "kurdish": "Melive!",
+      "audio": "xk0406_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "vocab"
+    },
+    {
+      "english": "Answer the questions.",
+      "kurdish": "Pirsan bibersivîne.",
+      "audio": "xk0414_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "vocab"
+    },
+    {
+      "english": "Tell me.",
+      "kurdish": "Bibêje min.",
+      "audio": "xk0416_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "vocab"
+    },
+    {
+      "english": "I can't tell.",
+      "kurdish": "Ez nikanim bibêjim.",
+      "audio": "xk0417_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "vocab"
+    },
+    {
+      "english": "I am thirsty.",
+      "kurdish": "Ez tî me.",
+      "audio": "xk0419_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "vocab"
+    },
+    {
+      "english": "Have some water.",
+      "kurdish": "Hindik avê vexwe.",
+      "audio": "xk0420_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "vocab"
+    },
+    {
+      "english": "Sit down.",
+      "kurdish": "Rûne.",
+      "audio": "xk0421_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "vocab"
+    },
+    {
+      "english": "Get up.",
+      "kurdish": "Rabe.",
+      "audio": "xk0422_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "vocab"
+    },
+    {
+      "english": "Farmer.",
+      "kurdish": "Cotkar.",
+      "audio": "xk0425_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "vocab"
+    },
+    {
+      "english": "Surveillance.",
+      "kurdish": "Raçavî.",
+      "audio": "xk0431_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "vocab"
+    },
+    {
+      "english": "Wan.",
+      "kurdish": "Wan.",
+      "audio": "xk0444_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "vocab"
+    },
+    {
+      "english": "Are you married?",
+      "kurdish": "Tu zewicî yî?",
+      "audio": "xk0448_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "vocab"
+    },
+    {
+      "english": "I am single.",
+      "kurdish": "Ez bêkar im.",
+      "audio": "xk0449_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "vocab"
+    },
+    {
+      "english": "Grey and green.",
+      "kurdish": "Gewr û kesk.",
+      "audio": "xk0467_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "vocab"
+    },
+    {
+      "english": "Very fast.",
+      "kurdish": "Gelek bilez.",
+      "audio": "xk0469_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "vocab"
+    },
+    {
+      "english": "Where was it?",
+      "kurdish": "Li kûderê bû?",
+      "audio": "xk0470_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "vocab"
+    },
+    {
+      "english": "Was anyone hurt?",
+      "kurdish": "Tu kes birîndar bû?",
+      "audio": "xk0495_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "vocab"
+    },
+    {
+      "english": "A week ago.",
+      "kurdish": "Berî hefteyekê.",
+      "audio": "xk0503_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "vocab"
+    },
+    {
+      "english": "A month ago.",
+      "kurdish": "Berî mehekê.",
+      "audio": "xk0504_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "vocab"
+    },
+    {
+      "english": "They had rucksacks.",
+      "kurdish": "Çanteya wan a piştê hebû.",
+      "audio": "xk0527_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "vocab"
+    },
+    {
+      "english": "I'm a doctor.",
+      "kurdish": "Ez doxtor im.",
+      "audio": "xk0532_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "vocab"
+    },
+    {
+      "english": "Please help me!",
+      "kurdish": "Ji kerema xwe alîkariya min bike!",
+      "audio": "xk0534_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "vocab"
+    },
+    {
+      "english": "Are you okay?",
+      "kurdish": "Tu baş î?",
+      "audio": "xk0538_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "vocab"
+    },
+    {
+      "english": "Open your eyes.",
+      "kurdish": "Çavên xwe veke.",
+      "audio": "xk0542_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "vocab"
+    },
+    {
+      "english": "Relax.",
+      "kurdish": "Aram be.",
+      "audio": "xk0549_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "vocab"
+    },
+    {
+      "english": "Lie still.",
+      "kurdish": "Bêliv razê.",
+      "audio": "xk0552_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "vocab"
+    },
+    {
+      "english": "Are you injured?",
+      "kurdish": "Tu birîndar î?",
+      "audio": "xk0560_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "vocab"
+    },
+    {
+      "english": "Does this hurt?",
+      "kurdish": "Ev diêşîne?",
+      "audio": "xk0562_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "vocab"
+    },
+    {
+      "english": "Point to it.",
+      "kurdish": "Destnîşan bike.",
+      "audio": "xk0563_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "vocab"
+    },
+    {
+      "english": "Can you move?",
+      "kurdish": "Tu dikanî bilivî?",
+      "audio": "xk0564_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "vocab"
+    },
+    {
+      "english": "Do you smoke?",
+      "kurdish": "Cixarê dikêşînî?",
+      "audio": "xk0579_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "vocab"
+    },
+    {
+      "english": "North.",
+      "kurdish": "Bakur.",
+      "audio": "xk0607_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "vocab"
+    },
+    {
+      "english": "South.",
+      "kurdish": "Başûr.",
+      "audio": "xk0608_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "vocab"
+    },
+    {
+      "english": "West.",
+      "kurdish": "Rojava.",
+      "audio": "xk0609_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "vocab"
+    },
+    {
+      "english": "East.",
+      "kurdish": "Rojhilat.",
+      "audio": "xk0610_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "vocab"
+    },
+    {
+      "english": "These are caves.",
+      "kurdish": "Ev şikeft in.",
+      "audio": "xk0649_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "vocab"
+    },
+    {
+      "english": "South of ...",
+      "kurdish": "Başûrê ...",
+      "audio": "xk0658_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "vocab"
+    },
+    {
+      "english": "West of ...",
+      "kurdish": "Rojavayê ...",
+      "audio": "xk0659_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "vocab"
+    },
+    {
+      "english": "East of ...",
+      "kurdish": "Rojhilatê ...",
+      "audio": "xk0660_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "vocab"
+    },
+    {
+      "english": "North of ...",
+      "kurdish": "Bakurê ...",
+      "audio": "xk0661_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "vocab"
+    },
+    {
+      "english": "Get down!",
+      "kurdish": "Bikeve xwar!",
+      "audio": "xk0680_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "vocab"
+    },
+    {
+      "english": "Stay back!",
+      "kurdish": "Paş de bisekine!",
+      "audio": "xk0682_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "vocab"
+    },
+    {
+      "english": "Get back!",
+      "kurdish": "Paş ve here!",
+      "audio": "xk0683_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "vocab"
+    },
+    {
+      "english": "Keep out!",
+      "kurdish": "Li dervê bimîne!",
+      "audio": "xk0684_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "vocab"
+    },
+    {
+      "english": "Beware!",
+      "kurdish": "Hişyar be!",
+      "audio": "xk0685_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "vocab"
+    },
+    {
+      "english": "Be careful!",
+      "kurdish": "Baldar be!",
+      "audio": "xk0689_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "vocab"
+    },
+    {
+      "english": "Do not enter!",
+      "kurdish": "Mekeve hundurî!",
+      "audio": "xk0695_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "vocab"
+    },
+    {
+      "english": "Go around.",
+      "kurdish": "Li dor ve here.",
+      "audio": "xk0697_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "vocab"
+    },
+    {
+      "english": "Keep away!",
+      "kurdish": "Dûr bisekine!",
+      "audio": "xk0715_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "vocab"
+    },
+    {
+      "english": "Halt!",
+      "kurdish": "Raweste!",
+      "audio": "xk0716_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "vocab"
+    },
+    {
+      "english": "Everybody out!",
+      "kurdish": "Herkes derkeve!",
+      "audio": "xk0717_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "vocab"
+    },
+    {
+      "english": "Evacuate the area!",
+      "kurdish": "Vê dorhêlê vala bikin!",
+      "audio": "xk0718_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "vocab"
+    },
+    {
+      "english": "Hurry up!",
+      "kurdish": "Zû bike!",
+      "audio": "xk0720_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "vocab"
+    },
+    {
+      "english": "Everybody freeze!",
+      "kurdish": "Tu kes nelive!",
+      "audio": "xk0721_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "vocab"
+    },
+    {
+      "english": "Clean your pistol.",
+      "kurdish": "Demançeya xwe paqij bike.",
+      "audio": "xk0725_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "vocab"
+    },
+    {
+      "english": "Load your rifle.",
+      "kurdish": "Tifinga xwe dagire.",
+      "audio": "xk0726_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "vocab"
+    },
+    {
+      "english": "Throw the grenade.",
+      "kurdish": "Narincokê bavêje.",
+      "audio": "xk0729_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "vocab"
+    },
+    {
+      "english": "Identify your target.",
+      "kurdish": "Armanca xwe biçespîne.",
+      "audio": "xk0731_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "vocab"
+    },
+    {
+      "english": "Use your sights.",
+      "kurdish": "Nîşangehê bi kar bîne.",
+      "audio": "xk0734_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "vocab"
+    },
+    {
+      "english": "Rack the bolt!",
+      "kurdish": "Fîşengê bide ber dêv!",
+      "audio": "xk0735_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "vocab"
+    },
+    {
+      "english": "Fire!",
+      "kurdish": "Agir bike!",
+      "audio": "xk0737_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "vocab"
+    },
+    {
+      "english": "Cease fire!",
+      "kurdish": "Agir bibeste!",
+      "audio": "xk0739_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "vocab"
+    }
+  ],
+  "sentences": [
+    {
+      "english": "How are you? Are you well?",
+      "kurdish": "Çawan î? Baş î?",
+      "audio": "xk0004_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "I'm fine, thanks, and you?",
+      "kurdish": "Baş im, spas. Tu çawan î?",
+      "audio": "xk0007_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "I'm fine, too, thank you.",
+      "kurdish": "Ez jî baş im, spas dikim.",
+      "audio": "xk0008_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "My name is John.",
+      "kurdish": "Navê min John e.",
+      "audio": "xk0010_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Nice to meet you.",
+      "kurdish": "Bi naskirina te dilxweş bûm.",
+      "audio": "xk0011_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "We will see each other tomorrow.",
+      "kurdish": "Em dê sibe hev bibînin.",
+      "audio": "xk0015_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Thank you very much.",
+      "kurdish": "Gelek spas dikim.",
+      "audio": "xk0017_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Permit me/allow me to ...",
+      "kurdish": "Destûrê bide ku ez ...",
+      "audio": "xk0022_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "This is for you.",
+      "kurdish": "Ev ji bo te ye.",
+      "audio": "xk0023_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "It was not necessary.",
+      "kurdish": "Hêç gerek ne bû.",
+      "audio": "xk0025_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "No, you may not enter.",
+      "kurdish": "Na, tu nikarî bikevî hundurî.",
+      "audio": "xk0029_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Who is this man?",
+      "kurdish": "Ev mêr kî ye?",
+      "audio": "xk0040_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Who is this woman?",
+      "kurdish": "Ev jin kî ye?",
+      "audio": "xk0041_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Is this your child?",
+      "kurdish": "Ev zarokê te ye?",
+      "audio": "xk0042_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Do you have ...?",
+      "kurdish": "Te ... heye?",
+      "audio": "xk0044_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Yes, I have ....",
+      "kurdish": "Erê, min ... heye.",
+      "audio": "xk0045_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Is the food fresh?",
+      "kurdish": "Ev xwarin taze ye?",
+      "audio": "xk0048_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "This food is spoiled.",
+      "kurdish": "Ev xwarin genû bûye.",
+      "audio": "xk0049_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Is this lamb or beef?",
+      "kurdish": "Ev goştê berxan e yan goştê golikan e?",
+      "audio": "xk0050_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "This is lamb meat.",
+      "kurdish": "Ev goştê berxan e.",
+      "audio": "xk0051_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "What kind of fruit is this?",
+      "kurdish": "Ev çi cûre mêwe ye?",
+      "audio": "xk0052_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "This is an apple.",
+      "kurdish": "Ev sêv e.",
+      "audio": "xk0053_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Would you like some more?",
+      "kurdish": "Tu pirtir dixwazî?",
+      "audio": "xk0054_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "No, thank you, I ate.",
+      "kurdish": "Na, spas dikim, min xwar.",
+      "audio": "xk0055_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Thank you, food was very good.",
+      "kurdish": "Spas dikim, ev xwarin gelek xweş bû.",
+      "audio": "xk0056_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Is this water safe to drink?",
+      "kurdish": "Ev av tê vexwarin?",
+      "audio": "xk0058_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "We need potable water.",
+      "kurdish": "Ji me re ava vewxwerbar gerek e.",
+      "audio": "xk0060_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Where can I wash my hands?",
+      "kurdish": "Li kûderê dikarim destên xwe bişom?",
+      "audio": "xk0061_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Where is the latrine?",
+      "kurdish": "Avdestxane li kûderê ye?",
+      "audio": "xk0062_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Do you speak English?",
+      "kurdish": "Inglîzî dizanî?",
+      "audio": "xk0063_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "I don't speak English.",
+      "kurdish": "Ez Inglîzî nizanim.",
+      "audio": "xk0064_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Does anyone here speak English?",
+      "kurdish": "Kes li virê Inglîzî dizane?",
+      "audio": "xk0065_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "I don't speak Kurmanji (Kurdish).",
+      "kurdish": "Ez Kurmancî nizanim.",
+      "audio": "xk0066_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "What language do you speak?",
+      "kurdish": "Çi zimanî dizanî?",
+      "audio": "xk0067_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "I speak Kurmanji (Kurdish).",
+      "kurdish": "Ez Kurmancî dizanim.",
+      "audio": "xk0068_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "I need an interpreter.",
+      "kurdish": "Ji min re wergêr divê.",
+      "audio": "xk0074_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "The interpreter is coming.",
+      "kurdish": "Wergêr tê.",
+      "audio": "xk0075_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Where is the interpreter?",
+      "kurdish": "Wergêr li kûderê ye?",
+      "audio": "xk0076_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Stop or I'll shoot!",
+      "kurdish": "Raweste yan agir dikim!",
+      "audio": "xk0080_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Put your weapon down!",
+      "kurdish": "Çeka xwe deyne jêr!",
+      "audio": "xk0082_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Move to the right!",
+      "kurdish": "Bi rastê ve here!",
+      "audio": "xk0088_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Move to the left!",
+      "kurdish": "Bi çepê ve here!",
+      "audio": "xk0089_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Who is in charge?",
+      "kurdish": "Kî berpirsiyarê we ye?",
+      "audio": "xk0098_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "He is in charge.",
+      "kurdish": "Ew berpirsiyarê me ye.",
+      "audio": "xk0099_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "We are coalition forces.",
+      "kurdish": "Em hêzên hevpeyman in.",
+      "audio": "xk0101_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "This is a grenade.",
+      "kurdish": "Ev narincok e.",
+      "audio": "xk0104_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Do you need ...?",
+      "kurdish": "Ji te re ... gerek e?",
+      "audio": "xk0106_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Can someone assist us?",
+      "kurdish": "Kes dikare alîkariya me bike?",
+      "audio": "xk0107_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Where is the airfield?",
+      "kurdish": "Firokgeh li kûderê ye?",
+      "audio": "xk0108_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Where is the enemy camp?",
+      "kurdish": "Baregeha dijminan li kûderê ye?",
+      "audio": "xk0109_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Do you have any ammunition?",
+      "kurdish": "Te berûbarûd heye?",
+      "audio": "xk0110_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "My magazine is empty.",
+      "kurdish": "Carcûra min vala ye.",
+      "audio": "xk0111_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Where are the barracks?",
+      "kurdish": "Leşkergeh li kûderê ye?",
+      "audio": "xk0112_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Who is your leader?",
+      "kurdish": "Serdarê we kî ye?",
+      "audio": "xk0114_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "He is our commander.",
+      "kurdish": "Ew qumandanê me ye.",
+      "audio": "xk0115_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Are you a soldier?",
+      "kurdish": "Tu leşker î?",
+      "audio": "xk0117_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Watch out for explosives.",
+      "kurdish": "Hişyarî teqemeniyan be.",
+      "audio": "xk0119_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Put your tent up here.",
+      "kurdish": "Çadira xwe li virê vegire.",
+      "audio": "xk0121_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Stay with your unit.",
+      "kurdish": "Li cem yekîneya xwe bimîne.",
+      "audio": "xk0122_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Do you take U.S. dollars?",
+      "kurdish": "Tu dolarê Emerîkayî digirî?",
+      "audio": "xk0123_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "I don't have any liras.",
+      "kurdish": "Min lîre tune ye.",
+      "audio": "xk0124_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Do you have more?",
+      "kurdish": "Te pirtir heye?",
+      "audio": "xk0127_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "This is all I have.",
+      "kurdish": "Di destê min de hemû ev e.",
+      "audio": "xk0128_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "May I touch this?",
+      "kurdish": "Ez dikarim dest lê bidim?",
+      "audio": "xk0129_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Do you have change?",
+      "kurdish": "Te pareyê hûr heye?",
+      "audio": "xk0131_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "I need exact change.",
+      "kurdish": "Divê pare tam be.",
+      "audio": "xk0132_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "That's a good deal.",
+      "kurdish": "Bazariyeke baş e.",
+      "audio": "xk0133_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "I'll take that, please.",
+      "kurdish": "Ez dê wê bigirim, ji kerema te.",
+      "audio": "xk0134_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Is this the correct amount?",
+      "kurdish": "Ev yekûn rast e?",
+      "audio": "xk0135_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "What time is it?",
+      "kurdish": "Saet çend e?",
+      "audio": "xk0141_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "It's at half past three.",
+      "kurdish": "Di saet sê û nîvan de ye.",
+      "audio": "xk0143_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "I'm busy right now.",
+      "kurdish": "Ez vê gavê mijûl im.",
+      "audio": "xk0144_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "I'll see you in an hour.",
+      "kurdish": "Ez dê te piştî saetekê bibînim.",
+      "audio": "xk0147_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "How long have you been in the military?",
+      "kurdish": "Ji kengî ve leşkeriyê dikî?",
+      "audio": "xk0148_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "When is the briefing?",
+      "kurdish": "Civîn kengî ye?",
+      "audio": "xk0150_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "How long was the meeting?",
+      "kurdish": "Civîn çend dirêj bû?",
+      "audio": "xk0151_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "We have to set up storage locations for supply materials in the area.",
+      "kurdish": "Gerek e em li vê deverê barxaneyan ji bo tedarikan damezirînin.",
+      "audio": "xk0153_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Are there any railroad tracks in this area?",
+      "kurdish": "Li vê deverê xeta trênan heye?",
+      "audio": "xk0154_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "The nearest railroad tracks run through the city.",
+      "kurdish": "Xeta trênan a nêzîktirîn di bajêr re diçe.",
+      "audio": "xk0155_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Do you have transportation facilities in this area?",
+      "kurdish": "Li vê deverê xizmetên veguhastinê hene?",
+      "audio": "xk0156_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "We have access to buses, minibuses, taxis, shared taxis, and trains.",
+      "kurdish": "Me xizmetên otobus û minîbus û texsî û dolmîş û trênan hene.",
+      "audio": "xk0157_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Can you use these roads during the winter?",
+      "kurdish": "Hûn dikarin zivistanan van rêyan bi kar bînin?",
+      "audio": "xk0158_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "In the winter the roads can be icy and dangerous.",
+      "kurdish": "Zivistanan ev rê qeşagirtî û bitalûke dibin.",
+      "audio": "xk0159_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Are there trucking companies nearby?",
+      "kurdish": "Li nêzîkî vê derê dezgehên veguhêzker hene?",
+      "audio": "xk0160_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "There is one trucking company in our town.",
+      "kurdish": "Dezgeheke veguhêzker li bajarê me heye.",
+      "audio": "xk0161_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Do you have any machinery for road-building and repair?",
+      "kurdish": "Makîneyên we ji bo avakirin û çêkirina rêyan hene?",
+      "audio": "xk0162_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Our equipment is out of date.",
+      "kurdish": "Amûrên me kevn in.",
+      "audio": "xk0163_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Who is in charge of repairing the roads?",
+      "kurdish": "Kî ji çêkirina rêyan berpirsiyar e?",
+      "audio": "xk0164_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "The city is responsible for repairing the roads.",
+      "kurdish": "Şaredarî ji çêkirina rêyan berpirsiyar e.",
+      "audio": "xk0165_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "We will provide assistance in building roads at this location.",
+      "kurdish": "Em dê ji bo avakirina rêyan a li vê derê alîkarî bikin.",
+      "audio": "xk0166_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "What is the weight limit of this road?",
+      "kurdish": "Li ser vê rêyê sînora giraniyê çend e?",
+      "audio": "xk0167_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Are there any airports nearby?",
+      "kurdish": "Li nêzîkî vê derê balafirgeh heye?",
+      "audio": "xk0168_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "We have one major airport and two smaller airports in the area.",
+      "kurdish": "Me balafirgeheke sereke û du balafirgehên biçûk li vê herêmê hene.",
+      "audio": "xk0169_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Are there any landing fields for smaller aircraft nearby?",
+      "kurdish": "Li nêzîkî vê derê ji bo balafirên biçûk nîşgeh heye?",
+      "audio": "xk0170_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "There is a landing field just north of the airport.",
+      "kurdish": "Hema li bakurê balafirgehê nîşgehek heye.",
+      "audio": "xk0171_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Is the traffic heavy in this area?",
+      "kurdish": "Li vê herêmê trafîk xirab e?",
+      "audio": "xk0172_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Yes, this is a high-traffic area.",
+      "kurdish": "Erê, li vê herêmê gelek trafîk heye.",
+      "audio": "xk0173_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Can you provide a road map of this area?",
+      "kurdish": "Tu dikarî nexşeya rêyan a vê herêmê peyda bikî?",
+      "audio": "xk0174_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Yes, we have a local map showing major and minor roads.",
+      "kurdish": "Erê, nexşeya me ya herêmî ya ku rêyên sereke û yên biçûk nîşan dide heye.",
+      "audio": "xk0175_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Are there bus lines or trains to travel to other places?",
+      "kurdish": "Xetên otobus yan trênan hene ku mirov geşt bike cihên din?",
+      "audio": "xk0176_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "There are buses and trains that travel throughout Kurdistan.",
+      "kurdish": "Otobus û trênên ku diçin her dera Kurdistanê hene.",
+      "audio": "xk0177_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Taxis are available in high-traffic areas.",
+      "kurdish": "Texsî li herêmên bi trafîk hene.",
+      "audio": "xk0179_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "How many people own motor vehicles in this area?",
+      "kurdish": "Li vê herêmê çend kesan amyarên motordar hene?",
+      "audio": "xk0180_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Approximately one-third of the residents own a motor vehicle.",
+      "kurdish": "Bi nêzîkî yekî ji sê şêniyan amyara motordar heye.",
+      "audio": "xk0181_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "In smaller towns, many people use the minibuses.",
+      "kurdish": "Li bajarên biçûk gelek kes minîbusan bi kar tînin.",
+      "audio": "xk0182_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "What should I do if the convoy is attacked?",
+      "kurdish": "Eger êrîş li karwanî were kirin, ez çi bikim?",
+      "audio": "xk0183_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Do not stop if the convoy is attacked.",
+      "kurdish": "Eger êrîş li karwanî were kirin, rameweste.",
+      "audio": "xk0184_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "How far should I drive before stopping?",
+      "kurdish": "Çend dûr biajom berî ku rawestim?",
+      "audio": "xk0185_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Drive a minimum of 3 km (1.86 miles) before stopping.",
+      "kurdish": "Bi kêmî ve 3 km biajo berî ku rawestî.",
+      "audio": "xk0186_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "What is the following distance on the open highway?",
+      "kurdish": "Dûrahiya lipaşçûnê di papûra vekirî de çend e?",
+      "audio": "xk0187_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Following distance is 100 m (328 ft) on the open highway.",
+      "kurdish": "Dûrahiya lipaşçûnê di papûra vekirî de 100 m ye.",
+      "audio": "xk0188_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "When stopped on the road, keep enough space between vehicles to drive around if required.",
+      "kurdish": "Eger li rêyê de werî rawestandin, di nav amyaran de bes cih bihêle ku, eger gerek be, li dor wan biajoyî.",
+      "audio": "xk0189_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "If you lose sight of the convoy, slow down and follow the next military truck that passes.",
+      "kurdish": "Eger ji karwanî bimînî, hêdî be û bikeve pey kamyona leşkerî ya yekemîn a ku derbas dibe.",
+      "audio": "xk0191_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "It is important to know how to change tires and have the proper tools.",
+      "kurdish": "Giring e ku mirov bizane çawa tekeran biguhêrîne û amûrên mirovî yên guncaw hebin.",
+      "audio": "xk0192_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "No littering or dumping trash on military camps or staging areas!",
+      "kurdish": "Li kampa leşkerî û cihên kombûnê gilêş avêtin qedexe ye!",
+      "audio": "xk0193_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "What if a truck breaks down?",
+      "kurdish": "Eger kamyonek xirab bibe?",
+      "audio": "xk0194_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Drive around any broken-down truck in the convoy.",
+      "kurdish": "Li dor kamyona xirabûyî ya di karwên de biajo.",
+      "audio": "xk0195_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "When do I fuel my vehicle?",
+      "kurdish": "Kengî neftê têxim amyara xwe?",
+      "audio": "xk0196_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Fuel your vehicle every time the vehicle stops.",
+      "kurdish": "Her cara ku amyara te raweste neftê têxe amyara xwe.",
+      "audio": "xk0197_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Food is provided at some military camps when available.",
+      "kurdish": "Eger hebe, li hinde kampên leşkerî de xwarin tê dan.",
+      "audio": "xk0198_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "What should I bring on the convoy?",
+      "kurdish": "Ez çi li gel xwe bînim karwanî?",
+      "audio": "xk0199_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Bring plenty of food and water with you.",
+      "kurdish": "Li gel xwe gelek av û xwarinê bîne.",
+      "audio": "xk0200_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "What if I have to stop and the convoy continues without me?",
+      "kurdish": "Eger gerek be ez rawestim û karwan bê min berdewam bike?",
+      "audio": "xk0201_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "If you have to stop for any reason and the convoy continues, wait for help from the military.",
+      "kurdish": "Eger gerek be tu ji ber sedemekê rawestî û karwan berdewam bike, li hêviya alîkariya ji leşkerî bimîne.",
+      "audio": "xk0202_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "What will the military do if the convoy continues without my vehicle?",
+      "kurdish": "Leşker dê çi bike eger karwan bê amyara min berdewam bike?",
+      "audio": "xk0203_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "They will escort you back into position.",
+      "kurdish": "Ew dê te bibin asûna te.",
+      "audio": "xk0204_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "No fighting or arguing with any other driver over position in convoy.",
+      "kurdish": "Ji ber asûna di karwên de bi ajovanekî din re şer kirin yan devjenî kirin qedexe ye.",
+      "audio": "xk0205_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Drive in a single line.",
+      "kurdish": "Li ser xetekê biajo.",
+      "audio": "xk0206_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Should I assist a broken-down truck?",
+      "kurdish": "Alîkariya kamyona xirabûyî bikim?",
+      "audio": "xk0207_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Bobtail drivers should be prepared to stop and assist broken-down trucks.",
+      "kurdish": "Bikarhênerên forklîftan amade bin ku ji bo alîkariya kamyonên xirabûyî rawestin.",
+      "audio": "xk0208_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "What if I have a problem with another driver?",
+      "kurdish": "Eger gelşa min bi ajovanekî din re hebe?",
+      "audio": "xk0209_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Report any problems with other drivers to the convoy commander.",
+      "kurdish": "Gelşên bi ajovanên din re ji qumandarê karwên re ragihîne.",
+      "audio": "xk0210_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "No drug or alcohol use while driving.",
+      "kurdish": "Li ajotinê tiryak û alkol qedexe ne.",
+      "audio": "xk0211_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Loads, straps, chains, and tires are the driver's responsibility.",
+      "kurdish": "Bar û qayîş û zincîr û teker berpirsiyariya ajovan in.",
+      "audio": "xk0212_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "What does this traffic sign mean?",
+      "kurdish": "Maneya vê nîşana trafîkê çi ye?",
+      "audio": "xk0213_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "It's a street sign.",
+      "kurdish": "Nîşana kolanan e.",
+      "audio": "xk0214_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "What is the speed limit?",
+      "kurdish": "Sînora lezahiyê çend e?",
+      "audio": "xk0215_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "It's 60 kilometers (37 miles) per hour.",
+      "kurdish": "Di saetê de 60 kîlometre ye.",
+      "audio": "xk0216_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Can I make a U-turn here?",
+      "kurdish": "Ez dikarim vegera U bikim?",
+      "audio": "xk0217_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "No, it's one way.",
+      "kurdish": "Na, yekalî ye.",
+      "audio": "xk0218_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Why are we turning around?",
+      "kurdish": "Em çima vedigerin?",
+      "audio": "xk0219_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "This is the wrong way.",
+      "kurdish": "Ev rê ya çewt e.",
+      "audio": "xk0220_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Obey the speed limit.",
+      "kurdish": "Li gorî sînora lezahiyê bike.",
+      "audio": "xk0221_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Yield to oncoming traffic.",
+      "kurdish": "Rê bide trafîka li hemberî.",
+      "audio": "xk0223_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "What is the condition of your water supply?",
+      "kurdish": "Rewşa dabîna we ya avê çawa ye?",
+      "audio": "xk0228_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Is the facility nearby?",
+      "kurdish": "Sazî nêzîk e?",
+      "audio": "xk0230_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "There is a power plant near the river.",
+      "kurdish": "Santrala elektrîkê li nêzîkî robarî heye.",
+      "audio": "xk0231_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Could you fix our sewage system?",
+      "kurdish": "Tu dikarî pergala me ya kêzînê çê bikî?",
+      "audio": "xk0232_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "We will try to fix the problem.",
+      "kurdish": "Em dê hewl bidin vê gelşê çareser bikin.",
+      "audio": "xk0233_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Who have you contacted to assess the problem?",
+      "kurdish": "Ji bo hilsengandina vê gelşê we bi kê re têkilî daniye?",
+      "audio": "xk0234_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "An inspector is coming.",
+      "kurdish": "Venêrek tê.",
+      "audio": "xk0235_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Is there a veterinarian?",
+      "kurdish": "Baytar heye?",
+      "audio": "xk0236_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "How many people operate the system?",
+      "kurdish": "Çend kes vê pergalê dixebitînin?",
+      "audio": "xk0237_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "It is not functioning.",
+      "kurdish": "Kar nake.",
+      "audio": "xk0238_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "How many people live in this area?",
+      "kurdish": "Çend kes li vê herêmê dijîn?",
+      "audio": "xk0239_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "What is the status of your natural gas supply?",
+      "kurdish": "Rewşa dabîna gaza we ya xwezayî çawa ye?",
+      "audio": "xk0240_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Where do you get your electricity?",
+      "kurdish": "Elektrîka xwe ji kûderê digirin?",
+      "audio": "xk0241_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "The herds that graze in this area are in danger.",
+      "kurdish": "Naxirên ku li vê herêmê diçêrin di talûkê de ne.",
+      "audio": "xk0242_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "What problems in the neighborhood can we help you with?",
+      "kurdish": "Em dikarin bi çi gelşên taxê alîkariya we bikin?",
+      "audio": "xk0243_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "We have trouble with our water and heating systems.",
+      "kurdish": "Gelşa me bi pergala me ya avê û ya germkirinê re heye.",
+      "audio": "xk0244_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "How many water wells are there in the area?",
+      "kurdish": "Çend bîrên avê li vê herêmê hene?",
+      "audio": "xk0245_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "How is water supplied to households?",
+      "kurdish": "Av ji malan re çawa tê belavkirin?",
+      "audio": "xk0246_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "There is a pumping station near the river.",
+      "kurdish": "Nêzîkî robarî avkêş heye.",
+      "audio": "xk0247_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Is the water treated with chemicals?",
+      "kurdish": "Av ji kirariya bi bûjenên kîmyewî derbas bûye?",
+      "audio": "xk0248_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "No, the water is cleaned with sedimentation.",
+      "kurdish": "Na, av bi dapalandinê tê paqijkirin.",
+      "audio": "xk0249_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Do you have indoor plumbing?",
+      "kurdish": "Di malan de tesîsata avê heye?",
+      "audio": "xk0250_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "How far is the latrine from the water well?",
+      "kurdish": "Avdestxane ji bîrê çend dûr e?",
+      "audio": "xk0252_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "It is far away.",
+      "kurdish": "Dûr e.",
+      "audio": "xk0253_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Is gas used for cooking and heating?",
+      "kurdish": "Ji bo çêkirina xwarinan û germkirinê gaz tê bikaranîn?",
+      "audio": "xk0254_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Yes, there are gas pipes near here.",
+      "kurdish": "Erê, boriyên gazê li nêzîkî virê hene.",
+      "audio": "xk0255_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Do you use propane tanks?",
+      "kurdish": "Hûn tûpê gazê bi kar tînin?",
+      "audio": "xk0256_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Yes, the supplier is near the factory.",
+      "kurdish": "Erê, peydeker li nêzîkî kargehê ye.",
+      "audio": "xk0257_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "How many radios and TVs are in this area?",
+      "kurdish": "Li vê herêmê çend radyo û televîzyon hene?",
+      "audio": "xk0258_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Most houses have a radio and a TV.",
+      "kurdish": "Li piraniya malan radyo û televîzyon hene.",
+      "audio": "xk0259_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Do you have a public announcement system?",
+      "kurdish": "Pergaleke we ji bo danîna daxuyaniyên giştî heye?",
+      "audio": "xk0260_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "There is a loudspeaker in the marketplace.",
+      "kurdish": "Li qada bazarê dengweş heye.",
+      "audio": "xk0261_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Where do you post announcements?",
+      "kurdish": "Hûn daxuyaniyan li kûderê dahênin?",
+      "audio": "xk0262_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "We don't have one central place to post announcements.",
+      "kurdish": "Cihekî me yê navendî ji bo weşana daxuyaniyan tune ye.",
+      "audio": "xk0263_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Who distributes the fliers?",
+      "kurdish": "Kî belavokan belav dike?",
+      "audio": "xk0264_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "The newspaper deliverymen distribute the fliers.",
+      "kurdish": "Belavkerê rojnameyan belavokan belav dike.",
+      "audio": "xk0265_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Do you have a radio station in this area?",
+      "kurdish": "Li vê herêmê weşangeha radyoyê heye?",
+      "audio": "xk0266_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "We have one local radio station with a strong signal.",
+      "kurdish": "Yek weşangeha me ya radyoyê ya bi pêlên xurt heye.",
+      "audio": "xk0267_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Where do you buy a newspaper?",
+      "kurdish": "Mirov ji kûderê rojnamê dikire?",
+      "audio": "xk0268_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Is there a local newspaper?",
+      "kurdish": "Rojnameyeke herêmî heye?",
+      "audio": "xk0269_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Do you receive fliers?",
+      "kurdish": "Belavokan werdigirî?",
+      "audio": "xk0270_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Is there a news agency representative nearby?",
+      "kurdish": "Li cihekî nêz niwînerekî navenda nûçeyan heye?",
+      "audio": "xk0271_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Is there an information center?",
+      "kurdish": "Şêwirgeh heye?",
+      "audio": "xk0272_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Who confiscated the land?",
+      "kurdish": "Kê dest daniye ser axê?",
+      "audio": "xk0273_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "The government took the land.",
+      "kurdish": "Dewletê dest daniye ser axê.",
+      "audio": "xk0274_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Who now occupies your farm?",
+      "kurdish": "Çewlika te nika di destê kê de ye?",
+      "audio": "xk0275_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "The opposing tribe occupies it.",
+      "kurdish": "Di destê aşîreta dijber de ye.",
+      "audio": "xk0276_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Do you have documentation?",
+      "kurdish": "Belgeya te heye?",
+      "audio": "xk0277_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "No, the tribal leader took it away.",
+      "kurdish": "Na, axayî ew girt.",
+      "audio": "xk0278_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Can you help me get my land back?",
+      "kurdish": "Tu dikarî alîkariya min bikî ku ez axa xwe şûnda bigirim?",
+      "audio": "xk0279_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "I will contact the appropriate authorities to investigate this matter.",
+      "kurdish": "Ez dê ji bo lêkolîna vê barê bi rayedarên guncaw re têkilî dahênim.",
+      "audio": "xk0280_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "What is the land currently used for?",
+      "kurdish": "Vê gavê ax ji bo çi tê bikaranîn?",
+      "audio": "xk0281_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "It is used as an artillery range.",
+      "kurdish": "Wek qada çek berdanê tê bikaranîn.",
+      "audio": "xk0282_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Who has the title?",
+      "kurdish": "Tapû li ser navê kê ye?",
+      "audio": "xk0283_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "You must allow the local authorities to conduct their investigation.",
+      "kurdish": "Gerek e bihêlî rayedarên cihkî lêkolînên xwe bikin.",
+      "audio": "xk0284_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "You must go to the base and speak with an interpreter.",
+      "kurdish": "Gerek e ku tu biçî bingehê û bi wergêrekî re biaxivî.",
+      "audio": "xk0285_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "What is the condition of the property?",
+      "kurdish": "Rewşa milkê çawa ye?",
+      "audio": "xk0286_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "The building is run-down, but occupied.",
+      "kurdish": "Avahî kavil e, lê mirov tê de rûdinin.",
+      "audio": "xk0287_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Who can I talk to about the damage?",
+      "kurdish": "Ez dikarim bi kê re li ser zerarê biaxivim?",
+      "audio": "xk0288_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Let me put you in contact with someone who can help you.",
+      "kurdish": "Ez te bişînim cem kesekî ku dikare alîkariya te bike.",
+      "audio": "xk0289_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "What happened to your car?",
+      "kurdish": "Çi bi tirimbêla te ve hat?",
+      "audio": "xk0290_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "A CF (Civilian Forces) vehicle damaged my car.",
+      "kurdish": "Amyara hêzên sivîl zerar li tirimbêla min da.",
+      "audio": "xk0291_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Where is your car right now?",
+      "kurdish": "Tirimbêla te nika li kûderê ye?",
+      "audio": "xk0292_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "It is still at the location of the accident.",
+      "kurdish": "Hêjî li cihê qezayê de ye.",
+      "audio": "xk0293_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Where did the accident happen?",
+      "kurdish": "Qeza li kûderê çêbû?",
+      "audio": "xk0294_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "It happened near the village.",
+      "kurdish": "Li nêzîkî gundî çêbû.",
+      "audio": "xk0295_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "How can I be compensated?",
+      "kurdish": "Ziyana min çawa tê jibartin?",
+      "audio": "xk0296_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "In order to be compensated for damages, you must fill out this document.",
+      "kurdish": "Ji bo jibartina ziyana te gerek e tu vê belgeyê tijî bikî.",
+      "audio": "xk0297_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Show me your car registration.",
+      "kurdish": "Destûrnameya tirimbêla xwe nîşan bide min.",
+      "audio": "xk0298_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Can you bring your car here?",
+      "kurdish": "Tu dikarî tirimbêla xwe bînî virê?",
+      "audio": "xk0299_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "My car is not drivable.",
+      "kurdish": "Tirimbêla min nayê ajotin.",
+      "audio": "xk0300_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "The accident happened this afternoon.",
+      "kurdish": "Qeza îro paşnîvro çêbû.",
+      "audio": "xk0301_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "I appreciate your patience.",
+      "kurdish": "Ji bo bisemaxiya te spas dikim.",
+      "audio": "xk0302_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Do you have an identity card?",
+      "kurdish": "Nasnameya te heye?",
+      "audio": "xk0303_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "What is your leader's name?",
+      "kurdish": "Navê serdarê te çi ye?",
+      "audio": "xk0304_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Our leader's name is Baran.",
+      "kurdish": "Navê serdarê me Baran e.",
+      "audio": "xk0305_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Please write down his name.",
+      "kurdish": "Ji kerema xwe navê wî binivîsîne.",
+      "audio": "xk0306_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Are there schools here for the children?",
+      "kurdish": "Li virê ji bo zarokan xwendegeh hene?",
+      "audio": "xk0307_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Yes, there are primary and secondary schools.",
+      "kurdish": "Erê, xwendegehên seretayî û navîn û amadeyî hene.",
+      "audio": "xk0308_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Is there a water well?",
+      "kurdish": "Bîra avê heye?",
+      "audio": "xk0309_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Yes, the town has two wells.",
+      "kurdish": "Erê, li bajarokî du bîrên avê hene.",
+      "audio": "xk0310_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Are there any engineers?",
+      "kurdish": "Endazyar hene?",
+      "audio": "xk0311_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "There are a number of engineers in town.",
+      "kurdish": "Li bajarokî çendik endazyar hene.",
+      "audio": "xk0312_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Are there any teachers?",
+      "kurdish": "Mamoste hene?",
+      "audio": "xk0313_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Yes, we have both primary and secondary school teachers.",
+      "kurdish": "Erê, mamosteyên xwendegehên seretayî û navîn û amadeyî hene.",
+      "audio": "xk0314_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Who is responsible for public safety here?",
+      "kurdish": "Kî li virê ji ewlekariya giştî berpirsiyar e?",
+      "audio": "xk0315_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "The local administration is responsible for public safety.",
+      "kurdish": "Rêveberiya herêmî ji ewlekariya giştî berpirsiyar e.",
+      "audio": "xk0316_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Do you have fire-fighting equipment?",
+      "kurdish": "We amûrên agirkujiyê hene?",
+      "audio": "xk0317_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Why am I being stopped?",
+      "kurdish": "Ez çima têm rawestandin.",
+      "audio": "xk0318_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "You are breaking the curfew.",
+      "kurdish": "Tu qedexeya derketina derve dişkînî.",
+      "audio": "xk0319_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Why do I need to go home?",
+      "kurdish": "Çima divê ez biçim malê?",
+      "audio": "xk0320_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Everyone must be at home at this time.",
+      "kurdish": "Gerek e herkes vê wextê li malê be.",
+      "audio": "xk0321_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Are you hiding anything illegal?",
+      "kurdish": "Tu tiştekî derqanûn vedişêrî?",
+      "audio": "xk0322_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "I am not hiding anything illegal.",
+      "kurdish": "Ez tiştekî derqanûn venaşêrim.",
+      "audio": "xk0323_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "We will escort you to your relatives.",
+      "kurdish": "Em dê te bibin cem merivên te.",
+      "audio": "xk0324_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Get out of your vehicle!",
+      "kurdish": "Ji amyara xwe dakeve!",
+      "audio": "xk0325_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "May I see your ID, please?",
+      "kurdish": "Ji kerema te, ez dikarim nasnameya te bibînim?",
+      "audio": "xk0326_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "How much money are you carrying?",
+      "kurdish": "Çiqas pare li ser te heye?",
+      "audio": "xk0327_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Why am I being arrested?",
+      "kurdish": "Ez çima têm girtin?",
+      "audio": "xk0328_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Because you broke the law, we have to arrest you.",
+      "kurdish": "Ji bo ku te qanûn bin pê kir, gerek e em te bigirin.",
+      "audio": "xk0329_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "We have to take you to the police station.",
+      "kurdish": "Gerek e em te bibin baregeha polîsan.",
+      "audio": "xk0330_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Can you help verify the man's identity?",
+      "kurdish": "Tu dikarî alîkariya min bikî ku ez nasnameya mêrî birastînim?",
+      "audio": "xk0331_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "I can help verify the man's identity.",
+      "kurdish": "Ez dikanim alîkariya te bikim ku tu nasnameya mêrî birastînî.",
+      "audio": "xk0332_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Where are you coming from?",
+      "kurdish": "Tu ji kûderê têyî?",
+      "audio": "xk0333_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "I am coming from Merdin.",
+      "kurdish": "Ez ji Mêrdînê têm.",
+      "audio": "xk0334_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "What are you transporting?",
+      "kurdish": "Tu çi vediguhêzî?",
+      "audio": "xk0335_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "I'm taking supplies to Batman.",
+      "kurdish": "Ez tedarikan vediguhêzim Batmanê.",
+      "audio": "xk0336_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Where did you get this ammunition?",
+      "kurdish": "Te ev cebilxane ji kûderê girt?",
+      "audio": "xk0337_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "It belongs to my father.",
+      "kurdish": "Ew ya bavê min e.",
+      "audio": "xk0338_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "How long is the wait to cross the border?",
+      "kurdish": "Mirov çiqas li bendê dimîne ji bo ku di sînorê re derbas bibe?",
+      "audio": "xk0339_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Currently it's taking about 15 minutes.",
+      "kurdish": "A niha nêzîkî 15 deqîqan pê diçe.",
+      "audio": "xk0340_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Can I cross the border?",
+      "kurdish": "Ez dikarim di sînorê re derbas bibim?",
+      "audio": "xk0341_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "No, the border crossing station is closed.",
+      "kurdish": "Na, dergeha sînorê girtî ye.",
+      "audio": "xk0342_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Turn off your engine.",
+      "kurdish": "Motorê vemirîne.",
+      "audio": "xk0343_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Please unlock the back door.",
+      "kurdish": "Ji kerema xwe kilîda deriyê paşê veke.",
+      "audio": "xk0344_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "We are going to detain you and confiscate your truck.",
+      "kurdish": "Em dê te bin çav bikin û dest deynin ser kamyona te.",
+      "audio": "xk0345_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "You will get your truck back if you tell us who you are taking this to.",
+      "kurdish": "Tu dê kamyona xwe şûnda bigirî eger ji me re bibêjî vê ji kê re dibî.",
+      "audio": "xk0346_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Who does this ammunition belong to?",
+      "kurdish": "Ev cebilxane ya kê ye?",
+      "audio": "xk0347_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Move your vehicle over here.",
+      "kurdish": "Amyara xwe bîne vê derê.",
+      "audio": "xk0351_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Please step out of the vehicle.",
+      "kurdish": "Ji kerema xwe ji amyarê dakeve.",
+      "audio": "xk0352_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Stay away from the vehicle.",
+      "kurdish": "Ji amyarê dûr bisekine.",
+      "audio": "xk0353_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "One at a time.",
+      "kurdish": "Yek bi yek.",
+      "audio": "xk0361_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "An American soldier will come and search you.",
+      "kurdish": "Leşkerekî Emerîkayî dê were û te seh bike.",
+      "audio": "xk0363_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "We must search you.",
+      "kurdish": "Gerek e em te seh bikin.",
+      "audio": "xk0364_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Women and children in this room.",
+      "kurdish": "Jin û zarok di vê odê de ne.",
+      "audio": "xk0365_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Please move to the personal search area.",
+      "kurdish": "Ji kerema xwe here cihê sehkirina kesane.",
+      "audio": "xk0366_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Do you have any identification papers?",
+      "kurdish": "Nasnameya te heye?",
+      "audio": "xk0367_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "I don't have any ID with me.",
+      "kurdish": "Nasnameya min li ser min nîne.",
+      "audio": "xk0368_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Do you have any weapons?",
+      "kurdish": "Çeka te heye?",
+      "audio": "xk0369_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Do you have a passport?",
+      "kurdish": "Pasaporta te heye?",
+      "audio": "xk0370_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Are these people related to you?",
+      "kurdish": "Ev mirov hemû meriyên te ne?",
+      "audio": "xk0371_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "These people are my family.",
+      "kurdish": "Ev mirov malbata min in.",
+      "audio": "xk0372_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Where are you going?",
+      "kurdish": "Diçî kûderê?",
+      "audio": "xk0373_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "What is in that bag?",
+      "kurdish": "Di wê tûrikê de çi heye?",
+      "audio": "xk0375_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Thank you. You are free to go now.",
+      "kurdish": "Spas. Tu niha dikanî biçî.",
+      "audio": "xk0377_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "We will handle all EPWs and CIs (civilian internees) according to the provisions of the Geneva Convention.",
+      "kurdish": "Em dê li hemberî girtiyên şerî yên dijmin û sivîlên binçavkirî li gorî mercên Peymana Cenevrê tev bigerin.",
+      "audio": "xk0378_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "You are under arrest.",
+      "kurdish": "Tu niha girtî yî.",
+      "audio": "xk0379_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "I must inspect any possessions you have.",
+      "kurdish": "Gerek e ez tiştên te venêrim.",
+      "audio": "xk0380_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "This is all I have.",
+      "kurdish": "Di destê min de hemû ev in.",
+      "audio": "xk0381_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "You can keep it.",
+      "kurdish": "Ev dikare li cem te bimîne.",
+      "audio": "xk0382_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "I'm going to confiscate this.",
+      "kurdish": "Ez dê dest dahênim ser vê.",
+      "audio": "xk0383_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "What is your religion?",
+      "kurdish": "Ola te çi ye?",
+      "audio": "xk0384_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Are you an officer or a soldier?",
+      "kurdish": "Tu efser î yan serbaz î?",
+      "audio": "xk0386_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "I am a soldier.",
+      "kurdish": "Ez serbaz im.",
+      "audio": "xk0387_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Are you a refugee?",
+      "kurdish": "Tu penaber î?",
+      "audio": "xk0388_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Yes, I am a refugee.",
+      "kurdish": "Erê, ez penaber im.",
+      "audio": "xk0389_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "I need medical help.",
+      "kurdish": "Ji min re alîkariya bijîşkî divê.",
+      "audio": "xk0390_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "First aid will be provided for all wounded.",
+      "kurdish": "Alîkariya pêşîn dê were dabînkirin hemû birîndaran.",
+      "audio": "xk0391_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Hands behind your back.",
+      "kurdish": "Destên xwe bide pişta xwe.",
+      "audio": "xk0392_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "We will process enemy prisoners of war.",
+      "kurdish": "Em dê muameleyên girtiyên şerî yên dijmin bikin.",
+      "audio": "xk0393_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Why am I being held?",
+      "kurdish": "Ez çima têm girtin?",
+      "audio": "xk0394_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "You are a prisoner.",
+      "kurdish": "Tu girtî yî.",
+      "audio": "xk0395_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "What is your full name?",
+      "kurdish": "Navê te bi tevahî çi ye.",
+      "audio": "xk0396_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "What is your date of birth?",
+      "kurdish": "Mêjûya jidayikbûna te çi ye?",
+      "audio": "xk0397_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Where are my possessions?",
+      "kurdish": "Tiştên min li kûderê ne?",
+      "audio": "xk0398_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "We will safeguard your money and valuables.",
+      "kurdish": "Em dê pare û tiştên te yên biqîmet hilînin.",
+      "audio": "xk0399_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "This is a capture tag.",
+      "kurdish": "Ev kûnyeya girtiyan e.",
+      "audio": "xk0400_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "I am going to put a capture tag on you.",
+      "kurdish": "Ez dê kûnyeya girtiyan li te bikim.",
+      "audio": "xk0401_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "This capture tag contains your identification information.",
+      "kurdish": "Ev kûnyeya girtiyan agahdariyên te yên nasnameyî dihundirîne.",
+      "audio": "xk0403_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Where is your capture tag?",
+      "kurdish": "Kûnyeya te ya girtiyan li kûderê ye?",
+      "audio": "xk0404_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "I lost my capture tag.",
+      "kurdish": "Min kûnyeya xwe ya girtiyan winda kir.",
+      "audio": "xk0405_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "No signaling to each other.",
+      "kurdish": "Ji hev re nîşan dan qedexe ye.",
+      "audio": "xk0407_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Someone will be here to question you soon.",
+      "kurdish": "Qasek paşê kesek dê li virê be ji bo ku te bide ber pirsan.",
+      "audio": "xk0408_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "We are conducting this interrogation to gather military intelligence.",
+      "kurdish": "Em vê berpirsandanê çêdikin ji bo ku saloxgêriya leşkerî kom bikin.",
+      "audio": "xk0409_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "We are looking for this man.",
+      "kurdish": "Em li vî mêrî digerin.",
+      "audio": "xk0410_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "I've never seen him.",
+      "kurdish": "Min ew hêç ne dîtiye.",
+      "audio": "xk0411_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "We have to question you.",
+      "kurdish": "Gerek e em te bidin ber pirsan.",
+      "audio": "xk0412_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "I refuse to speak.",
+      "kurdish": "Ez axaftinê red dikim.",
+      "audio": "xk0413_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "That's all I know.",
+      "kurdish": "Ya ku ez dizanim hemû ev e.",
+      "audio": "xk0415_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Is there anything else you'd like to tell us?",
+      "kurdish": "Tiştekî din ê ku tu dixwazî ji me re bibêjî heye?",
+      "audio": "xk0418_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "What is your occupation?",
+      "kurdish": "Karê te çi ye?",
+      "audio": "xk0424_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "What is the name of the company you work for?",
+      "kurdish": "Navê dezgeha ku tu lê kar dikî çi ye?",
+      "audio": "xk0426_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "What is the name of your superior?",
+      "kurdish": "Navê serkarê te çi ye?",
+      "audio": "xk0427_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "What is your rank?",
+      "kurdish": "Payeya te çi ye?",
+      "audio": "xk0428_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "I am a sergeant.",
+      "kurdish": "Ez çawîş im.",
+      "audio": "xk0429_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "What is the mission of your unit?",
+      "kurdish": "Erka yekîneya te çi ye?",
+      "audio": "xk0430_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Where were you going?",
+      "kurdish": "Tu diçûyî kûderê?",
+      "audio": "xk0432_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "To meet up with my unit.",
+      "kurdish": "Ku tevî yekîneya xwe bibim.",
+      "audio": "xk0433_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Whose documents are these?",
+      "kurdish": "Ev belgeyên kê ne?",
+      "audio": "xk0434_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "They are not mine.",
+      "kurdish": "Ew yên min nînin.",
+      "audio": "xk0435_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "What route did you take to come here?",
+      "kurdish": "Li ser kîjan guzergehê hatî virê?",
+      "audio": "xk0436_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Do you have any information for us?",
+      "kurdish": "Te ji bo me agahdarî heye?",
+      "audio": "xk0437_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Whom do you personally know who actively opposes the U.S.?",
+      "kurdish": "Kê nas dikî ku çalakane dijberiya Emerîkê dike?",
+      "audio": "xk0438_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "What is your first name?",
+      "kurdish": "Navê te çi ye?",
+      "audio": "xk0439_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "What is your family name?",
+      "kurdish": "Paşnavê te çi ye?",
+      "audio": "xk0440_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "When is your birthday?",
+      "kurdish": "Rojbûyîna te kengî ye?",
+      "audio": "xk0441_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "What is your place of birth?",
+      "kurdish": "Cihê jidayikbûna te kûder e?",
+      "audio": "xk0442_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Where are you from?",
+      "kurdish": "Tu ji kûderê yî?",
+      "audio": "xk0443_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Where do you live?",
+      "kurdish": "Tu li kûderê dijî?",
+      "audio": "xk0445_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "What is your nationality?",
+      "kurdish": "Tu çi milet î?",
+      "audio": "xk0446_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "I am a Kurd.",
+      "kurdish": "Ez Kurd im.",
+      "audio": "xk0447_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Do you have children?",
+      "kurdish": "Zarokên te hene?",
+      "audio": "xk0450_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "I don't have children.",
+      "kurdish": "Zarokê min tune ye.",
+      "audio": "xk0451_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "What is your home address?",
+      "kurdish": "Navnîşana mala te çi ye?",
+      "audio": "xk0452_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "How long have you lived there?",
+      "kurdish": "Tu çiqas dem li wê derê jiyayî?",
+      "audio": "xk0453_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Did you see any suspicious activity in this area?",
+      "kurdish": "Te li vê herêmê çalakiyeke gumanbar dît?",
+      "audio": "xk0455_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Did you see anyone?",
+      "kurdish": "Te kes dît?",
+      "audio": "xk0456_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "What did you see?",
+      "kurdish": "Te çi dît?",
+      "audio": "xk0457_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Did anyone you saw have distinctive features?",
+      "kurdish": "Kesekî ji nav yên ku te dîtin taybetiya veqetîner hebû?",
+      "audio": "xk0458_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Were there armed men near here?",
+      "kurdish": "Li nêzîkî virê mêrên çekdar hebûn?",
+      "audio": "xk0459_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "How many people were there?",
+      "kurdish": "Çend kes hebûn?",
+      "audio": "xk0460_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "There were approximately 20 armed men.",
+      "kurdish": "Bi nêzîkî 20 mêrên çekdar hebûn.",
+      "audio": "xk0461_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "What were they doing?",
+      "kurdish": "Wan çi dikir?",
+      "audio": "xk0462_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "They were placing IEDs.",
+      "kurdish": "Wan amûrên teqemeniyên lihevanî bi cih dikirin.",
+      "audio": "xk0463_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "How many vehicles did you see?",
+      "kurdish": "Te çend amyar dîtin?",
+      "audio": "xk0464_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "I saw two jeeps.",
+      "kurdish": "Min du cîp dîtin.",
+      "audio": "xk0465_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "What color were the vehicles?",
+      "kurdish": "Amyar çi reng bûn?",
+      "audio": "xk0466_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "How fast the vehicles were moving?",
+      "kurdish": "Amyar çiqas bilez diçûn?",
+      "audio": "xk0468_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "What were the grid coordinates?",
+      "kurdish": "Koordînatên erdnîgarî çi bûn?",
+      "audio": "xk0471_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Where did the fighters go?",
+      "kurdish": "Şervan çûn kûderê?",
+      "audio": "xk0472_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Can you show me on a map?",
+      "kurdish": "Tu dikanî li ser nexşeyekê nîşan bidî min?",
+      "audio": "xk0473_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Where did you see the insurgents?",
+      "kurdish": "Te serhildêr li kûderê dîtin?",
+      "audio": "xk0474_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "I saw the insurgents in the mountains.",
+      "kurdish": "Min serhildêr li ser çiyan dîtin.",
+      "audio": "xk0475_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Where are they hiding?",
+      "kurdish": "Ew li kûderê xwe vedişêrin?",
+      "audio": "xk0476_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "They are hiding in the caves.",
+      "kurdish": "Di şikeftan de xwe vedişêrin.",
+      "audio": "xk0477_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Where did you see unexploded ammunition?",
+      "kurdish": "Te li kûderê cebilxaneya neteqandî dît?",
+      "audio": "xk0478_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "I saw unexploded ammunition near a village.",
+      "kurdish": "Min li nêzîkî gundekî cebilxaneya neteqandî dît.",
+      "audio": "xk0479_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Where was the IED built?",
+      "kurdish": "Amûra teqemeniya lihevanî li kûderê hat pêkanîn?",
+      "audio": "xk0480_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "In which direction were the vehicles headed?",
+      "kurdish": "Amyar ber bi çi hêlê ve diçûn?",
+      "audio": "xk0481_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "The vehicles were headed east.",
+      "kurdish": "Amyar ber bi rojhilatî ve diçûn.",
+      "audio": "xk0482_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "In which direction did the armed men go?",
+      "kurdish": "Mêrên çekdar ber bi çi hêlê ve çûn?",
+      "audio": "xk0483_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "The armed men went west.",
+      "kurdish": "Mêrên çekdar çûn rojavayî.",
+      "audio": "xk0484_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Describe the enemy unit.",
+      "kurdish": "Yekîneya dijminî pênas bike.",
+      "audio": "xk0485_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "There were women and children with them.",
+      "kurdish": "Jin û zarok li gel wan hebûn.",
+      "audio": "xk0486_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "How big was the unit?",
+      "kurdish": "Yekîne çiqas mezin bû?",
+      "audio": "xk0487_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "The unit had approximately 50 people.",
+      "kurdish": "Bi nêzîkî 50 kes di yekînê de hebûn.",
+      "audio": "xk0488_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "What were they wearing?",
+      "kurdish": "Wan çi li xwe kiribû?",
+      "audio": "xk0489_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "They were wearing military uniforms.",
+      "kurdish": "Wan yekpoşiya leşkerî li xwe kiribû.",
+      "audio": "xk0490_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "What language were they speaking?",
+      "kurdish": "Wan bi çi zimên diaxaft?",
+      "audio": "xk0491_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "They were speaking Kurmanji.",
+      "kurdish": "Wan bi Kurmancî diaxaft.",
+      "audio": "xk0492_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Were there any officers?",
+      "kurdish": "Efser hebûn?",
+      "audio": "xk0493_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Someone was in charge.",
+      "kurdish": "Yek berpirsiyar bû.",
+      "audio": "xk0494_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "I did not see any wounded.",
+      "kurdish": "Min kesekî birîndar ne dît.",
+      "audio": "xk0496_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Did they have any captives?",
+      "kurdish": "Girtiyên wan hebûn?",
+      "audio": "xk0497_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Were there civilians with them?",
+      "kurdish": "Li gel wan sivîl hebûn?",
+      "audio": "xk0498_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "I did not see any civilians.",
+      "kurdish": "Min hêç sivîl ne dîtiye.",
+      "audio": "xk0499_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "When did it occur?",
+      "kurdish": "Kengî qewimî?",
+      "audio": "xk0500_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "A few minutes ago.",
+      "kurdish": "Berî çend deqîqan.",
+      "audio": "xk0501_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "A few hours ago.",
+      "kurdish": "Berî çend saetan.",
+      "audio": "xk0502_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Exactly when did you see the fighters?",
+      "kurdish": "Te şervan tam kengî dîtin?",
+      "audio": "xk0505_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "It was last night around sunset.",
+      "kurdish": "Duhî dema rojavayê bû.",
+      "audio": "xk0506_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "What date was it?",
+      "kurdish": "Mêjû çi bû?",
+      "audio": "xk0507_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "What time was it?",
+      "kurdish": "Saet çend bû?",
+      "audio": "xk0508_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "What time of day did you see it?",
+      "kurdish": "Çi çaxa rojê te ew dît?",
+      "audio": "xk0509_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "It was early morning.",
+      "kurdish": "Serê spêdê bû.",
+      "audio": "xk0510_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Is it still in progress?",
+      "kurdish": "Hêjî dewam dike?",
+      "audio": "xk0511_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "It was still going on when I left.",
+      "kurdish": "Dema ku ez veqetîm, hêjî dewam dikir.",
+      "audio": "xk0512_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "When did you see unexploded ammunition?",
+      "kurdish": "Te cebilxaneya neteqandî kengî dît?",
+      "audio": "xk0513_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "When will the military operation start?",
+      "kurdish": "Operasyona leşkerî dê kengî dest pê bike?",
+      "audio": "xk0514_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "What type of equipment did they have?",
+      "kurdish": "Çi cûre amûrên wan hebûn?",
+      "audio": "xk0515_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "They had lots of explosives.",
+      "kurdish": "Gelek teqemeniyên wan hebûn.",
+      "audio": "xk0516_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "They had RPGs with them.",
+      "kurdish": "Wan li gel xwe RPG hebûn.",
+      "audio": "xk0517_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "What were the type and caliber of the weapons?",
+      "kurdish": "Cûre û çapa çekan çi bû?",
+      "audio": "xk0518_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Was it direct-fire, like from a rifle or bazooka?",
+      "kurdish": "Agirkirina yekser bû, wek ji tifing yan roketavêjê?",
+      "audio": "xk0519_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Was it an indirect-fire weapon like a mortar or cannon?",
+      "kurdish": "Agirkirina neyekser bû, wekî top yan topên hawanê?",
+      "audio": "xk0520_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "They had machine guns.",
+      "kurdish": "Mîtralyozên wan hebûn.",
+      "audio": "xk0521_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Was the weapon mounted on a tripod?",
+      "kurdish": "Çek li ser sêpêyê de hatibû danîn?",
+      "audio": "xk0522_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "What type of vehicles did they have?",
+      "kurdish": "Çi cûre amyarên wan hebûn?",
+      "audio": "xk0523_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "I saw an armored vehicle.",
+      "kurdish": "Min amyareke zirxdar dît.",
+      "audio": "xk0524_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "I saw several trucks.",
+      "kurdish": "Min çend kamyon dîtin.",
+      "audio": "xk0525_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "What type of gear did they have?",
+      "kurdish": "Çi cûre alavên wan hebûn?",
+      "audio": "xk0526_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Was this vehicle military or civilian?",
+      "kurdish": "Amyara leşkerî bû yan ya sivîl?",
+      "audio": "xk0528_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "It was a civilian vehicle.",
+      "kurdish": "Amyareke sivîl bû.",
+      "audio": "xk0529_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Try to answer my questions with \"yes\" or \"no.\"",
+      "kurdish": "Hewl bide ku pirsên min bi \"erê\" yan \"na\" bibersivînî.",
+      "audio": "xk0530_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Squeeze my hand once for \"yes\" and twice for \"no.\"",
+      "kurdish": "Destê min biguvêşe, carek ji bo \"erê\" û du caran ji bo \"na.\"",
+      "audio": "xk0531_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Where is a nurse?",
+      "kurdish": "Hemşîre li kûderê ye?",
+      "audio": "xk0533_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Hold on. You will soon be seen by a doctor.",
+      "kurdish": "Bisekine. Doxtor dê qasek bi şûn de li te mêze bike.",
+      "audio": "xk0535_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Do you know where you are?",
+      "kurdish": "Tu dizanî li kûderê yî?",
+      "audio": "xk0536_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "I don't know where I am.",
+      "kurdish": "Nizanim ez li kûderê me.",
+      "audio": "xk0537_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "How many fingers do you see?",
+      "kurdish": "Çend tiliyan dibînî?",
+      "audio": "xk0539_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "I see five fingers.",
+      "kurdish": "Pênc tiliyan dibînim.",
+      "audio": "xk0540_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Say your name out loud.",
+      "kurdish": "Navê xwe bi deng bibêje.",
+      "audio": "xk0541_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Are you in pain?",
+      "kurdish": "Êşa te heye?",
+      "audio": "xk0543_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Yes, my head hurts.",
+      "kurdish": "Erê, serê min diêşe.",
+      "audio": "xk0544_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "What's wrong with me?",
+      "kurdish": "Çi yê min heye?",
+      "audio": "xk0545_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "You have been injured.",
+      "kurdish": "Tu bûyî birîndar.",
+      "audio": "xk0546_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "You have been badly burned.",
+      "kurdish": "Tu xirab şewitiyayî.",
+      "audio": "xk0547_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Do what I ask.",
+      "kurdish": "Ez çi dibêjim wer bike.",
+      "audio": "xk0548_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Keep your head still.",
+      "kurdish": "Serê xwe melivîne.",
+      "audio": "xk0550_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "We have to move you from here.",
+      "kurdish": "Gerek e em te ji virê veguhêzin.",
+      "audio": "xk0551_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Do you feel dizzy?",
+      "kurdish": "Sergêj î?",
+      "audio": "xk0553_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Yes, I feel light-headed.",
+      "kurdish": "Erê, ez sergêj im.",
+      "audio": "xk0554_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Are you having trouble breathing?",
+      "kurdish": "Bi zorî bêhn digirî?",
+      "audio": "xk0555_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "No, I can breathe just fine.",
+      "kurdish": "Na, ez baş bêhn digirim.",
+      "audio": "xk0556_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "This will help protect you.",
+      "kurdish": "Ev dê bi kêrî parastina te bê.",
+      "audio": "xk0557_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "What are you giving me?",
+      "kurdish": "Çi didî min?",
+      "audio": "xk0558 kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "This medicine is for pain.",
+      "kurdish": "Ev derman ji bo êşê ye.",
+      "audio": "xk0559_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Yes, my leg hurts.",
+      "kurdish": "Erê, lingê min diêşe.",
+      "audio": "xk0561_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Can you feel this?",
+      "kurdish": "Tu pê dihesî?",
+      "audio": "xk0565_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "We will try not to hurt you further.",
+      "kurdish": "Em dê hewl bidin te pirtir neêşînin.",
+      "audio": "xk0566_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Show me where it hurts.",
+      "kurdish": "Nîşan bide min kûdera te diêşe.",
+      "audio": "xk0567_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Does your neck hurt?",
+      "kurdish": "Stûyê te diêşe?",
+      "audio": "xk0568_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "My neck feels fine.",
+      "kurdish": "Stûyê min baş e.",
+      "audio": "xk0569_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "We have to restrain you for your own safety.",
+      "kurdish": "Gerek e ji bo ewlehiya te em te girê bidin.",
+      "audio": "xk0570_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Hold this dressing and apply pressure.",
+      "kurdish": "Bi vê pêçê bigire û bipestîne.",
+      "audio": "xk0571_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "We need to splint your arm.",
+      "kurdish": "Divê em pîlê te bikin nav textikan û bipêçînin.",
+      "audio": "xk0572_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "What are you doing?",
+      "kurdish": "Tu çi dikî?",
+      "audio": "xk0573_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "I am applying a bandage to stop the bleeding.",
+      "kurdish": "Gûsikê lê dikim ku derçûna xwînê rawestînim.",
+      "audio": "xk0574_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Are you allergic to any medications?",
+      "kurdish": "Alerjiya te li dijî dermanekî heye?",
+      "audio": "xk0575_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Which medications are you allergic to?",
+      "kurdish": "Li dijî kîjan dermanan alerjiya te heye?",
+      "audio": "xk0576_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "I don't have any allergies.",
+      "kurdish": "Hîç alerjiya min tune ye.",
+      "audio": "xk0577_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "I'm allergic to penicillin.",
+      "kurdish": "Alerjiya min li dijî penîsîlînê heye.",
+      "audio": "xk0578_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Do you have high blood pressure?",
+      "kurdish": "Te pesta xwînê ya bilind heye?",
+      "audio": "xk0580_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Do you have diabetes?",
+      "kurdish": "Nexweşiya te ya şekirî heye?",
+      "audio": "xk0581_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Do you drink alcohol?",
+      "kurdish": "Alkolê vedixwî?",
+      "audio": "xk0582_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "How much do you weigh?",
+      "kurdish": "Tu çend kîlo yî?",
+      "audio": "xk0583_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "I weigh 72 kilograms (159 lbs).",
+      "kurdish": "Ez 72 kîlogram dikêşim.",
+      "audio": "xk0584_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Have you had any surgeries?",
+      "kurdish": "Hîç ameliyat bûyî?",
+      "audio": "xk0585_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "What medicines are you taking?",
+      "kurdish": "Çi dermanan dixwî?",
+      "audio": "xk0586_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Is your wife expecting?",
+      "kurdish": "Jina te ducanî ye?",
+      "audio": "xk0587_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "She is four months pregnant.",
+      "kurdish": "Çar mehan ducanî ye.",
+      "audio": "xk0588_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Do you use any street drugs?",
+      "kurdish": "Tiryakê dikêşînî?",
+      "audio": "xk0589_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Let us help you.",
+      "kurdish": "Bihêle em alîkariya te bikin.",
+      "audio": "xk0590_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "I need to clean your wounds.",
+      "kurdish": "Divê ez birînên te paqij bikim.",
+      "audio": "xk0591_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "We must examine you carefully.",
+      "kurdish": "Gerek e em bi baldarî li te venêrin.",
+      "audio": "xk0592_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Would you consent to an emergency blood transfusion?",
+      "kurdish": "Tu jê razî yî ku di tengasiyê de xwîn were dan te?",
+      "audio": "xk0593_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "A female soldier will be here soon.",
+      "kurdish": "Qasek bi şûn de leşkereke jin dê li virê be.",
+      "audio": "xk0594_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "We have to remove your clothes.",
+      "kurdish": "Gerek e em kincên te ji te bikin.",
+      "audio": "xk0595_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "I am going to lift you.",
+      "kurdish": "Ez dê te rakim.",
+      "audio": "xk0596_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Do you understand that you need surgery?",
+      "kurdish": "Fam dikî ku ji te re ameliyat gerek e?",
+      "audio": "xk0597_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "We want your permission to operate on you.",
+      "kurdish": "Em destûra te dixwazin ji bo ku te ameliyat bikin.",
+      "audio": "xk0598_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "You have my permission.",
+      "kurdish": "Destûrê didim te.",
+      "audio": "xk0599_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Why do I need surgery?",
+      "kurdish": "Çima ji min re ameliyat gerek e?",
+      "audio": "xk0600_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "If we do not operate, you may die.",
+      "kurdish": "Eger em ameliyat nekin, tu dikanî bimirî.",
+      "audio": "xk0601_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "If we do not operate, you may lose this.",
+      "kurdish": "Eger em ameliyat nekin, tu dikanî vê ji dest bidî.",
+      "audio": "xk0602_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Who will inform my family?",
+      "kurdish": "Kî dê malbata min jê haydar bike?",
+      "audio": "xk0603_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "We will try to contact someone from your group.",
+      "kurdish": "Em dê hewl bidin bi kesekî ji koma te re pêwendî girê bidin.",
+      "audio": "xk0604_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Do you have a map?",
+      "kurdish": "Nexşeya te heye?",
+      "audio": "xk0605_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Which direction does the compass read?",
+      "kurdish": "Cihnuma çi hêlê nîşan dide?",
+      "audio": "xk0606_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "How high is this hill?",
+      "kurdish": "Ev girik çiqas bilind e?",
+      "audio": "xk0611_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "This hill is about 25 meters (82 ft) high.",
+      "kurdish": "Ev girik bi nêzîkî 25 metre ye.",
+      "audio": "xk0612_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "How steep is that hill?",
+      "kurdish": "Ev girik çiqas tîk e?",
+      "audio": "xk0613_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "According to the contour lines, very steep.",
+      "kurdish": "Li gorî xêzên kontûrê, gelek tîk.",
+      "audio": "xk0614_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "How deep is that canyon?",
+      "kurdish": "Ew gelî çiqas kûr e?",
+      "audio": "xk0615_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "The canyon is approximately 500 meters (1,640 ft) deep.",
+      "kurdish": "Gelî bi nêzîkî 500 metre kûr e.",
+      "audio": "xk0616_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Contour lines show elevation.",
+      "kurdish": "Xêzên ku dor lê digerin bilindahiyê nîşan didin.",
+      "audio": "xk0617_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Vertical lines show longitude.",
+      "kurdish": "Xêzên tîkane hêlîlaran nîşan didin.",
+      "audio": "xk0618_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Horizontal lines show latitude.",
+      "kurdish": "Xêzên qêrqaş hêlîpanan nîşan didin.",
+      "audio": "xk0619_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "The legend is a list of symbols used on a map.",
+      "kurdish": "Diyarker lîsteya nîşanên ku li ser nexşê tên bikaranîn e.",
+      "audio": "xk0620_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "What is the name of this village?",
+      "kurdish": "Navê vî gundî çi ye?",
+      "audio": "xk0621_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "This village is Avanek.",
+      "kurdish": "Ev gund Avanek e.",
+      "audio": "xk0622_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "What city is this?",
+      "kurdish": "Ev çi bajar e?",
+      "audio": "xk0623_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "This city is Silîvan.",
+      "kurdish": "Ev bajar Silîvan e.",
+      "audio": "xk0624_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "That's the Batman Dam.",
+      "kurdish": "Ew bendava Batmanê ye.",
+      "audio": "xk0625_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Which airport is this?",
+      "kurdish": "Ev kîjan balafirgeh e?",
+      "audio": "xk0626_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "This is Amed Airport.",
+      "kurdish": "Ev balafirgeha Amedê ye.",
+      "audio": "xk0627_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "This is a military installation.",
+      "kurdish": "Ev bingeha leşkerî ye.",
+      "audio": "xk0628_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "This line is a road.",
+      "kurdish": "Ev xet rê ye.",
+      "audio": "xk0629_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "This line represents the border with Iraq.",
+      "kurdish": "Ev xet sînora Îraqê ye.",
+      "audio": "xk0630_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "It's possible that this area is contaminated with land mines.",
+      "kurdish": "Dibe ku ev dever tijî mayinan e.",
+      "audio": "xk0631_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "This is an American military base.",
+      "kurdish": "Ev bingeha leşkerî ya Emerîkayî ye.",
+      "audio": "xk0632_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "This is an airfield.",
+      "kurdish": "Ev firokgeh e.",
+      "audio": "xk0633_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "This is a refugee camp.",
+      "kurdish": "Ev kampa penaberan e.",
+      "audio": "xk0634_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "What is the lake called?",
+      "kurdish": "Navê golê çi ye?",
+      "audio": "xk0635_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "That is Lake Wan.",
+      "kurdish": "Ev gola Wanê ye.",
+      "audio": "xk0636_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "What is the terrain like?",
+      "kurdish": "Erd çawa ye?",
+      "audio": "xk0637_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "The terrain here is very rugged.",
+      "kurdish": "Erda ha pir bi çal û mitik e.",
+      "audio": "xk0638_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "What is that valley called?",
+      "kurdish": "Navê wê geliyê çi ye?",
+      "audio": "xk0639_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "That is the Dicle Valley.",
+      "kurdish": "Ew geliya Dîcle ye.",
+      "audio": "xk0640_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Which river is that?",
+      "kurdish": "Ew kîjan robar e?",
+      "audio": "xk0641_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "That is the Euphrates River.",
+      "kurdish": "Ew robarê Ferat e.",
+      "audio": "xk0642_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Which mountain is that?",
+      "kurdish": "Ew kîjan çiya ye?",
+      "audio": "xk0643_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "That is Mount Nemrud.",
+      "kurdish": "Ew çiyayê Nemrûd e.",
+      "audio": "xk0644_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Those are the Binboxe Mountains.",
+      "kurdish": "Ew çiyayên Binboxe ne.",
+      "audio": "xk0645_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "That is the Mus Plain.",
+      "kurdish": "Ew deşta Mûşê ye.",
+      "audio": "xk0646_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "This is a forest.",
+      "kurdish": "Ev daristan e.",
+      "audio": "xk0647_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "This is a desert.",
+      "kurdish": "Ev çol e.",
+      "audio": "xk0648_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Do you know how to read a map?",
+      "kurdish": "Tu dizanî nexşeyê çawa bixwînî?",
+      "audio": "xk0650_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "I know how to read a map.",
+      "kurdish": "Ez dizanim nexşeyê çawa bixwînim.",
+      "audio": null,
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "What is your position?",
+      "kurdish": "Asûna te çi ye?",
+      "audio": "xk0652_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "My position is 38°0' N 40°30' E.",
+      "kurdish": "Asûna min 38°0' bakur 40°30' rojhilat e.",
+      "audio": "xk0653_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "How far is it from Amed to Wan?",
+      "kurdish": "Ji Amedê bo Wanê çend dûr e?",
+      "audio": "xk0654_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "It is approximately 260 kilometers (162 miles) from Amed to Wan.",
+      "kurdish": "Ji Amedê bo Wanê bi nêzîkî 260 kîlometre ye.",
+      "audio": "xk0655_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Is there another way to get from Amed to Wan?",
+      "kurdish": "Rêyeke din ji Amedê bo Wanê heye?",
+      "audio": "xk0656_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Sert is east of Amed.",
+      "kurdish": "Sêrt li rojhilatê Amedê ye.",
+      "audio": "xk0657_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "What is the elevation of Amed?",
+      "kurdish": "Bilindahiya Amedê ya ji deryayê çi ye?",
+      "audio": "xk0662_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "The elevation of Amed is 675 meters (419 feet) above sea level.",
+      "kurdish": "Bilindahiya Amedê ya ji deryayê 675 metre ye.",
+      "audio": "xk0663_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Where is it on the map?",
+      "kurdish": "Li ser nexşeyê li kûderê ye?",
+      "audio": "xk0664_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "How current is this map?",
+      "kurdish": "Ev nexşe çend rojaneyî ye?",
+      "audio": "xk0665_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "The map was made in 1985.",
+      "kurdish": "Ev nexşe di sala 1985an de hatiye çêkirin.",
+      "audio": "xk0666_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "What kind of map is that?",
+      "kurdish": "Ev çi cûre nexşe ye?",
+      "audio": "xk0667_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "This is a city map.",
+      "kurdish": "Ev nexşeya bajaran e.",
+      "audio": "xk0668_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Can you show me the road on this map?",
+      "kurdish": "Tu dikarî rêyê li ser vê nexşê nîşan bidî min?",
+      "audio": "xk0669_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "The road was destroyed last year.",
+      "kurdish": "Rê sala çûyî rûxiya.",
+      "audio": "xk0670_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Who lives in this area?",
+      "kurdish": "Kî li vê herêmê dijî?",
+      "audio": "xk0671_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Let's look at the tribal map.",
+      "kurdish": "Em li nexşeya aşîretan binêrin.",
+      "audio": "xk0672_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "What city does that satellite map show?",
+      "kurdish": "Nexşeya satalîtê kîjan bajêr nîşan dide?",
+      "audio": "xk0673_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "The satellite map shows Botan.",
+      "kurdish": "Nexşeya satalîtê Botanê nîşan dide.",
+      "audio": "xk0674_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Find your coordinates using longitude and latitude.",
+      "kurdish": "Koordînatên xwe bi hêlîlar û hêlîpanan peyda bike.",
+      "audio": "xk0675_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "What does this symbol mean?",
+      "kurdish": "Maneya vê nîşanê çi ye?",
+      "audio": "xk0676_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Where is the exact location of the enemy?",
+      "kurdish": "Cihê dijminan tam kûder e?",
+      "audio": "xk0677_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Are there enemy units in this area?",
+      "kurdish": "Li vê herêmê yekîneyên dijmin hene?",
+      "audio": "xk0678_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Is there a way to bypass this obstacle?",
+      "kurdish": "Şêweyek heye ku em li dor vê berbestê biçin?",
+      "audio": "xk0679_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Get on the ground!",
+      "kurdish": "Bikeve ser erdê!",
+      "audio": "xk0681_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Stay within this area!",
+      "kurdish": "Li vê dorhêlê bimîne!",
+      "audio": "xk0686_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Watch for enemy aircraft.",
+      "kurdish": "Balafira dijminan raçav bike!",
+      "audio": "xk0687_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Watch for guerrilla activities.",
+      "kurdish": "Çalakiyên gerîlayan raçav bike!",
+      "audio": "xk0688_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Get down and clear your weapon.",
+      "kurdish": "Bikeve xwar û çeka xwe vala bike.",
+      "audio": "xk0690_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "The streets are not safe right now.",
+      "kurdish": "Vê gavê kolan ewle nînin.",
+      "audio": "xk0691_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "We will respond to any attack.",
+      "kurdish": "Em dê her êrîşê bibersivînin.",
+      "audio": "xk0692_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "If you advance further, the American soldiers will kill you.",
+      "kurdish": "Eger zêdetir bi pêş ve biçî, leşkerên Emerîkayî dê te bikujin.",
+      "audio": "xk0694_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Please be advised that American soldiers will not hesitate to defend themselves if threatened.",
+      "kurdish": "Ji kerema xwe pê bizane ku leşkerên Emerîkayî dê bê dudilî xwe biparêzin eger werin gefkirin.",
+      "audio": "xk0693_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "How should I enter?",
+      "kurdish": "Çawa bikevim hundurî?",
+      "audio": "xk0696_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Do you have an appointment?",
+      "kurdish": "Jîvana te heye?",
+      "audio": "xk0698_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "With whom would you like to meet?",
+      "kurdish": "Tu dixwazî li gel kê bicivî?",
+      "audio": "xk0699_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "What time is your appointment?",
+      "kurdish": "Jîvana te di saet çendan de ye?",
+      "audio": "xk0700_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "My appointment is at 10 o'clock.",
+      "kurdish": "Jîvana min di saet 10an de ye.",
+      "audio": "xk0701_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Please wait while I contact Army investigators.",
+      "kurdish": "Ji kerema xwe li bendê bimîne gava ku ez pêwendî bi lêkolînerên Artêşê girê didim.",
+      "audio": "xk0702_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "I must search you before you enter the compound.",
+      "kurdish": "Gerek e ez te seh bikim berî ku tu bikevî bingehê.",
+      "audio": "xk0703_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "I can search only one person at a time.",
+      "kurdish": "Ez dikarim li carekê tenê kesekî seh bikim.",
+      "audio": "xk0704_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Are you here to report a crime?",
+      "kurdish": "Tu dixwazî li ser sûcekî ragihînî?",
+      "audio": "xk0705_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Please go to the police station to report local crimes.",
+      "kurdish": "Ji kerema xwe, ji bo ragihandina sûcên cihkî here baregeha polîsan.",
+      "audio": "xk0706_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "I am looking for a job.",
+      "kurdish": "Ez li karî digerim.",
+      "audio": "xk0707_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "I'm sorry, there are no jobs at this time.",
+      "kurdish": "Mixabin vê gavê kar tune ye.",
+      "audio": "xk0708_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Please check again in a week.",
+      "kurdish": "Ji kerema xwe piştî heftekê berê xwe bide.",
+      "audio": "xk0709_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "This is a blocked area.",
+      "kurdish": "Ev devera girtî ye.",
+      "audio": "xk0710_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "This is a secured area.",
+      "kurdish": "Ev devera ewlekirî ye.",
+      "audio": "xk0711_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Please let me through.",
+      "kurdish": "Ji kerema xwe bihêle ez derbas bibim.",
+      "audio": "xk0712_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Entry is prohibited. Go back.",
+      "kurdish": "Navketin qedexe ye. Berepaş here.",
+      "audio": "xk0713_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "This is a quarantine area.",
+      "kurdish": "Ev cihê karantîna ye.",
+      "audio": "xk0714_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "I can't leave my family behind!",
+      "kurdish": "Ez nikanim malbata xwe paş de bihêlim.",
+      "audio": "xk0719_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Don't push! We have plenty of food.",
+      "kurdish": "Daf mede! Bes xwarin heye.",
+      "audio": "xk0722_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "May I make a phone call?",
+      "kurdish": "Ez dikanim telefonekê vekim?",
+      "audio": "xk0723_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "No cell phone use.",
+      "kurdish": "Bikaranîna telefona destî qedexe ye.",
+      "audio": "xk0724_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Insert the magazine into your M-16.",
+      "kurdish": "Carcûrê têxe M-16a xwe.",
+      "audio": "xk0727_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Show me the chamber.",
+      "kurdish": "Fîşengdankê nîşan bide min.",
+      "audio": "xk0728_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Remove the safety clip and pull the ring.",
+      "kurdish": "Pîmê ewlekariyê hilke û xelekê bikêşîne.",
+      "audio": "xk0730_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Pick up your shotgun.",
+      "kurdish": "Tifinga xwe bigire.",
+      "audio": "xk0732_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Use a light mortar for its short-range and small-explosive charge.",
+      "kurdish": "Ji bo teqîna wê ya biçûk a di dûrahiya kurt de hewanê bi kar bîne.",
+      "audio": "xk0733_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Prepare your RPG (rocket-propelled grenade).",
+      "kurdish": "RPGya xwe amade bike!",
+      "audio": "xk0736_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Fire when given the signal.",
+      "kurdish": "Agir bike dema ku nîşan were dan!",
+      "audio": "xk0738_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "We are looking for weapons that are being used to hurt national and coalition forces.",
+      "kurdish": "Em li çekên ku ji bo zerardana li hêzên netewî û yên hevalbend tên bikaranîn digerin.",
+      "audio": "xk0740_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "We're looking for bomb-making materials.",
+      "kurdish": "Em li kelûmelên ji bo çêkirina bombeyan digerin.",
+      "audio": "xk0741_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "We're looking to confiscate any illegal weapons.",
+      "kurdish": "Em berê xwe didin ku dest deynin ser hemû çekên derqanûn.",
+      "audio": "xk0742_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Where are the weapons?",
+      "kurdish": "Çek li kûderê ne?",
+      "audio": "xk0743_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Do you have weapons?",
+      "kurdish": "Çekên te hene?",
+      "audio": "xk0744_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Where are the weapons stored?",
+      "kurdish": "Çek li kûderê tên depokirin?",
+      "audio": "xk0745_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "The weapons are stored in the houses.",
+      "kurdish": "Çek li malan tên depokirin.",
+      "audio": "xk0746_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Are you carrying weapons?",
+      "kurdish": "Li ser te de çek hene?",
+      "audio": "xk0747_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "I have a rifle for my own protection.",
+      "kurdish": "Tifingeke min ji bo xweparastinê heye.",
+      "audio": "xk0748_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Are there any explosives in the area?",
+      "kurdish": "Li herêmê teqemenî hene?",
+      "audio": "xk0749_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "There is a minefield near the village.",
+      "kurdish": "Li nêzîkî gund zeviya mayinan heye.",
+      "audio": "xk0750_kms.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Did you see an IED?",
+      "kurdish": "Te amûra teqemeniya lihevanî dît?",
+      "audio": "xk0751_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Did you observe a bomb being placed?",
+      "kurdish": "Te dît ku bombe dihat bicihkirin?",
+      "audio": "xk0752_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "What type of weapons?",
+      "kurdish": "Çi cûre çekan?",
+      "audio": "xk0753_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    },
+    {
+      "english": "Bring your weapons over here.",
+      "kurdish": "Çekên xwe bîne virê.",
+      "audio": "xk0754_ams.mp3",
+      "source": "DLI-Kurmanji",
+      "type": "sentence"
+    }
+  ]
+}
