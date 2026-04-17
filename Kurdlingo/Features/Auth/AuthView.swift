@@ -117,7 +117,7 @@ struct AuthView: View {
         }
         .onChange(of: viewModel.isAuthenticated) { _, authenticated in
             if authenticated {
-                router.navigate(to: .skillTree)
+                router.isAuthenticated = true
             }
         }
     }
