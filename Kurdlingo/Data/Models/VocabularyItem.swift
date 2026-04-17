@@ -6,7 +6,7 @@ final class VocabularyItem {
     var id: UUID
     var word: String
     var pos: String
-    var glossesEN: String
+    var glossesEN: [String]
     var ipa: String?
     var tags: [String]
     var difficultyRating: Double
@@ -16,7 +16,7 @@ final class VocabularyItem {
         id: UUID = UUID(),
         word: String,
         pos: String,
-        glossesEN: String,
+        glossesEN: [String],
         ipa: String? = nil,
         tags: [String] = [],
         difficultyRating: Double = 1.0
@@ -30,6 +30,6 @@ final class VocabularyItem {
         self.difficultyRating = difficultyRating
     }
 
-    /// Convenience accessor for the English gloss.
-    var englishGloss: String { glossesEN }
+    /// Primary English gloss — shown in exercises and as the "correct" label.
+    var englishGloss: String { glossesEN.first ?? "" }
 }

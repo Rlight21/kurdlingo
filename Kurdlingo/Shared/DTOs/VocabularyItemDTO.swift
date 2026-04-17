@@ -20,13 +20,25 @@ struct VocabularyItemDTO: Codable {
         case difficultyRating = "difficulty_rating"
     }
 
-    /// Nested struct to decode the `glosses` JSONB column (e.g. `{"en": "Hello"}`).
+    /// Nested struct to decode the `glosses` JSONB column.
+    /// Accepts both the legacy plain-string format `{"en": "Hello"}` and the
+    /// current array format `{"en": ["Hello", "Greeting"]}` so old rows never crash.
     struct GlossesDTO: Codable {
-        let en: String
+        let en: [String]
 
-        enum CodingKeys: String, CodingKey {
-            case en
+        init(from decoder: Decoder) throws {
+            let container = try decoder.container(keyedBy: CodingKeys.self)
+            // Accept either a JSON array or a plain JSON string (legacy rows).
+            if let array = try? container.decode([String].self, forKey: .en) {
+                en = array
+            } else if let single = try? container.decode(String.self, forKey: .en) {
+                en = [single]
+            } else {
+                en = []
+            }
         }
+
+        enum CodingKeys: String, CodingKey { case en }
     }
 
     // MARK: - SwiftData conversion

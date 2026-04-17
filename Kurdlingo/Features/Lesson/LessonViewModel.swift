@@ -102,7 +102,7 @@ final class LessonViewModel {
     }
 
     func distractors(for item: VocabularyItem) -> [String] {
-        MCDistractors.pick(correct: item.englishGloss, from: allVocabPool)
+        MCDistractors.pick(correctSynonyms: item.glossesEN, from: allVocabPool)
     }
 
     // MARK: - Private helpers
