@@ -54,3 +54,17 @@ assets/audio/generated/
 
 # Raw data dumps (too large for git — re-download from kaikki.org)
 data/raw/
+
+# Books and reference PDFs (stored in OneDrive/Kurdish, not git)
+*.pdf
+*.djvu
+*.epub
+*.mobi
+*.apkg
+
+# Installers and large binaries (download fresh when needed)
+*.msi
+*.exe
+*.zip
+*.dmg
+*.pkg
