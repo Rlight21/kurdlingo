@@ -1,0 +1,209 @@
+{
+  "unit": {
+    "level": "A1.1",
+    "unit_number": 3,
+    "title_kurmanji": "Endamên Laş",
+    "title_english": "Body Parts",
+    "required_xp": 200
+  },
+  "vocabulary": [
+    {
+      "word": "Ser",
+      "pos": "noun",
+      "glosses": {"en": ["Head"]},
+      "ipa": "/ˈseɾ/",
+      "tags": ["A1", "body-parts"],
+      "unit_number": 3,
+      "difficulty_rating": 0.2
+    },
+    {
+      "word": "Rû",
+      "pos": "noun",
+      "glosses": {"en": ["Face"]},
+      "ipa": "/ruː/",
+      "tags": ["A1", "body-parts"],
+      "unit_number": 3,
+      "difficulty_rating": 0.2
+    },
+    {
+      "word": "Çav",
+      "pos": "noun",
+      "glosses": {"en": ["Eye"]},
+      "ipa": "/t͡ʃav/",
+      "tags": ["A1", "body-parts"],
+      "unit_number": 3,
+      "difficulty_rating": 0.2
+    },
+    {
+      "word": "Guh",
+      "pos": "noun",
+      "glosses": {"en": ["Ear"]},
+      "ipa": null,
+      "tags": ["A1", "body-parts"],
+      "unit_number": 3,
+      "difficulty_rating": 0.2
+    },
+    {
+      "word": "Poz",
+      "pos": "noun",
+      "glosses": {"en": ["Nose"]},
+      "ipa": "/ˈpɒz/",
+      "tags": ["A1", "body-parts"],
+      "unit_number": 3,
+      "difficulty_rating": 0.2
+    },
+    {
+      "word": "Dev",
+      "pos": "noun",
+      "glosses": {"en": ["Mouth"]},
+      "ipa": "/dɛv/",
+      "tags": ["A1", "body-parts"],
+      "unit_number": 3,
+      "difficulty_rating": 0.2
+    },
+    {
+      "word": "Lêv",
+      "pos": "noun",
+      "glosses": {"en": ["Lip"]},
+      "ipa": "/leːv/",
+      "tags": ["A1", "body-parts"],
+      "unit_number": 3,
+      "difficulty_rating": 0.3
+    },
+    {
+      "word": "Diran",
+      "pos": "noun",
+      "glosses": {"en": ["Tooth"]},
+      "ipa": "/diˈran/",
+      "tags": ["A1", "body-parts"],
+      "unit_number": 3,
+      "difficulty_rating": 0.3
+    },
+    {
+      "word": "Por",
+      "pos": "noun",
+      "glosses": {"en": ["Hair"]},
+      "ipa": "/por/",
+      "tags": ["A1", "body-parts"],
+      "unit_number": 3,
+      "difficulty_rating": 0.2
+    },
+    {
+      "word": "Enî",
+      "pos": "noun",
+      "glosses": {"en": ["Forehead"]},
+      "ipa": "/ɛˈniː/",
+      "tags": ["A1", "body-parts"],
+      "unit_number": 3,
+      "difficulty_rating": 0.3
+    },
+    {
+      "word": "Dest",
+      "pos": "noun",
+      "glosses": {"en": ["Hand"]},
+      "ipa": "/dɛst/",
+      "tags": ["A1", "body-parts"],
+      "unit_number": 3,
+      "difficulty_rating": 0.2
+    },
+    {
+      "word": "Ling",
+      "pos": "noun",
+      "glosses": {"en": ["Leg"]},
+      "ipa": "/ˈlɪnɡ/",
+      "tags": ["A1", "body-parts"],
+      "unit_number": 3,
+      "difficulty_rating": 0.2
+    },
+    {
+      "word": "Çok",
+      "pos": "noun",
+      "glosses": {"en": ["Knee"]},
+      "ipa": "/t͡ʃok/",
+      "tags": ["A1", "body-parts"],
+      "unit_number": 3,
+      "difficulty_rating": 0.3
+    },
+    {
+      "word": "Mil",
+      "pos": "noun",
+      "glosses": {"en": ["Arm"]},
+      "ipa": "/mɪl/",
+      "tags": ["A1", "body-parts"],
+      "unit_number": 3,
+      "difficulty_rating": 0.2
+    },
+    {
+      "word": "Sîng",
+      "pos": "noun",
+      "glosses": {"en": ["Chest"]},
+      "ipa": "/siːŋɡ/",
+      "tags": ["A1", "body-parts"],
+      "unit_number": 3,
+      "difficulty_rating": 0.3
+    },
+    {
+      "word": "Pişt",
+      "pos": "noun",
+      "glosses": {"en": ["Back"]},
+      "ipa": "/pɪʃt/",
+      "tags": ["A1", "body-parts"],
+      "unit_number": 3,
+      "difficulty_rating": 0.3
+    },
+    {
+      "word": "Zik",
+      "pos": "noun",
+      "glosses": {"en": ["Belly", "Stomach"]},
+      "ipa": null,
+      "tags": ["A1", "body-parts"],
+      "unit_number": 3,
+      "difficulty_rating": 0.3
+    },
+    {
+      "word": "Dil",
+      "pos": "noun",
+      "glosses": {"en": ["Heart"]},
+      "ipa": "/ˈdil/",
+      "tags": ["A1", "body-parts"],
+      "unit_number": 3,
+      "difficulty_rating": 0.2
+    },
+    {
+      "word": "Xwîn",
+      "pos": "noun",
+      "glosses": {"en": ["Blood"]},
+      "ipa": "/xʷiːn/",
+      "tags": ["A1", "body-parts"],
+      "unit_number": 3,
+      "difficulty_rating": 0.3
+    },
+    {
+      "word": "Mejî",
+      "pos": "noun",
+      "glosses": {"en": ["Brain"]},
+      "ipa": "/mɛˈʒiː/",
+      "tags": ["A1", "body-parts"],
+      "unit_number": 3,
+      "difficulty_rating": 0.4
+    },
+    {
+      "word": "Til",
+      "pos": "noun",
+      "glosses": {"en": ["Finger"]},
+      "ipa": "/ˈtɪl/",
+      "tags": ["A1", "body-parts"],
+      "unit_number": 3,
+      "difficulty_rating": 0.3
+    },
+    {
+      "word": "Pêçî",
+      "pos": "noun",
+      "glosses": {"en": ["Toe"]},
+      "ipa": "/ˈpˤeːt͡ʃˤiː/",
+      "tags": ["A1", "body-parts"],
+      "unit_number": 3,
+      "difficulty_rating": 0.4
+    }
+  ]
+}

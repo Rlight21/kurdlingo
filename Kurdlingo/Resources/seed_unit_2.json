@@ -1,0 +1,254 @@
+{
+  "unit": {
+    "level": "A1.1",
+    "unit_number": 2,
+    "title_kurmanji": "Cînavk û Malbat",
+    "title_english": "Pronouns & Family",
+    "required_xp": 100
+  },
+  "vocabulary": [
+    {
+      "word": "Ez",
+      "pos": "pron",
+      "glosses": {"en": ["I"]},
+      "ipa": "/es̻/",
+      "tags": ["A1", "pronouns", "nominative"],
+      "unit_number": 2,
+      "difficulty_rating": 0.2
+    },
+    {
+      "word": "Tu",
+      "pos": "pron",
+      "glosses": {"en": ["You (singular)"]},
+      "ipa": "/tú/",
+      "tags": ["A1", "pronouns", "nominative"],
+      "unit_number": 2,
+      "difficulty_rating": 0.2
+    },
+    {
+      "word": "Ew",
+      "pos": "pron",
+      "glosses": {"en": ["He", "She", "It", "They"]},
+      "ipa": null,
+      "tags": ["A1", "pronouns", "nominative"],
+      "unit_number": 2,
+      "difficulty_rating": 0.3
+    },
+    {
+      "word": "Em",
+      "pos": "pron",
+      "glosses": {"en": ["We"]},
+      "ipa": "/ˈɛm/",
+      "tags": ["A1", "pronouns", "nominative"],
+      "unit_number": 2,
+      "difficulty_rating": 0.2
+    },
+    {
+      "word": "Hûn",
+      "pos": "pron",
+      "glosses": {"en": ["You (plural)"]},
+      "ipa": "/huːn/",
+      "tags": ["A1", "pronouns", "nominative"],
+      "unit_number": 2,
+      "difficulty_rating": 0.3
+    },
+    {
+      "word": "Min",
+      "pos": "pron",
+      "glosses": {"en": ["Me", "My"]},
+      "ipa": "/mɪn/",
+      "tags": ["A1", "pronouns", "oblique"],
+      "unit_number": 2,
+      "difficulty_rating": 0.3
+    },
+    {
+      "word": "Te",
+      "pos": "pron",
+      "glosses": {"en": ["You", "Your (singular)"]},
+      "ipa": "/tiː/",
+      "tags": ["A1", "pronouns", "oblique"],
+      "unit_number": 2,
+      "difficulty_rating": 0.3
+    },
+    {
+      "word": "Wî",
+      "pos": "pron",
+      "glosses": {"en": ["Him", "His"]},
+      "ipa": "/ˈwiː/",
+      "tags": ["A1", "pronouns", "oblique"],
+      "unit_number": 2,
+      "difficulty_rating": 0.4
+    },
+    {
+      "word": "Wê",
+      "pos": "pron",
+      "glosses": {"en": ["Her", "Hers"]},
+      "ipa": "/ˈweː/",
+      "tags": ["A1", "pronouns", "oblique"],
+      "unit_number": 2,
+      "difficulty_rating": 0.4
+    },
+    {
+      "word": "Me",
+      "pos": "pron",
+      "glosses": {"en": ["Us", "Our"]},
+      "ipa": null,
+      "tags": ["A1", "pronouns", "oblique"],
+      "unit_number": 2,
+      "difficulty_rating": 0.3
+    },
+    {
+      "word": "We",
+      "pos": "pron",
+      "glosses": {"en": ["You", "Your (plural)"]},
+      "ipa": null,
+      "tags": ["A1", "pronouns", "oblique"],
+      "unit_number": 2,
+      "difficulty_rating": 0.3
+    },
+    {
+      "word": "Wan",
+      "pos": "pron",
+      "glosses": {"en": ["Them", "Their"]},
+      "ipa": null,
+      "tags": ["A1", "pronouns", "oblique"],
+      "unit_number": 2,
+      "difficulty_rating": 0.3
+    },
+    {
+      "word": "Ev",
+      "pos": "dem",
+      "glosses": {"en": ["This"]},
+      "ipa": null,
+      "tags": ["A1", "pronouns", "demonstratives"],
+      "unit_number": 2,
+      "difficulty_rating": 0.3
+    },
+    {
+      "word": "Bav",
+      "pos": "noun",
+      "glosses": {"en": ["Father"]},
+      "ipa": "/bɑːv/",
+      "tags": ["A1", "family"],
+      "unit_number": 2,
+      "difficulty_rating": 0.2
+    },
+    {
+      "word": "Dê",
+      "pos": "noun",
+      "glosses": {"en": ["Mother"]},
+      "ipa": "/deː/",
+      "tags": ["A1", "family"],
+      "unit_number": 2,
+      "difficulty_rating": 0.2
+    },
+    {
+      "word": "Bira",
+      "pos": "noun",
+      "glosses": {"en": ["Brother"]},
+      "ipa": "/ˈbiɹa/",
+      "tags": ["A1", "family"],
+      "unit_number": 2,
+      "difficulty_rating": 0.2
+    },
+    {
+      "word": "Xwişk",
+      "pos": "noun",
+      "glosses": {"en": ["Sister"]},
+      "ipa": "/xʷɪʃk/",
+      "tags": ["A1", "family"],
+      "unit_number": 2,
+      "difficulty_rating": 0.3
+    },
+    {
+      "word": "Kek",
+      "pos": "noun",
+      "glosses": {"en": ["Older brother"]},
+      "ipa": "/kɛk/",
+      "tags": ["A1", "family"],
+      "unit_number": 2,
+      "difficulty_rating": 0.3
+    },
+    {
+      "word": "Zarok",
+      "pos": "noun",
+      "glosses": {"en": ["Child"]},
+      "ipa": "/zɑːˈroːk/",
+      "tags": ["A1", "family"],
+      "unit_number": 2,
+      "difficulty_rating": 0.3
+    },
+    {
+      "word": "Keç",
+      "pos": "noun",
+      "glosses": {"en": ["Daughter", "Girl"]},
+      "ipa": "/kɛt͡ʃ/",
+      "tags": ["A1", "family"],
+      "unit_number": 2,
+      "difficulty_rating": 0.2
+    },
+    {
+      "word": "Kur",
+      "pos": "noun",
+      "glosses": {"en": ["Son", "Boy"]},
+      "ipa": "/kúɾ/",
+      "tags": ["A1", "family"],
+      "unit_number": 2,
+      "difficulty_rating": 0.2
+    },
+    {
+      "word": "Nevî",
+      "pos": "noun",
+      "glosses": {"en": ["Grandchild"]},
+      "ipa": "/nɛˈviː/",
+      "tags": ["A1", "family"],
+      "unit_number": 2,
+      "difficulty_rating": 0.4
+    },
+    {
+      "word": "Pismam",
+      "pos": "noun",
+      "glosses": {"en": ["Cousin (male)"]},
+      "ipa": "/pɪsˈmɑːm/",
+      "tags": ["A1", "family"],
+      "unit_number": 2,
+      "difficulty_rating": 0.4
+    },
+    {
+      "word": "Dotmam",
+      "pos": "noun",
+      "glosses": {"en": ["Cousin (female)"]},
+      "ipa": null,
+      "tags": ["A1", "family"],
+      "unit_number": 2,
+      "difficulty_rating": 0.4
+    },
+    {
+      "word": "Mêr",
+      "pos": "noun",
+      "glosses": {"en": ["Man", "Husband"]},
+      "ipa": "/meːɾ/",
+      "tags": ["A1", "family"],
+      "unit_number": 2,
+      "difficulty_rating": 0.3
+    },
+    {
+      "word": "Jin",
+      "pos": "noun",
+      "glosses": {"en": ["Woman", "Wife"]},
+      "ipa": "/ˈjin/",
+      "tags": ["A1", "family"],
+      "unit_number": 2,
+      "difficulty_rating": 0.3
+    },
+    {
+      "word": "Heval",
+      "pos": "noun",
+      "glosses": {"en": ["Friend"]},
+      "ipa": "/hɛˈvɑːl/",
+      "tags": ["A1", "family", "social"],
+      "unit_number": 2,
+      "difficulty_rating": 0.3
+    }
+  ]
+}

@@ -3,14 +3,306 @@
     "level": "A1.1",
     "unit_number": 1,
     "title_kurmanji": "Silav û Nasîn",
-    "title_english": "Greetings",
+    "title_english": "Greetings & Basics",
     "required_xp": 0
   },
   "vocabulary": [
-    { "word": "Silav",     "pos": "noun",     "glosses": {"en": "Hello / Greeting"}, "tags": ["A1","greetings"] },
-    { "word": "Spas",      "pos": "noun",     "glosses": {"en": "Thank you"},         "tags": ["A1","greetings"] },
-    { "word": "Erê",       "pos": "particle", "glosses": {"en": "Yes"},               "tags": ["A1","greetings"] },
-    { "word": "Na",        "pos": "particle", "glosses": {"en": "No"},                "tags": ["A1","greetings"] },
-    { "word": "Xatirê te", "pos": "phrase",   "glosses": {"en": "Goodbye"},           "tags": ["A1","greetings"] }
+    {
+      "word": "Silav",
+      "pos": "phrase",
+      "glosses": {"en": ["Hello", "Greetings"]},
+      "ipa": "/sɪˈlɑːv/",
+      "tags": ["A1", "greetings"],
+      "unit_number": 1,
+      "difficulty_rating": 0.3
+    },
+    {
+      "word": "Merheba",
+      "pos": "phrase",
+      "glosses": {"en": ["Hello"]},
+      "ipa": "/məɾhaba/",
+      "tags": ["A1", "greetings"],
+      "unit_number": 1,
+      "difficulty_rating": 0.3
+    },
+    {
+      "word": "Rojbaş",
+      "pos": "phrase",
+      "glosses": {"en": ["Good morning", "Good day"]},
+      "ipa": "/roːʒˈbɑːʃ/",
+      "tags": ["A1", "greetings"],
+      "unit_number": 1,
+      "difficulty_rating": 0.3
+    },
+    {
+      "word": "Sibeha te bi xêr!",
+      "pos": "phrase",
+      "glosses": {"en": ["Good morning", "May your morning be blessed"]},
+      "ipa": null,
+      "tags": ["A1", "greetings"],
+      "unit_number": 1,
+      "difficulty_rating": 0.4
+    },
+    {
+      "word": "Êvarbaş",
+      "pos": "phrase",
+      "glosses": {"en": ["Good evening"]},
+      "ipa": null,
+      "tags": ["A1", "greetings"],
+      "unit_number": 1,
+      "difficulty_rating": 0.3
+    },
+    {
+      "word": "Şevbaş",
+      "pos": "phrase",
+      "glosses": {"en": ["Good night"]},
+      "ipa": null,
+      "tags": ["A1", "greetings"],
+      "unit_number": 1,
+      "difficulty_rating": 0.3
+    },
+    {
+      "word": "Bi xatirê te",
+      "pos": "phrase",
+      "glosses": {"en": ["Goodbye"]},
+      "ipa": null,
+      "tags": ["A1", "greetings"],
+      "unit_number": 1,
+      "difficulty_rating": 0.3
+    },
+    {
+      "word": "Spas",
+      "pos": "phrase",
+      "glosses": {"en": ["Thank you"]},
+      "ipa": null,
+      "tags": ["A1", "greetings"],
+      "unit_number": 1,
+      "difficulty_rating": 0.3
+    },
+    {
+      "word": "Kerem ke",
+      "pos": "phrase",
+      "glosses": {"en": ["Welcome!", "Help yourself!", "Go ahead!"]},
+      "ipa": null,
+      "tags": ["A1", "greetings"],
+      "unit_number": 1,
+      "difficulty_rating": 0.4
+    },
+    {
+      "word": "Bixêr hatî",
+      "pos": "phrase",
+      "glosses": {"en": ["Welcome"]},
+      "ipa": null,
+      "tags": ["A1", "greetings"],
+      "unit_number": 1,
+      "difficulty_rating": 0.3
+    },
+    {
+      "word": "Erê",
+      "pos": "adv",
+      "glosses": {"en": ["Yes"]},
+      "ipa": "/ɛˈɾeː/",
+      "tags": ["A1", "core-functions"],
+      "unit_number": 1,
+      "difficulty_rating": 0.2
+    },
+    {
+      "word": "Na",
+      "pos": "adv",
+      "glosses": {"en": ["No"]},
+      "ipa": "/nɑː/",
+      "tags": ["A1", "core-functions"],
+      "unit_number": 1,
+      "difficulty_rating": 0.2
+    },
+    {
+      "word": "Ma",
+      "pos": "particle",
+      "glosses": {"en": ["Question particle"]},
+      "ipa": "/mɑː/",
+      "tags": ["A1", "core-functions"],
+      "unit_number": 1,
+      "difficulty_rating": 0.4
+    },
+    {
+      "word": "Û",
+      "pos": "conj",
+      "glosses": {"en": ["And"]},
+      "ipa": "/ˈuː/",
+      "tags": ["A1", "core-functions"],
+      "unit_number": 1,
+      "difficulty_rating": 0.2
+    },
+    {
+      "word": "Lê",
+      "pos": "conj",
+      "glosses": {"en": ["But"]},
+      "ipa": "/lɛː/",
+      "tags": ["A1", "core-functions"],
+      "unit_number": 1,
+      "difficulty_rating": 0.3
+    },
+    {
+      "word": "Jî",
+      "pos": "adv",
+      "glosses": {"en": ["Also", "Too"]},
+      "ipa": null,
+      "tags": ["A1", "core-functions"],
+      "unit_number": 1,
+      "difficulty_rating": 0.3
+    },
+    {
+      "word": "Heta",
+      "pos": "prep",
+      "glosses": {"en": ["Until"]},
+      "ipa": null,
+      "tags": ["A1", "core-functions"],
+      "unit_number": 1,
+      "difficulty_rating": 0.3
+    },
+    {
+      "word": "Bes",
+      "pos": "adv",
+      "glosses": {"en": ["Enough", "Only"]},
+      "ipa": null,
+      "tags": ["A1", "core-functions"],
+      "unit_number": 1,
+      "difficulty_rating": 0.3
+    },
+    {
+      "word": "Dîsa",
+      "pos": "adv",
+      "glosses": {"en": ["Again"]},
+      "ipa": null,
+      "tags": ["A1", "core-functions"],
+      "unit_number": 1,
+      "difficulty_rating": 0.3
+    },
+    {
+      "word": "Loma",
+      "pos": "adv",
+      "glosses": {"en": ["Therefore"]},
+      "ipa": "/ˈlomɑ/",
+      "tags": ["A1", "core-functions"],
+      "unit_number": 1,
+      "difficulty_rating": 0.4
+    },
+    {
+      "word": "Kî",
+      "pos": "pron",
+      "glosses": {"en": ["Who"]},
+      "ipa": "/kiː/",
+      "tags": ["A1", "interrogatives"],
+      "unit_number": 1,
+      "difficulty_rating": 0.3
+    },
+    {
+      "word": "Çi",
+      "pos": "pron",
+      "glosses": {"en": ["What"]},
+      "ipa": "/t͡ʃi/",
+      "tags": ["A1", "interrogatives"],
+      "unit_number": 1,
+      "difficulty_rating": 0.3
+    },
+    {
+      "word": "Çawa",
+      "pos": "adv",
+      "glosses": {"en": ["How"]},
+      "ipa": null,
+      "tags": ["A1", "interrogatives"],
+      "unit_number": 1,
+      "difficulty_rating": 0.3
+    },
+    {
+      "word": "Kû",
+      "pos": "adv",
+      "glosses": {"en": ["Where"]},
+      "ipa": "/kuː/",
+      "tags": ["A1", "interrogatives"],
+      "unit_number": 1,
+      "difficulty_rating": 0.3
+    },
+    {
+      "word": "Çima",
+      "pos": "adv",
+      "glosses": {"en": ["Why"]},
+      "ipa": null,
+      "tags": ["A1", "interrogatives"],
+      "unit_number": 1,
+      "difficulty_rating": 0.3
+    },
+    {
+      "word": "Gelo",
+      "pos": "particle",
+      "glosses": {"en": ["I wonder", "Whether", "If"]},
+      "ipa": "/ˈɡelo/",
+      "tags": ["A1", "interrogatives"],
+      "unit_number": 1,
+      "difficulty_rating": 0.4
+    },
+    {
+      "word": "Kengî",
+      "pos": "adv",
+      "glosses": {"en": ["When"]},
+      "ipa": null,
+      "tags": ["A1", "interrogatives"],
+      "unit_number": 1,
+      "difficulty_rating": 0.3
+    },
+    {
+      "word": "Kîjan",
+      "pos": "pron",
+      "glosses": {"en": ["Which"]},
+      "ipa": null,
+      "tags": ["A1", "interrogatives"],
+      "unit_number": 1,
+      "difficulty_rating": 0.3
+    },
+    {
+      "word": "Dema",
+      "pos": "conj",
+      "glosses": {"en": ["When"]},
+      "ipa": "/dɛˈmɑː/",
+      "tags": ["A1", "temporal-conjunctions"],
+      "unit_number": 1,
+      "difficulty_rating": 0.4
+    },
+    {
+      "word": "Gava",
+      "pos": "conj",
+      "glosses": {"en": ["When", "As"]},
+      "ipa": "/ˈɡɑːvɑː/",
+      "tags": ["A1", "temporal-conjunctions"],
+      "unit_number": 1,
+      "difficulty_rating": 0.4
+    },
+    {
+      "word": "Wexta",
+      "pos": "conj",
+      "glosses": {"en": ["When", "At the time"]},
+      "ipa": null,
+      "tags": ["A1", "temporal-conjunctions"],
+      "unit_number": 1,
+      "difficulty_rating": 0.4
+    },
+    {
+      "word": "Çaxê",
+      "pos": "conj",
+      "glosses": {"en": ["When", "In the era of"]},
+      "ipa": null,
+      "tags": ["A1", "temporal-conjunctions"],
+      "unit_number": 1,
+      "difficulty_rating": 0.5
+    },
+    {
+      "word": "Ka",
+      "pos": "conj",
+      "glosses": {"en": ["Whether", "If"]},
+      "ipa": "/ˈkʰɑː/",
+      "tags": ["A1", "temporal-conjunctions"],
+      "unit_number": 1,
+      "difficulty_rating": 0.4
+    }
   ]
 }
