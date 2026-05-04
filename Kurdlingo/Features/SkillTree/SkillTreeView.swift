@@ -4,6 +4,7 @@ import SwiftData
 struct SkillTreeView: View {
     @Environment(\.modelContext) private var modelContext
     @Environment(AppRouter.self) private var router
+    @Environment(SyncService.self) private var syncService
     @State private var viewModel = SkillTreeViewModel()
 
     var body: some View {
@@ -11,31 +12,37 @@ struct SkillTreeView: View {
             Color(hex: "#FFF8EE")
                 .ignoresSafeArea()
 
-            ScrollView {
-                VStack(spacing: 0) {
-                    // MARK: Header
-                    headerView
+            if syncService.isSyncing && viewModel.units.isEmpty {
+                ProgressView()
+                    .tint(Color(hex: "#F5A623"))
+            } else {
+                ScrollView {
+                    VStack(spacing: 0) {
+                        // MARK: Header
+                        headerView
 
-                    // MARK: Unit Cards
-                    LazyVStack(spacing: 16) {
-                        ForEach(viewModel.units, id: \.id) { unit in
-                            UnitCardView(
-                                unit: unit,
-                                progress: viewModel.progressFor(unit: unit),
-                                isUnlocked: viewModel.isUnlocked(unit),
-                                onTap: {
-                                    router.navigate(to: .lesson(unitId: unit.id))
-                                }
-                            )
+                        // MARK: Unit Cards
+                        LazyVStack(spacing: 16) {
+                            ForEach(viewModel.units, id: \.id) { unit in
+                                UnitCardView(
+                                    unit: unit,
+                                    progress: viewModel.progressFor(unit: unit),
+                                    isUnlocked: viewModel.isUnlocked(unit),
+                                    onTap: {
+                                        router.navigate(to: .lesson(unitId: unit.id))
+                                    }
+                                )
+                            }
                         }
+                        .padding(.horizontal, 20)
+                        .padding(.bottom, 32)
                     }
-                    .padding(.horizontal, 20)
-                    .padding(.bottom, 32)
                 }
             }
         }
         .navigationBarHidden(true)
-        .onAppear {
+        .task {
+            await syncService.pullOnLaunch()
             viewModel.load(context: modelContext)
         }
     }

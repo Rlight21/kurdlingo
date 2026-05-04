@@ -15,13 +15,15 @@
 		2C6B3D0123B4B209D16F093A /* AuthViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04891FD4B828B7124496132A /* AuthViewModel.swift */; };
 		35A8D305C7CC85FC3598057B /* LessonResult.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4CB9C6428164841C09487943 /* LessonResult.swift */; };
 		37461BB7572295C335D4C228 /* Secrets.swift in Sources */ = {isa = PBXBuildFile; fileRef = 66B5E269EC5505632C36746A /* Secrets.swift */; };
-		3AFE15779A9E720D884168CB /* Kurdlingo.xcodeproj in Resources */ = {isa = PBXBuildFile; fileRef = "TEMP_1C958AA2-7785-4F88-9A75-CED857495529" /* Kurdlingo.xcodeproj */; };
 		3E5A1A184538BD43F393F508 /* VocabularyRemote.swift in Sources */ = {isa = PBXBuildFile; fileRef = C4614E750249BAB007295B53 /* VocabularyRemote.swift */; };
 		4232FF4BA04047B99E6C0637 /* MCExerciseView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 69E0098C5A1E19B1187CF4F9 /* MCExerciseView.swift */; };
 		46EF568BCF92A1ABECE3E5C8 /* LessonUnitDTO.swift in Sources */ = {isa = PBXBuildFile; fileRef = D9A679C5CBDEBD1D2329E66B /* LessonUnitDTO.swift */; };
 		4AB00FC165D48B7D3201C696 /* CharPickerBar.swift in Sources */ = {isa = PBXBuildFile; fileRef = C67CDDE24AC85D2076DB72BF /* CharPickerBar.swift */; };
 		5A2CC56899818428058466EE /* LessonViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = A918C0C7E268B1E235730D76 /* LessonViewModel.swift */; };
+		611C5F833974C2CAC1F7AFD6 /* LessonUnitsRemote.swift in Sources */ = {isa = PBXBuildFile; fileRef = FCCC551466C5433A1EF36229 /* LessonUnitsRemote.swift */; };
+		6F04AEFF4F9B93FB0B4FA5BF /* KurdlingoApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = "TEMP_BDA78E31-422B-4DE9-8643-6EFC2A4CCBFE" /* KurdlingoApp.swift */; };
 		82C49F8E9579365C889A8ADF /* UnitCardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C23D55AA954441024E8AC779 /* UnitCardView.swift */; };
+		83024C2850C77627D3ECCD8E /* CharPickerBarTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5652863E0AFA9A694C1561B7 /* CharPickerBarTests.swift */; };
 		8723C057527F5D2564CFEA3D /* Secrets.swift.example in Resources */ = {isa = PBXBuildFile; fileRef = 16262B59ED0B29C700BD8D18 /* Secrets.swift.example */; };
 		8BEB80749E8E8620028858F2 /* PrimaryButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = 60ABD71A608FB53A4C5CFBFD /* PrimaryButton.swift */; };
 		90CAB66EC3CC884B04776814 /* UserProgress.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5864BF1C99DAED94C8998374 /* UserProgress.swift */; };
@@ -29,18 +31,19 @@
 		936266912C633FBCF44668A6 /* MCDistractors.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0DB5FDB90116B2904A01C6A3 /* MCDistractors.swift */; };
 		958E3EF77CE4D362A8EA1B43 /* UserProgressRemote.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5AC79C5F987F53F2AAC43B2C /* UserProgressRemote.swift */; };
 		991371D7E1FFAEB603B65C11 /* Color+Hex.swift in Sources */ = {isa = PBXBuildFile; fileRef = F6134364EC2B0E6280A10F45 /* Color+Hex.swift */; };
+		9BBAABF80D0E802D2B546AE3 /* seed_unit_3.json in Resources */ = {isa = PBXBuildFile; fileRef = 57677E98FC17E5ABEE6E47F7 /* seed_unit_3.json */; };
 		9F023FA9523777A9ED97833A /* AuthRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 11477B359873D8D67EC9443B /* AuthRepository.swift */; };
 		A2DE326B11921829A851AB43 /* SkillTreeViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7C53209AC85B1ACC7A956111 /* SkillTreeViewModel.swift */; };
 		A4130BD92D1C1569CB22B475 /* LessonCompleteView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DBD41B20DAFEB23CF5F1F903 /* LessonCompleteView.swift */; };
 		AD8FF3FA310A1FB963533012 /* FSRS.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9F49AB9E350127FEC6F61129 /* FSRS.swift */; };
 		AE401D16C791076F0741378F /* LessonUnit.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2A475D27656EBE7CF14D97D7 /* LessonUnit.swift */; };
+		AE71E63D71DD5946F19F62C4 /* Kurdlingo.xcodeproj in Resources */ = {isa = PBXBuildFile; fileRef = "TEMP_40D0E92B-BE4C-4395-A9EB-E6375576F7E0" /* Kurdlingo.xcodeproj */; };
+		B53C35116A6387555F3AF9AB /* seed_unit_2.json in Resources */ = {isa = PBXBuildFile; fileRef = 3517B83DD7698E674C17B0C9 /* seed_unit_2.json */; };
 		B95D4833B60BD13FFEA79B89 /* FSRSCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = C04300B3D261E4769406496C /* FSRSCard.swift */; };
-		BB3314434311C81CE58A65CA /* FSRSTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2CE177B982F593F22CD7108D /* FSRSTests.swift */; };
 		BC8C61A74DC90D5CA6176B51 /* LessonView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B34B9576D4EF5AF3EFE2B79F /* LessonView.swift */; };
 		BCC8EE0EDD9903FB9713B2C4 /* AuthView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7458E40731D64EBFFAFCBA29 /* AuthView.swift */; };
-		D3F37CA9EDDCB4616DDD3EB7 /* CharPickerBarTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3529F015259A01B23DFE4F09 /* CharPickerBarTests.swift */; };
 		D81184512F1F7FCB3B09D366 /* SyncService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 941DC5348FA2FCBD0AB6AF55 /* SyncService.swift */; };
-		DBF1B41D486DB24FEB3F4F02 /* KurdlingoApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = "TEMP_ADE484C5-6581-4784-B59C-2920EE8D8262" /* KurdlingoApp.swift */; };
+		DFE31C0427BAE159BA83F28E /* FSRSTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = CE3988C15F3AE212F9894A98 /* FSRSTests.swift */; };
 		F46ADD205D6531EC3795208C /* seed_unit_1.json in Resources */ = {isa = PBXBuildFile; fileRef = 7C16D0FFEE3FC55A8B96872D /* seed_unit_1.json */; };
 		FAF31C17F4AD0DAAD32469E4 /* SkillTreeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 55B1BE36EDA305D512F5BB42 /* SkillTreeView.swift */; };
 /* End PBXBuildFile section */
@@ -59,13 +62,14 @@
 		04891FD4B828B7124496132A /* AuthViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuthViewModel.swift; sourceTree = "<group>"; };
 		0DB5FDB90116B2904A01C6A3 /* MCDistractors.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MCDistractors.swift; sourceTree = "<group>"; };
 		11477B359873D8D67EC9443B /* AuthRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuthRepository.swift; sourceTree = "<group>"; };
-		16262B59ED0B29C700BD8D18 /* Secrets.swift.example */ = {isa = PBXFileReference; lastKnownFileType = text; path = Secrets.swift.example; sourceTree = "<group>"; };
+		16262B59ED0B29C700BD8D18 /* Secrets.swift.example */ = {isa = PBXFileReference; path = Secrets.swift.example; sourceTree = "<group>"; };
 		2A475D27656EBE7CF14D97D7 /* LessonUnit.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LessonUnit.swift; sourceTree = "<group>"; };
-		2CE177B982F593F22CD7108D /* FSRSTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FSRSTests.swift; sourceTree = "<group>"; };
-		3529F015259A01B23DFE4F09 /* CharPickerBarTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CharPickerBarTests.swift; sourceTree = "<group>"; };
+		3517B83DD7698E674C17B0C9 /* seed_unit_2.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = seed_unit_2.json; sourceTree = "<group>"; };
 		389DC6CA9297A6E460329684 /* VocabularyItemDTO.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VocabularyItemDTO.swift; sourceTree = "<group>"; };
 		4CB9C6428164841C09487943 /* LessonResult.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LessonResult.swift; sourceTree = "<group>"; };
 		55B1BE36EDA305D512F5BB42 /* SkillTreeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SkillTreeView.swift; sourceTree = "<group>"; };
+		5652863E0AFA9A694C1561B7 /* CharPickerBarTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CharPickerBarTests.swift; sourceTree = "<group>"; };
+		57677E98FC17E5ABEE6E47F7 /* seed_unit_3.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = seed_unit_3.json; sourceTree = "<group>"; };
 		5864BF1C99DAED94C8998374 /* UserProgress.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserProgress.swift; sourceTree = "<group>"; };
 		5AC79C5F987F53F2AAC43B2C /* UserProgressRemote.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserProgressRemote.swift; sourceTree = "<group>"; };
 		60ABD71A608FB53A4C5CFBFD /* PrimaryButton.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PrimaryButton.swift; sourceTree = "<group>"; };
@@ -86,13 +90,15 @@
 		C23D55AA954441024E8AC779 /* UnitCardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UnitCardView.swift; sourceTree = "<group>"; };
 		C4614E750249BAB007295B53 /* VocabularyRemote.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VocabularyRemote.swift; sourceTree = "<group>"; };
 		C67CDDE24AC85D2076DB72BF /* CharPickerBar.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CharPickerBar.swift; sourceTree = "<group>"; };
+		CE3988C15F3AE212F9894A98 /* FSRSTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FSRSTests.swift; sourceTree = "<group>"; };
 		D9A679C5CBDEBD1D2329E66B /* LessonUnitDTO.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LessonUnitDTO.swift; sourceTree = "<group>"; };
 		DBD41B20DAFEB23CF5F1F903 /* LessonCompleteView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LessonCompleteView.swift; sourceTree = "<group>"; };
 		EE1CD0547CE219E9B373277E /* AppRouter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppRouter.swift; sourceTree = "<group>"; };
 		F35918767359F9C0C97CFAFE /* Kurdlingo.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = Kurdlingo.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		F6134364EC2B0E6280A10F45 /* Color+Hex.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Color+Hex.swift"; sourceTree = "<group>"; };
-		"TEMP_1C958AA2-7785-4F88-9A75-CED857495529" /* Kurdlingo.xcodeproj */ = {isa = PBXFileReference; lastKnownFileType = "wrapper.pb-project"; path = Kurdlingo.xcodeproj; sourceTree = "<group>"; };
-		"TEMP_ADE484C5-6581-4784-B59C-2920EE8D8262" /* KurdlingoApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KurdlingoApp.swift; sourceTree = "<group>"; };
+		FCCC551466C5433A1EF36229 /* LessonUnitsRemote.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LessonUnitsRemote.swift; sourceTree = "<group>"; };
+		"TEMP_40D0E92B-BE4C-4395-A9EB-E6375576F7E0" /* Kurdlingo.xcodeproj */ = {isa = PBXFileReference; lastKnownFileType = "wrapper.pb-project"; path = Kurdlingo.xcodeproj; sourceTree = "<group>"; };
+		"TEMP_BDA78E31-422B-4DE9-8643-6EFC2A4CCBFE" /* KurdlingoApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KurdlingoApp.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -155,15 +161,6 @@
 			path = SkillTree;
 			sourceTree = "<group>";
 		};
-		70364E06638FD83000673A43 /* kurdlingo */ = {
-			isa = PBXGroup;
-			children = (
-				B8A54480CD1F3B21BEF26605 /* KurdlingoTests */,
-			);
-			name = kurdlingo;
-			path = ..;
-			sourceTree = "<group>";
-		};
 		741E7645EF5CB0F946291F9C /* Products */ = {
 			isa = PBXGroup;
 			children = (
@@ -194,6 +191,8 @@
 			isa = PBXGroup;
 			children = (
 				7C16D0FFEE3FC55A8B96872D /* seed_unit_1.json */,
+				3517B83DD7698E674C17B0C9 /* seed_unit_2.json */,
+				57677E98FC17E5ABEE6E47F7 /* seed_unit_3.json */,
 			);
 			path = Resources;
 			sourceTree = "<group>";
@@ -207,9 +206,8 @@
 				3E2E4697C020B41D028C6B87 /* Shared */,
 				7D23F3A8C25489B4BD19F408 /* Resources */,
 				898C913F29EC22E316D65FD4 /* Config */,
-				70364E06638FD83000673A43 /* kurdlingo */,
+				AEEA8A4F877BDAA276552603 /* reverent-jennings-c3c993 */,
 				741E7645EF5CB0F946291F9C /* Products */,
-				9B13E92A2F92E25800209E85 /* Recovered References */,
 			);
 			sourceTree = "<group>";
 		};
@@ -222,20 +220,6 @@
 			path = Config;
 			sourceTree = "<group>";
 		};
-		9B13E92A2F92E25800209E85 /* Recovered References */ = {
-			isa = PBXGroup;
-			children = (
-				"TEMP_ADE484C5-6581-4784-B59C-2920EE8D8262" /* KurdlingoApp.swift */,
-				"TEMP_1C958AA2-7785-4F88-9A75-CED857495529" /* Kurdlingo.xcodeproj */,
-			);
-			name = "Recovered References";
-			sourceTree = "<group>";
-		};
-		9B13E92B2F92E25800209E85 /* Products */ = {
-			isa = PBXGroup;
-			name = Products;
-			sourceTree = "<group>";
-		};
 		AA29725B1B5C83A8C7CE860B /* Models */ = {
 			isa = PBXGroup;
 			children = (
@@ -245,6 +229,15 @@
 				646C23705107E00C4CC1E494 /* VocabularyItem.swift */,
 			);
 			path = Models;
+			sourceTree = "<group>";
+		};
+		AEEA8A4F877BDAA276552603 /* reverent-jennings-c3c993 */ = {
+			isa = PBXGroup;
+			children = (
+				F86347075BE160C881376A52 /* KurdlingoTests */,
+			);
+			name = "reverent-jennings-c3c993";
+			path = ..;
 			sourceTree = "<group>";
 		};
 		B0526FCA6A8A3A3457657AEC /* Services */ = {
@@ -260,20 +253,12 @@
 			isa = PBXGroup;
 			children = (
 				8F28224C850CABF652B81AE5 /* FSRSCardsRemote.swift */,
+				FCCC551466C5433A1EF36229 /* LessonUnitsRemote.swift */,
 				96CCDD1E98A454DBBFB705EA /* SupabaseManager.swift */,
 				5AC79C5F987F53F2AAC43B2C /* UserProgressRemote.swift */,
 				C4614E750249BAB007295B53 /* VocabularyRemote.swift */,
 			);
 			path = Remote;
-			sourceTree = "<group>";
-		};
-		B8A54480CD1F3B21BEF26605 /* KurdlingoTests */ = {
-			isa = PBXGroup;
-			children = (
-				3529F015259A01B23DFE4F09 /* CharPickerBarTests.swift */,
-				2CE177B982F593F22CD7108D /* FSRSTests.swift */,
-			);
-			path = KurdlingoTests;
 			sourceTree = "<group>";
 		};
 		C9B39B8504E5D881D4AC52E3 /* SRS */ = {
@@ -332,12 +317,37 @@
 			path = Data;
 			sourceTree = "<group>";
 		};
+		F86347075BE160C881376A52 /* KurdlingoTests */ = {
+			isa = PBXGroup;
+			children = (
+				5652863E0AFA9A694C1561B7 /* CharPickerBarTests.swift */,
+				CE3988C15F3AE212F9894A98 /* FSRSTests.swift */,
+			);
+			path = KurdlingoTests;
+			sourceTree = "<group>";
+		};
 		FE0259234112AF99A70275CB /* Navigation */ = {
 			isa = PBXGroup;
 			children = (
 				EE1CD0547CE219E9B373277E /* AppRouter.swift */,
 			);
 			path = Navigation;
+			sourceTree = "<group>";
+		};
+		"TEMP_C9622868-DE42-4BF0-9144-72CF24765E33" /* . */ = {
+			isa = PBXGroup;
+			children = (
+				"TEMP_40D0E92B-BE4C-4395-A9EB-E6375576F7E0" /* Kurdlingo.xcodeproj */,
+				"TEMP_BDA78E31-422B-4DE9-8643-6EFC2A4CCBFE" /* KurdlingoApp.swift */,
+				898C913F29EC22E316D65FD4 /* Config */,
+				7D23F3A8C25489B4BD19F408 /* Resources */,
+				E61B0941EECB061385F7026B /* Features */,
+				3E2E4697C020B41D028C6B87 /* Shared */,
+				F58BCA4CD01E5620FA3D8691 /* Data */,
+				B0526FCA6A8A3A3457657AEC /* Services */,
+			);
+			name = .;
+			path = .;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -411,12 +421,6 @@
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 741E7645EF5CB0F946291F9C /* Products */;
 			projectDirPath = "";
-			projectReferences = (
-				{
-					ProductGroup = 9B13E92B2F92E25800209E85 /* Products */;
-					ProjectRef = "TEMP_1C958AA2-7785-4F88-9A75-CED857495529" /* Kurdlingo.xcodeproj */;
-				},
-			);
 			projectRoot = "";
 			targets = (
 				D22FD4AF5352D7EAA7013CD2 /* Kurdlingo */,
@@ -430,9 +434,11 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				3AFE15779A9E720D884168CB /* Kurdlingo.xcodeproj in Resources */,
+				AE71E63D71DD5946F19F62C4 /* Kurdlingo.xcodeproj in Resources */,
 				8723C057527F5D2564CFEA3D /* Secrets.swift.example in Resources */,
 				F46ADD205D6531EC3795208C /* seed_unit_1.json in Resources */,
+				B53C35116A6387555F3AF9AB /* seed_unit_2.json in Resources */,
+				9BBAABF80D0E802D2B546AE3 /* seed_unit_3.json in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -452,11 +458,12 @@
 				AD8FF3FA310A1FB963533012 /* FSRS.swift in Sources */,
 				B95D4833B60BD13FFEA79B89 /* FSRSCard.swift in Sources */,
 				252D04C2AA494A941B34A4EE /* FSRSCardsRemote.swift in Sources */,
-				DBF1B41D486DB24FEB3F4F02 /* KurdlingoApp.swift in Sources */,
+				6F04AEFF4F9B93FB0B4FA5BF /* KurdlingoApp.swift in Sources */,
 				A4130BD92D1C1569CB22B475 /* LessonCompleteView.swift in Sources */,
 				35A8D305C7CC85FC3598057B /* LessonResult.swift in Sources */,
 				AE401D16C791076F0741378F /* LessonUnit.swift in Sources */,
 				46EF568BCF92A1ABECE3E5C8 /* LessonUnitDTO.swift in Sources */,
+				611C5F833974C2CAC1F7AFD6 /* LessonUnitsRemote.swift in Sources */,
 				BC8C61A74DC90D5CA6176B51 /* LessonView.swift in Sources */,
 				5A2CC56899818428058466EE /* LessonViewModel.swift in Sources */,
 				936266912C633FBCF44668A6 /* MCDistractors.swift in Sources */,
@@ -480,8 +487,8 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				D3F37CA9EDDCB4616DDD3EB7 /* CharPickerBarTests.swift in Sources */,
-				BB3314434311C81CE58A65CA /* FSRSTests.swift in Sources */,
+				83024C2850C77627D3ECCD8E /* CharPickerBarTests.swift in Sources */,
+				DFE31C0427BAE159BA83F28E /* FSRSTests.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};

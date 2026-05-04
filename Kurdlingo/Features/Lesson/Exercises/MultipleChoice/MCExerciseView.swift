@@ -236,7 +236,7 @@ struct MCExerciseView: View {
 }
 
 #Preview {
-    let item = VocabularyItem(word: "Silav", pos: "noun", glossesEN: "Hello / Greeting", tags: ["A1"])
+    let item = VocabularyItem(word: "Silav", pos: "noun", glossesEN: ["Hello", "Greeting"], tags: ["A1"])
     let card = FSRSCard(id: UUID().uuidString, dueDate: Date())
     let distractors = ["Thank you", "Yes", "No"]
 

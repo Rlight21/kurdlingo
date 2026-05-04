@@ -29,9 +29,6 @@ struct KurdlingoApp: App {
             RootView()
                 .modelContainer(modelContainer)
                 .environment(syncService)
-                .task {
-                    await syncService.pullOnLaunch()
-                }
         }
         .onChange(of: scenePhase) { _, newPhase in
             if newPhase == .active {

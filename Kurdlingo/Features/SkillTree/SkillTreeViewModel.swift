@@ -21,22 +21,6 @@ final class SkillTreeViewModel {
             sortBy: [SortDescriptor(\.unitNumber)]
         )
         units = (try? context.fetch(descriptor)) ?? []
-
-        // Seed Unit 1 locally if Supabase hasn't synced yet
-        if units.isEmpty {
-            let unit1 = LessonUnit(
-                id: UUID(uuidString: "00000000-0000-0000-0000-000000000001") ?? UUID(),
-                level: "A1.1",
-                unitNumber: 1,
-                titleKurmanji: "Silav \u{00FB} Nas\u{00EE}n",
-                titleEnglish: "Greetings",
-                requiredXP: 0,
-                vocabularyItemIds: []
-            )
-            context.insert(unit1)
-            try? context.save()
-            units = [unit1]
-        }
     }
 
     private func loadProgress(from context: ModelContext) {

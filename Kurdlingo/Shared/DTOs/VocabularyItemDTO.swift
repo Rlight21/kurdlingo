@@ -9,6 +9,7 @@ struct VocabularyItemDTO: Codable {
     let ipa: String?
     let tags: [String]
     let difficultyRating: Double
+    let unitNumber: Int?
 
     enum CodingKeys: String, CodingKey {
         case id
@@ -18,6 +19,7 @@ struct VocabularyItemDTO: Codable {
         case ipa
         case tags
         case difficultyRating = "difficulty_rating"
+        case unitNumber       = "unit_number"
     }
 
     /// Nested struct to decode the `glosses` JSONB column.

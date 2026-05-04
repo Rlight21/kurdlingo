@@ -6,6 +6,7 @@ import Observation
 final class SyncService {
     private let modelContext: ModelContext
     private let vocabularyRemote = VocabularyRemote()
+    private let lessonUnitsRemote = LessonUnitsRemote()
     private let cardsRemote = FSRSCardsRemote()
 
     private(set) var isSyncing: Bool = false
@@ -19,15 +20,21 @@ final class SyncService {
 
     /// Fetches vocabulary items and lesson units from Supabase and upserts them into SwiftData.
     func pullOnLaunch() async {
+        guard !isSyncing else { return }
+        await MainActor.run { isSyncing = true }
+        await pullVocabulary()
+        await pullLessonUnits()
+        await MainActor.run { isSyncing = false }
+    }
+
+    private func pullVocabulary() async {
         do {
             let dtos = try await vocabularyRemote.fetchAll()
             await MainActor.run {
+                let allItems = (try? modelContext.fetch(FetchDescriptor<VocabularyItem>())) ?? []
                 for dto in dtos {
                     let model = dto.toModel()
-                    // Upsert: delete existing match first to avoid duplicates
-                    let allItems = (try? modelContext.fetch(FetchDescriptor<VocabularyItem>())) ?? []
                     if let existing = allItems.first(where: { $0.id == model.id }) {
-                        // Update in-place
                         existing.word = model.word
                         existing.pos = model.pos
                         existing.glossesEN = model.glossesEN
@@ -43,6 +50,33 @@ final class SyncService {
         } catch {
             await MainActor.run {
                 lastSyncError = "Pull vocabulary failed: \(error.localizedDescription)"
+            }
+        }
+    }
+
+    private func pullLessonUnits() async {
+        do {
+            let dtos = try await lessonUnitsRemote.fetchAll()
+            await MainActor.run {
+                let allUnits = (try? modelContext.fetch(FetchDescriptor<LessonUnit>())) ?? []
+                for dto in dtos {
+                    let model = dto.toModel()
+                    if let existing = allUnits.first(where: { $0.id == model.id }) {
+                        existing.level = model.level
+                        existing.unitNumber = model.unitNumber
+                        existing.titleKurmanji = model.titleKurmanji
+                        existing.titleEnglish = model.titleEnglish
+                        existing.requiredXP = model.requiredXP
+                        existing.vocabularyItemIds = model.vocabularyItemIds
+                    } else {
+                        modelContext.insert(model)
+                    }
+                }
+                try? modelContext.save()
+            }
+        } catch {
+            await MainActor.run {
+                lastSyncError = "Pull lesson units failed: \(error.localizedDescription)"
             }
         }
     }

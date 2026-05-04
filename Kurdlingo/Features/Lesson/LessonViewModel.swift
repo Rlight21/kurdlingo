@@ -20,6 +20,8 @@ final class LessonViewModel {
     func loadLesson(unitId: UUID, context: ModelContext) async {
         self.modelContext = context
 
+        let authUserId = (try? await SupabaseManager.shared.client.auth.session.user.id) ?? UUID()
+
         // Fetch vocabulary items for this unit
         let unitDescriptor = FetchDescriptor<LessonUnit>(
             predicate: #Predicate { $0.id == unitId }
@@ -46,7 +48,7 @@ final class LessonViewModel {
         var builtCards: [FSRSCard] = []
         for item in lessonVocab {
             vocabItems[item.id.uuidString] = item
-            let card = fetchOrCreateCard(for: item, unitId: unitId, context: context)
+            let card = fetchOrCreateCard(for: item, userId: authUserId, context: context)
             builtCards.append(card)
         }
 
@@ -107,7 +109,7 @@ final class LessonViewModel {
 
     // MARK: - Private helpers
 
-    private func fetchOrCreateCard(for item: VocabularyItem, unitId: UUID, context: ModelContext) -> FSRSCard {
+    private func fetchOrCreateCard(for item: VocabularyItem, userId: UUID, context: ModelContext) -> FSRSCard {
         let itemId = item.id
         let descriptor = FetchDescriptor<FSRSCardModel>(
             predicate: #Predicate { $0.vocabularyItemId == itemId }
@@ -125,7 +127,6 @@ final class LessonViewModel {
         }
 
         // Create new card
-        let userId = UUID() // replaced by auth userId in production
         let newModel = FSRSCardModel(
             userId: userId,
             vocabularyItemId: item.id
