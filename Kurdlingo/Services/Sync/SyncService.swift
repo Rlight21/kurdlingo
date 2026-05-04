@@ -91,34 +91,35 @@ final class SyncService {
         while attempts < maxAttempts {
             attempts += 1
             do {
-                let dirtyCards: [FSRSCardModel] = try await MainActor.run {
+                // Convert to Sendable types on MainActor before crossing actor boundary.
+                let (dtos, modelIDs) = try await MainActor.run {
                     let descriptor = FetchDescriptor<FSRSCardModel>(
                         predicate: #Predicate { $0.isDirty == true }
                     )
-                    return try modelContext.fetch(descriptor)
+                    let cards = try modelContext.fetch(descriptor)
+                    return (cards.map { $0.toDTO() }, cards.map { $0.persistentModelID })
                 }
 
-                guard !dirtyCards.isEmpty else { return }
+                guard !dtos.isEmpty else { return }
 
-                let dtos = dirtyCards.map { $0.toDTO() }
                 try await cardsRemote.upsertBatch(dtos)
 
                 await MainActor.run {
-                    for card in dirtyCards {
+                    for id in modelIDs {
+                        guard let card = modelContext.model(for: id) as? FSRSCardModel else { continue }
                         card.isDirty = false
                         card.updatedAt = Date()
                     }
                     try? modelContext.save()
                     lastSyncError = nil
                 }
-                return // success — exit loop
+                return
             } catch {
                 if attempts >= maxAttempts {
                     await MainActor.run {
                         lastSyncError = "Push failed after \(maxAttempts) attempts: \(error.localizedDescription)"
                     }
                 }
-                // Brief backoff before next retry
                 try? await Task.sleep(nanoseconds: UInt64(attempts) * 500_000_000)
             }
         }
