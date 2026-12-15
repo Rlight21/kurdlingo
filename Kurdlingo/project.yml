@@ -18,12 +18,17 @@ targets:
     type: application
     platform: iOS
     deploymentTarget: "17.0"
+    # List folders explicitly: `path: .` made XcodeGen flatten file paths
+    # (every file was looked up directly under Kurdlingo/).
     sources:
-      - path: .
+      - path: KurdlingoApp.swift
+      - path: Features
+      - path: Data
+      - path: Services
+      - path: Shared
+      - path: Config
         excludes:
-          - "**/*.md"
-          - "project.yml"
-          - "Info.plist"
+          - "*.example"
     resources:
       - path: Resources
         type: folder

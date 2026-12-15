@@ -54,6 +54,10 @@ jobs:
             -destination "id=${{ steps.sim.outputs.udid }}" \
             CODE_SIGNING_ALLOWED=NO \
             | tee build.log | grep -E "error:|warning: |Test Suite|Executed|\*\* (BUILD|TEST)" || true
+          # Repeat errors and test failures as annotations: those show on the
+          # run page without signing in, unlike the raw log.
+          grep -E "error:|failed \(" build.log | sort -u | head -30 \
+            | sed 's/%/%25/g' | while IFS= read -r line; do echo "::error::${line:0:900}"; done
           grep -q "\*\* TEST SUCCEEDED \*\*" build.log
       - name: Upload build log
         if: always()
