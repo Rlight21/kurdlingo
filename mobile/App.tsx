@@ -44,7 +44,6 @@ export default function App() {
   } else {
     screen = (
       <Units
-        email={session.user.email ?? ''}
         onStart={(unit, words, pool) => setLesson({ unit, words, pool })}
       />
     );

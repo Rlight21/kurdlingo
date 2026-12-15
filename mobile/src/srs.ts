@@ -1,4 +1,6 @@
-import { createEmptyCard, fsrs, Rating, State, type Card } from 'ts-fsrs';
+import { createEmptyCard, fsrs, Rating, State, type Card, type Grade } from 'ts-fsrs';
+
+export { Rating, type Grade };
 import { supabase, type FsrsCardRow } from './supabase';
 
 const scheduler = fsrs({ enable_fuzz: true });
@@ -43,9 +45,9 @@ export function rowFromCard(card: Card, userId: string, vocabularyItemId: string
   };
 }
 
-/** Right answer counts as Good, wrong as Again (same as the Swift app). */
-export function schedule(card: Card, correct: boolean, now: Date): Card {
-  return scheduler.next(card, now, correct ? Rating.Good : Rating.Again).card;
+/** The learner rates themselves after answering (Dîsa/Zor/Baş/Hêsan), like the Swift app. */
+export function schedule(card: Card, grade: Grade, now: Date): Card {
+  return scheduler.next(card, now, grade).card;
 }
 
 export async function loadCards(userId: string, itemIds: string[]) {
@@ -64,10 +66,11 @@ export async function recordAnswer(
   itemId: string,
   existing: FsrsCardRow | undefined,
   correct: boolean,
+  grade: Grade,
   responseMs: number,
 ): Promise<{ row: FsrsCardRow; error?: string }> {
   const now = new Date();
-  const next = schedule(cardFromRow(existing, now), correct, now);
+  const next = schedule(cardFromRow(existing, now), grade, now);
   const row = rowFromCard(next, userId, itemId);
   const [card, result] = await Promise.all([
     supabase.from('fsrs_cards').upsert(row, { onConflict: 'user_id,vocabulary_item_id' }),
@@ -77,7 +80,7 @@ export async function recordAnswer(
       exercise_type: 'multiple_choice',
       was_correct: correct,
       response_time_ms: Math.round(responseMs),
-      rating: correct ? Rating.Good : Rating.Again,
+      rating: grade,
     }),
   ]);
   const error = card.error?.message ?? result.error?.message;

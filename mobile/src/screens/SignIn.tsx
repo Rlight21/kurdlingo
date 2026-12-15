@@ -1,37 +1,49 @@
 import { useState } from 'react';
 import {
-  ActivityIndicator,
   KeyboardAvoidingView,
   Platform,
   Pressable,
+  ScrollView,
   StyleSheet,
   Text,
   TextInput,
   View,
+  type TextInputProps,
 } from 'react-native';
 import { supabase } from '../supabase';
-import { colors } from '../theme';
-import { PrimaryButton } from '../ui';
+import { colors, shadow } from '../theme';
+import { Bird, PrimaryButton } from '../ui';
+
+// Labels from the SwiftUI AuthView.
+const TABS = { login: 'Têketin', register: 'Qeydkirin' } as const;
+type Tab = keyof typeof TABS;
 
 export function SignIn() {
-  const [mode, setMode] = useState<'signIn' | 'signUp'>('signIn');
+  const [tab, setTab] = useState<Tab>('login');
   const [email, setEmail] = useState('');
   const [password, setPassword] = useState('');
+  const [confirm, setConfirm] = useState('');
   const [busy, setBusy] = useState(false);
-  const [message, setMessage] = useState<string | null>(null);
+  const [error, setError] = useState<string | null>(null);
+  const [notice, setNotice] = useState<string | null>(null);
 
   async function submit() {
+    setError(null);
+    setNotice(null);
+    if (tab === 'register' && password !== confirm) {
+      setError('Passwords do not match.');
+      return;
+    }
     setBusy(true);
-    setMessage(null);
     const creds = { email: email.trim(), password };
     const { data, error } =
-      mode === 'signIn'
+      tab === 'login'
         ? await supabase.auth.signInWithPassword(creds)
         : await supabase.auth.signUp(creds);
     setBusy(false);
-    if (error) setMessage(error.message);
-    else if (mode === 'signUp' && !data.session)
-      setMessage('Check your email to confirm your account, then sign in.');
+    if (error) setError(error.message);
+    else if (tab === 'register' && !data.session)
+      setNotice('Check your email to confirm your account, then sign in.');
   }
 
   return (
@@ -39,66 +51,127 @@ export function SignIn() {
       style={styles.screen}
       behavior={Platform.OS === 'ios' ? 'padding' : undefined}
     >
-      <View style={styles.inner}>
-        <Text style={styles.logo}>Kurdlingo</Text>
-        <Text style={styles.tagline}>Fêrî Kurmancî bibe</Text>
+      <ScrollView contentContainerStyle={styles.inner} keyboardShouldPersistTaps="handled">
+        <View style={styles.logo}>
+          <Bird size={64} color={colors.primary} />
+          <Text style={styles.wordmark}>KURDLINGO</Text>
+        </View>
 
-        <TextInput
-          style={styles.input}
-          placeholder="Email"
-          autoCapitalize="none"
-          autoComplete="email"
-          keyboardType="email-address"
+        <View style={styles.segment}>
+          {(Object.keys(TABS) as Tab[]).map((t) => (
+            <Pressable
+              key={t}
+              onPress={() => {
+                setTab(t);
+                setError(null);
+                setNotice(null);
+              }}
+              style={[styles.segmentItem, tab === t && styles.segmentActive]}
+            >
+              <Text style={[styles.segmentText, tab === t && styles.segmentTextActive]}>
+                {TABS[t]}
+              </Text>
+            </Pressable>
+          ))}
+        </View>
+
+        <Field
+          label="E-name"
           value={email}
           onChangeText={setEmail}
+          autoCapitalize="none"
+          autoCorrect={false}
+          autoComplete="email"
+          keyboardType="email-address"
         />
-        <TextInput
-          style={styles.input}
-          placeholder="Password"
-          secureTextEntry
-          autoComplete={mode === 'signIn' ? 'current-password' : 'new-password'}
+        <Field
+          label="Şîfre"
           value={password}
           onChangeText={setPassword}
-          onSubmitEditing={submit}
+          secureTextEntry
+          autoComplete={tab === 'login' ? 'current-password' : 'new-password'}
+          onSubmitEditing={tab === 'login' ? submit : undefined}
         />
-
-        {message && <Text style={styles.message}>{message}</Text>}
-
-        {busy ? (
-          <ActivityIndicator color={colors.primary} style={{ marginVertical: 15 }} />
-        ) : (
-          <PrimaryButton
-            title={mode === 'signIn' ? 'Sign in' : 'Create account'}
-            onPress={submit}
-            disabled={!email || password.length < 6}
+        {tab === 'register' && (
+          <Field
+            label="Şîfreyê Dubare Bike"
+            value={confirm}
+            onChangeText={setConfirm}
+            secureTextEntry
+            autoComplete="new-password"
+            onSubmitEditing={submit}
           />
         )}
 
-        <Pressable onPress={() => setMode(mode === 'signIn' ? 'signUp' : 'signIn')}>
-          <Text style={styles.switch}>
-            {mode === 'signIn' ? 'New here? Create an account' : 'Have an account? Sign in'}
-          </Text>
-        </Pressable>
-      </View>
+        {error && <Text style={styles.error}>{error}</Text>}
+        {notice && <Text style={styles.notice}>{notice}</Text>}
+
+        <PrimaryButton
+          title={TABS[tab]}
+          onPress={submit}
+          loading={busy}
+          disabled={!email || password.length < 6}
+          style={{ marginTop: 8 }}
+        />
+      </ScrollView>
     </KeyboardAvoidingView>
   );
 }
 
+function Field(props: TextInputProps & { label: string }) {
+  const [focused, setFocused] = useState(false);
+  const { label, ...input } = props;
+  return (
+    <View style={{ gap: 6 }}>
+      <Text style={styles.label}>{label}</Text>
+      <TextInput
+        {...input}
+        placeholder={label}
+        placeholderTextColor="rgba(60,60,60,0.35)"
+        onFocus={() => setFocused(true)}
+        onBlur={() => setFocused(false)}
+        style={[
+          styles.input,
+          focused ? { borderColor: colors.primary, borderWidth: 2 } : null,
+        ]}
+      />
+    </View>
+  );
+}
+
 const styles = StyleSheet.create({
-  screen: { flex: 1, backgroundColor: colors.background, justifyContent: 'center' },
-  inner: { padding: 28, gap: 12, width: '100%', maxWidth: 420, alignSelf: 'center' },
-  logo: { fontSize: 40, fontWeight: '800', color: colors.primary, textAlign: 'center' },
-  tagline: { fontSize: 16, color: colors.muted, textAlign: 'center', marginBottom: 24 },
+  screen: { flex: 1, backgroundColor: colors.background },
+  inner: {
+    padding: 20,
+    paddingTop: 72,
+    gap: 16,
+    width: '100%',
+    maxWidth: 440,
+    alignSelf: 'center',
+  },
+  logo: { alignItems: 'center', gap: 8, marginBottom: 8 },
+  wordmark: { fontSize: 28, fontWeight: '900', color: colors.text, letterSpacing: 1 },
+  segment: {
+    flexDirection: 'row',
+    backgroundColor: 'rgba(118,118,128,0.12)',
+    borderRadius: 9,
+    padding: 2,
+    marginBottom: 8,
+  },
+  segmentItem: { flex: 1, paddingVertical: 7, borderRadius: 7, alignItems: 'center' },
+  segmentActive: { backgroundColor: colors.white, ...shadow('#000', 4, 1, 0.12) },
+  segmentText: { fontSize: 14, color: colors.text },
+  segmentTextActive: { fontWeight: '600' },
+  label: { fontSize: 12, fontWeight: '600', color: colors.text },
   input: {
-    backgroundColor: colors.card,
-    borderWidth: 1.5,
-    borderColor: colors.border,
+    backgroundColor: colors.white,
     borderRadius: 12,
-    paddingHorizontal: 14,
-    paddingVertical: 13,
+    borderWidth: 1,
+    borderColor: colors.hairline,
+    padding: 14,
     fontSize: 16,
     color: colors.text,
   },
-  message: { color: colors.text, textAlign: 'center' },
-  switch: { color: colors.primaryDark, textAlign: 'center', marginTop: 8, fontWeight: '600' },
+  error: { color: colors.red, fontSize: 13, textAlign: 'center' },
+  notice: { color: colors.text, fontSize: 13, textAlign: 'center' },
 });
