@@ -17,20 +17,18 @@ Kurdlingo fills this gap with:
 
 ---
 
-## Status — Sprint 1 (PoC) in progress
+## Status — relaunching (Dec 2026)
 
-| Phase | Status |
+Development paused after Sprint 1 (May 2026) and is restarting. See the [relaunch plan](docs/relaunch-plan.md).
+
+| Area | Status |
 |---|---|
-| Research | ✅ Complete |
-| Linguistic spec (alphabet, grammar, learner errors) | ✅ Complete |
-| Curriculum v0 (221 words, 31 verbs, native speaker reviewed) | ✅ Complete |
-| Architecture & design specs | ✅ Complete |
-| Supabase — schema + Unit 1 seed data live | ✅ Complete |
-| Swift source files (34 files) | ✅ Written |
-| Build & smoke test on device | ⏳ Pending Mac access |
-| Sprint 2 (audio, full A1 curriculum, streak) | ⬜ Queued |
-
-Full status: [`docs/SDLC-gaps.md`](docs/SDLC-gaps.md)
+| Research, linguistic spec, curriculum v0 | ✅ Done (221 words, 31 verbs, native-speaker reviewed) |
+| Supabase schema + Units 1–3 seeded | ✅ Live |
+| Sprint 1 SwiftUI PoC (auth, skill tree, multiple-choice lessons, FSRS, sync) | ✅ Written, ⚠️ never built on a device |
+| CI (content check + iOS build on GitHub's macOS runners) | 🆕 Added Dec 2026 |
+| Platform: iOS-only SwiftUI vs cross-platform (Expo) | ❓ Open decision |
+| Audio, full A1 curriculum, streaks | ⬜ Not started |
 
 ---
 
@@ -138,6 +136,7 @@ kurdlingo/
 - [x] Supabase schema live (eu-central-1)
 - [x] Sprint 1 — auth, FSRS, 1 lesson, skill tree, char picker *(code complete)*
 - [ ] Sprint 1 — build & smoke test on device
+- [ ] Relaunch — decide platform, get CI green, update content tooling
 - [ ] Sprint 2 — audio (KurdishTTS), full A1 curriculum, streak system, Apple Sign-In
 - [ ] Sprint 3 — closed beta with Kurdish diaspora community
 - [ ] v1.0 — App Store launch
