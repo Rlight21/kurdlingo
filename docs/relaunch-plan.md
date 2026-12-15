@@ -1,7 +1,7 @@
 # Kurdlingo relaunch plan (Dec 2026)
 
 ## Where things stand
-- Sprint 1 SwiftUI PoC is written (~2,400 lines with tests) but has never been compiled or run. The last commit was 4 May 2026.
+- Sprint 1 SwiftUI PoC (~2,400 lines with tests) runs on a Mac and works with the seeded words. The last commit was 4 May 2026.
 - Supabase is live with Units 1–3 (82 words in the seed JSON). The curriculum (221 words, 31 verbs) and verb paradigm data are in the repo.
 - No secrets in git history: only the public anon key, which is meant to be public.
 - As of this plan, CI checks the content on every pull request and tries an iOS build and test run on GitHub's macOS runners. Those runners are free for this public repo.
@@ -21,10 +21,10 @@ Competitor notes from the Dec 2026 catch-up (not re-verified here): Bimus (200,0
 |---|---|---|
 | Reach | iPhone only | iOS, Android and web from one codebase |
 | Dev machine | Needs a Mac for real development. CI can compile, but you can't run it locally | Works on this Linux machine; test on a phone with Expo Go |
-| Existing code | Keep ~2,000 lines, still unproven | Rewrite them: about 1–2 weeks for the same feature set. Supabase schema, content JSON and specs carry over unchanged |
+| Existing code | Keep ~2,000 lines of working code | Rewrite them: about 1–2 weeks for the same feature set. Supabase schema, content JSON and specs carry over unchanged |
 | Competitors | LearnKurdi already covers all three platforms | Matches them |
 
-**Recommendation: Expo.** There's no Mac, much of the Kurmanji-speaking audience uses Android, and a web version makes sharing easy. The Swift code is small and has never run, so very little is lost. Let the first CI run finish before deciding: if the Swift build comes up green with little effort, the cost of staying is lower than it looks, but the reach argument still holds.
+**Recommendation: Expo.** There's no Mac, much of the Kurmanji-speaking audience uses Android, and a web version makes sharing easy. The cost is real: the Swift app already works, so switching means rebuilding working features. Expo still wins if Android and web reach matter more than the 1–2 weeks of rework; if iPhone-first is enough for the beta, staying on SwiftUI is a reasonable choice.
 
 ## Stack changes (apply on either platform)
 - Keep Supabase and JSON content in the repo.
@@ -36,7 +36,7 @@ Competitor notes from the Dec 2026 catch-up (not re-verified here): Bimus (200,0
 1. ~~Rewrite `CLAUDE.md` and the README status; add CI~~ (this PR).
 2. Delete the 9 old remote branches. All are fully merged into `main`.
 3. Protect `main`: require a pull request and the **Content check** status check.
-4. Read the first CI run's iOS result, then make the platform decision.
+4. Get the iOS CI job green, then make the platform decision.
 5. If Expo: scaffold the app, then port auth, the skill tree, multiple-choice lessons and sync against the existing Supabase schema.
 6. Build the conjugation drill (differentiator 1) as the first new feature.
 7. Record core-word audio; run the TTS comparison.

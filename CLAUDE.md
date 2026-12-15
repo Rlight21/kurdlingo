@@ -5,7 +5,7 @@ A language-learning app for Kurdish, starting with Kurmanji (Hawar Latin script)
 
 ## Current state (Dec 2026)
 - **Relaunching** after a pause (last code commit 4 May 2026). Plan: [`docs/relaunch-plan.md`](docs/relaunch-plan.md).
-- Sprint 1 SwiftUI PoC exists (~2,400 lines incl. tests): auth, skill tree, multiple-choice lessons, hand-written FSRS v4, offline-first sync. **It has never been built on a device or simulator** — the developer works on Linux with no Mac. CI now builds it on a GitHub macOS runner.
+- Sprint 1 SwiftUI PoC exists (~2,400 lines incl. tests): auth, skill tree, multiple-choice lessons, hand-written FSRS v4, offline-first sync. It has been run on a Mac and works with the seeded words. Day-to-day development is on Linux with no Mac, so CI builds and tests it on a GitHub macOS runner.
 - Supabase project `yrjduafywazmxyutlfwo` (eu-central-1) is live with Units 1–3 seeded. Seed JSON lives in `Kurdlingo/Resources/seed_unit_*.json`; migrations in `supabase/migrations/`.
 - **Open decision:** stay iOS-only SwiftUI, or rebuild cross-platform (Expo / React Native: iOS, Android, web, no Mac needed). Don't start large new app features until this is decided; content, data and tooling work is fine either way.
 

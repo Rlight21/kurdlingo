@@ -25,7 +25,7 @@ Development paused after Sprint 1 (May 2026) and is restarting. See the [relaunc
 |---|---|
 | Research, linguistic spec, curriculum v0 | ✅ Done (221 words, 31 verbs, native-speaker reviewed) |
 | Supabase schema + Units 1–3 seeded | ✅ Live |
-| Sprint 1 SwiftUI PoC (auth, skill tree, multiple-choice lessons, FSRS, sync) | ✅ Written, ⚠️ never built on a device |
+| Sprint 1 SwiftUI PoC (auth, skill tree, multiple-choice lessons, FSRS, sync) | ✅ Runs on a Mac (simulator) with the seeded words |
 | CI (content check + iOS build on GitHub's macOS runners) | 🆕 Added Dec 2026 |
 | Platform: iOS-only SwiftUI vs cross-platform (Expo) | ❓ Open decision |
 | Audio, full A1 curriculum, streaks | ⬜ Not started |
@@ -135,7 +135,7 @@ kurdlingo/
 - [x] Research phase — architecture, curriculum, linguistic spec
 - [x] Supabase schema live (eu-central-1)
 - [x] Sprint 1 — auth, FSRS, 1 lesson, skill tree, char picker *(code complete)*
-- [ ] Sprint 1 — build & smoke test on device
+- [x] Sprint 1 — build & smoke test on a Mac
 - [ ] Relaunch — decide platform, get CI green, update content tooling
 - [ ] Sprint 2 — audio (KurdishTTS), full A1 curriculum, streak system, Apple Sign-In
 - [ ] Sprint 3 — closed beta with Kurdish diaspora community
