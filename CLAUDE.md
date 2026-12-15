@@ -7,6 +7,7 @@ A language-learning app for Kurdish, starting with Kurmanji (Hawar Latin script)
 - **Relaunching** after a pause (last code commit 4 May 2026). Plan: [`docs/relaunch-plan.md`](docs/relaunch-plan.md).
 - Sprint 1 SwiftUI PoC exists (~2,400 lines incl. tests): auth, skill tree, multiple-choice lessons, hand-written FSRS v4, offline-first sync. **It has never been built on a device or simulator** — the developer works on Linux with no Mac. CI now builds it on a GitHub macOS runner.
 - Supabase project `yrjduafywazmxyutlfwo` (eu-central-1) is live with Units 1–3 seeded. Seed JSON lives in `Kurdlingo/Resources/seed_unit_*.json`; migrations in `supabase/migrations/`.
+- An **Expo prototype** lives in `mobile/` (sign-in, units, multiple-choice lesson, ts-fsrs) against the same Supabase project. See `mobile/README.md`.
 - **Open decision:** stay iOS-only SwiftUI, or rebuild cross-platform (Expo / React Native: iOS, Android, web, no Mac needed). Don't start large new app features until this is decided; content, data and tooling work is fine either way.
 
 ## How we work
@@ -29,7 +30,8 @@ A language-learning app for Kurdish, starting with Kurmanji (Hawar Latin script)
 `Kurdlingo/Config/Secrets.swift` is gitignored; copy it from `Secrets.swift.example`. Only the public anon key belongs there — never a service-role key.
 
 ## Repo map
-- `Kurdlingo/` app source · `KurdlingoTests/` XCTest
+- `Kurdlingo/` SwiftUI app source · `KurdlingoTests/` XCTest
+- `mobile/` Expo prototype (`npm run typecheck`, `npm test`)
 - `data/processed/` vocabulary and verb paradigm datasets (from kaikki.org / Wiktionary); `data/raw/` is gitignored
 - `scripts/` Python data pipeline + `validate_content.py`
 - `docs/architecture/` ADR, schema, SRS spec, PoC spec (written for the SwiftUI PoC)
